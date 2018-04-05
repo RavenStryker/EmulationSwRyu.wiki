@@ -1,5 +1,3 @@
-# Games Compatibility List
-
 List of games tested with the nearest current build. Just for informations...
 
 | Name | State | Issues | Screen |
