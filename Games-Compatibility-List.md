@@ -18,6 +18,6 @@ List of games tested with the nearest current build. Just for informations...
 | Splatoon 2 | CPU Instruction Error | `Opcode 0x6ea1d865 (FRSQRTE V5.4S, V3.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Super Mario Odyssey | Unimplemented Services | `INfcService 0 (?)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | TLOZ: Breath of the Wild  | Shader Compiler Error  | Creates NvMaps 1-8 and thread 5 exits due to a uncorrectable shader error. | ![](https://i.imgur.com/F2zcSAL.png) |
-| Xenoblade Chronicles 2 | Coding Error | `Unhandled Exception: System.InvalidOperationException: Operation is not valid due to the current state of the object. at Ryujinx.Core.OsHle.Process.GetFreeTlsSlot(AThread Thread) in Ryujinx.Core\OsHle\Process.cs:line 285` | ![](https://i.imgur.com/F2zcSAL.png) |
+| Xenoblade Chronicles 2 | Coding Error | `Unhandled Exception: System.InvalidOperationException: Operation is not valid due to the current state of the object. at Ryujinx.Core.OsHle.Process.GetFreeTlsSlot (AThread Thread) in Ryujinx.Core\OsHle\Process.cs:line 285` | ![](https://i.imgur.com/F2zcSAL.png) |
 
 If you have more feedback about games execution state, you feel free to contact us on our Discord Server. Thanks.
