@@ -19,6 +19,7 @@ List of games tested with the nearest current build. Just for informations...
 | Soldam : Drop, Connect, Erase | SVC Error | Call `SvcSetThreadPriority 0x32` and `SvcGetThreadContext3 0x33` who are not documented. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Splatoon 2 | CPU Instruction Error | `Opcode 0x6ea1d865 (FRSQRTE V5.4S, V3.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Super Mario Odyssey | Unimplemented Services | `INfcService 0 (?)` | ![](https://i.imgur.com/F2zcSAL.png) |
+| The Count Lucanor | Emulator Error | `Thread 2 Exit` and nothing after that. | ![](https://i.imgur.com/F2zcSAL.png) |
 | TLOZ: Breath of the Wild  | Shader Compiler Error  | Creates NvMaps 1-8 and thread 5 exits due to a uncorrectable shader error. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Xenoblade Chronicles 2 | Coding Error | `Unhandled Exception: System.InvalidOperationException: Operation is not valid due to the current state of the object. at Ryujinx.Core.OsHle.Process.GetFreeTlsSlot (AThread Thread) in Ryujinx.Core\OsHle\Process.cs:line 285` | ![](https://i.imgur.com/F2zcSAL.png) |
 
