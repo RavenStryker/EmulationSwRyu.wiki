@@ -9,6 +9,7 @@ List of games tested with the nearest current build. Just for informations...
 | Fire Emblem Warriors | Unimplemented Services | `dev/nvhost-as-gpu 4105 (#NVGPU_AS_IOCTL_UNMAP_BUFFER)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Flog | Nothing | Stuck on a `SvcArbitrateLock` loop. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Has Been Heroes | Nothing | `ShaderException (error C0000) at OGLShader.CheckCompilation(); EndOfStreamException at NvFlinger.GbpPreallocBuffer() [ReadInt64()]`. | ![](https://i.imgur.com/F2zcSAL.png) |
+| The Binding of Isaac : Afterbirth | SVC Error | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Mario + Rabbids Kingdom Battle | CPU Instruction Error | `Opcode 0x2ea0c841 (FCMGE V1.2S, V2.2S, #0.0) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Mario Kart 8 | CPU Instruction Error | 32bit game not supported, `Tried to access unmapped address 0x00004287f2000006`. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Minecraft Story Mode | Shader Compiler Error  | Creates NvMaps 1-9 and thread 1 exits due to a uncorrectable shader error. | ![](https://i.imgur.com/F2zcSAL.png) |
