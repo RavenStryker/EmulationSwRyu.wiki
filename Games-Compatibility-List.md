@@ -16,6 +16,7 @@ List of games tested with the nearest current build. Just for informations...
 | Pokken Tournament DX | CPU Instruction Error | `Opcode 0x6ea1d802 (FRSQRTE V2.4S, V0.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Puyo Puyo Tetris | Intro Screen / Shader Compiler Error | Show intro logos but nothing more after a fade out. / Creates NvMaps 1-19 and the game freezes. | [![](https://i.imgur.com/ds48lrMm.png)](https://i.imgur.com/ds48lrM.png) |
 | Rocket League | Unimplemented Services | `time:u, time:a, time:s ITimeZoneService 0 (GetDeviceLocationName)` | ![](https://i.imgur.com/F2zcSAL.png) |
+| Soldam : Drop, Connect, Erase | SVC Error | Call `SvcSetThreadPriority 0x32` and `SvcGetThreadContext3 0x33` who are not documented. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Splatoon 2 | CPU Instruction Error | `Opcode 0x6ea1d865 (FRSQRTE V5.4S, V3.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Super Mario Odyssey | Unimplemented Services | `INfcService 0 (?)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | TLOZ: Breath of the Wild  | Shader Compiler Error  | Creates NvMaps 1-8 and thread 5 exits due to a uncorrectable shader error. | ![](https://i.imgur.com/F2zcSAL.png) |
