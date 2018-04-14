@@ -4,12 +4,12 @@ List of games tested with the nearest current build. Just for informations...
 |---|---|---|---|
 | 1-2-Switch! | CPU Instruction Error | `Opcode 0x6ea1d865 (FRSQRTE V5.4S, V3.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | ARMS | CPU Instruction Error | `Opcode 0x6ea1d865 (FRSQRTE V5.4S, V3.4S) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
-| Cave Story+ | Menu Screen | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` and show intro animations, after you cannot enter in the menu because HID has issues with official games. | [![](https://i.imgur.com/3zkMbAnm.png)](https://i.imgur.com/3zkMbAn.png) |
+| Cave Story+ | In Game | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` and textures are sometimes Flipped and Upside Down, emulation is slow. | [![](https://i.imgur.com/3zkMbAnm.png)](https://i.imgur.com/3zkMbAn.png) |
 | DOOM | Unimplemented Services | `NIFM (Nintendo Network):IStaticService 5 (CreateGeneralService)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Fire Emblem Warriors | Unimplemented Services | `dev/nvhost-as-gpu 4105 (#NVGPU_AS_IOCTL_UNMAP_BUFFER)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Flog | Nothing | Stuck on a `SvcArbitrateLock` loop. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Has Been Heroes | Nothing | `ShaderException (error C0000) at OGLShader.CheckCompilation(); EndOfStreamException at NvFlinger.GbpPreallocBuffer() [ReadInt64()]`. | ![](https://i.imgur.com/F2zcSAL.png) |
-| The Binding of Isaac : Afterbirth | Emulator Error | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` and render a black screen. | ![](https://i.imgur.com/F2zcSAL.png) |
+| The Binding of Isaac : Afterbirth | In Game | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` and textures are sometimes Flipped and Upside Down, emulation is slow. | [![](https://i.imgur.com/5xHfUKXm.png)](https://i.imgur.com/5xHfUKX.png) |
 | Mario + Rabbids Kingdom Battle | CPU Instruction Error | `Opcode 0x2ea0c841 (FCMGE V1.2S, V2.2S, #0.0) is undefined.` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Mario Kart 8 | CPU Instruction Error | 32bit game not supported, `Tried to access unmapped address 0x00004287f2000006`. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Minecraft Story Mode | Shader Compiler Error  | Creates NvMaps 1-9 and thread 1 exits due to a uncorrectable shader error. | ![](https://i.imgur.com/F2zcSAL.png) |
