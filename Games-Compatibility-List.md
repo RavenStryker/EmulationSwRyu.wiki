@@ -17,7 +17,7 @@ List of games tested with the nearest current build. Just for informations...
 | Minecraft Story Mode | Nothing | `Thread 1` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Monster Hunter XX | CPU Instruction Error | 32bit game not supported. | ![](https://i.imgur.com/F2zcSAL.png) |
 | Pokken Tournament DX | Unimplemented Services | `33 at Ryujinx.Graphics Gpu.TextureReader.Read (AMemory Memory, Texture Texture)` is unimplemented! | ![](https://i.imgur.com/F2zcSAL.png) |
-| Puyo Puyo Tetris | Intro Screen / Shader Compiler Error | 19 | Show intro logos but nothing more after a fade out. / Creates NvMaps 1-19 and the game freezes. | [![](https://i.imgur.com/ds48lrMm.png)](https://i.imgur.com/ds48lrM.png) |
+| Puyo Puyo Tetris | Intro Screen / Shader Compiler Error | Show intro logos but nothing more after a fade out. / Creates NvMaps 1-19 and the game freezes. | [![](https://i.imgur.com/ds48lrMm.png)](https://i.imgur.com/ds48lrM.png) |
 | Retro City Rampage DX | Emulator Error | `System.OverflowException: Arithmetic operation resulted in an overflow at ChocolArm64.Memory AMemoryHelper.ReadBytes (AMemory Memory, Int64 Position, Int64 Size)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Rocket League | Unimplemented Services | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | Soldam : Drop, Connect, Erase | SVC Error | Call `SvcSetThreadPriority 0x32` and `SvcGetThreadContext3 0x33` who are not documented. | ![](https://i.imgur.com/F2zcSAL.png) |
