@@ -10,7 +10,7 @@ List of games tested with the nearest current build. Just for informations...
 | **DOOM** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Fire Emblem Warriors** | _Unimplemented Services_ | `dev/nvhost-as-gpu 4105 (#NVGPU_AS_IOCTL_UNMAP_BUFFER)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Flog** | _Nothing_ | `Thread 4` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
-| **Has Been Heroes** | _Nothing_ | `Thread 15` exits and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
+| **Has Been Heroes** | _Nothing_ | `Thread 15` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Kirby Star Allies** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Mario + Rabbids Kingdom Battle** | _CPU Instruction Error_ | `The instruction at 0x00000000095b1128 (opcode 0x4ea1f403) is undefined!` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Mario Kart 8** | _CPU Instruction Error_ | 32bit game not supported, `Tried to access unmapped address 0x00004287f2000006`. | ![](https://i.imgur.com/F2zcSAL.png) |
