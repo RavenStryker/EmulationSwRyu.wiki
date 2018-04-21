@@ -25,7 +25,7 @@ List of games tested with the nearest current build. Just for informations...
 | **Splatoon 2** | _Unimplemented Services_ | `appletOE::IAudioController:1 (GetSelfController)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Super Mario Odyssey** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **The Binding of Isaac : Afterbirth** | _In Game_ | `SvcResetSignal - Tried to ResetSignal on invalid event handle 0x00000000!` and goes in game but emulation is slow. | [![](https://i.imgur.com/5xHfUKXm.png)](https://i.imgur.com/5xHfUKX.png) |
-| **The Count Lucanor** | _Emulator Error_ | `Thread 2 Exit` and nothing after that. | ![](https://i.imgur.com/F2zcSAL.png) |
+| **The Count Lucanor** | _Emulator Error_ | Stuck in a mutexes loop because sync primitives where broken in the emulator. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **The Elder Scrolls: Skyrim** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Tiny Barbarian DX** | _In Game_ | goes in game but emulation is slow. | [![](https://i.imgur.com/JZ03INUm.png)](https://i.imgur.com/JZ03INU.png) |
 | **TLOZ: Breath of the Wild**  | _Nothing_ | `Thread 5` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
