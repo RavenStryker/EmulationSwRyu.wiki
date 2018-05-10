@@ -9,10 +9,10 @@ List of games tested with the nearest current build. Just for informations...
 | **Disgaea 5** | _Emulator Error_ | `SetTerminateResult > (Userland_Assert)2162-1` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **DOOM** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Fire Emblem Warriors** | _Unimplemented Services_ | `dev/nvhost-as-gpu 4105 (#NVGPU_AS_IOCTL_UNMAP_BUFFER)` | ![](https://i.imgur.com/F2zcSAL.png) |
-| **Flog** | _Nothing_ | `Thread 4` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
+| **Flog** | _Nothing_ | Try to render something. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Has Been Heroes** | _Nothing_ | Loop of `SvcSignalProcessWideKey` because sync primitives where broken in the emulator. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Kirby Star Allies** | _Unimplemented Services_ | `SVC GetInfo:16 (PersonalMmHeapSize)` | ![](https://i.imgur.com/F2zcSAL.png) |
-| **Mario + Rabbids Kingdom Battle** | _CPU Instruction Error_ | `The instruction at 0x00000000095b1128 (opcode 0x4ea1f403) is undefined!` | ![](https://i.imgur.com/F2zcSAL.png) |
+| **Mario + Rabbids Kingdom Battle** | _CPU Instruction Error_ | `The instruction at 0x00000000095b124c (opcode 0x5f811120) is undefined!` | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Mario Kart 8** | _CPU Instruction Error_ | 32bit game not supported, `Tried to access unmapped address 0x00004287f2000006`. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Minecraft Story Mode** | _Nothing_ | `Thread 1` exit and ??. | ![](https://i.imgur.com/F2zcSAL.png) |
 | **Monster Hunter XX** | _CPU Instruction Error_ | 32bit game not supported. | ![](https://i.imgur.com/F2zcSAL.png) |
