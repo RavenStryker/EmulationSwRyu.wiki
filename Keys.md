@@ -1,5 +1,3 @@
-# Keys
-
 Keys are required for decrypting most of the file formats used by the Nintendo Switch.
 
  Keysets are stored as text files. These 2 filenames are automatically read:  
