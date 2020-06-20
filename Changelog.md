@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4740 - 2020-06-20
+### Added
+- Implemented aoc:u
+  - Supports loading AddOnContent - GUI to be implemented separately.
+
 ## 1.0.4739 - 2020-06-20
 ### Changed
 - Updated README.md file on Github
