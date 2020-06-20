@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4739 - 2020-06-20
+### Changed
+- Updated README.md file on Github
+  - No Ryujinx code changes
+
 ## 1.0.4728 - 2020-06-18
 ### Fixed
 - Incremented PTC version
