@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4751 - 2020-06-22
 ### Fixed
 - Fixed regression caused by wrong SB descriptor offset.
-  - Fixes issue introduced in PR 924 on Tokyo Mirage Sessions.
+  - Fixes crashes introduced in PR 924 on Tokyo Mirage Sessions.
 
 ## 1.0.4750 - 2020-06-22
 ### Changed
