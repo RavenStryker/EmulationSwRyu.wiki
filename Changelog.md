@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4759 - 2020-06-23
 ### Changed
 - Import DLC title key from ticket when loading into content manager
-  - Fixes crash related to DLC failing to decrypt
+  - Fixes crash due to DLC failing to decrypt
 - Removed profiled build task from Appveyor.
   
 
