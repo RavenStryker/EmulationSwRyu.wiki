@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4753 - 2020-06-22
+### Added
+- Implemented DLC management window.
+  - DLC is now fully supported and able to be fully managed through the GUI.
+
 ## 1.0.4752 - 2020-06-22
 ### Fixed
 - Copy the value of InputConfig to a new array before iterating. 
