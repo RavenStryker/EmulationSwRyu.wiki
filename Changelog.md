@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+### 1.0.4767 - 2020-06-26
+### Added
+- Games list sorting is now persistent across restarts.
+
+
+
 ## 1.0.4761 - 2020-06-23
 ### Added
 - Added VPMIN, VPMAX, VMVN (register).
