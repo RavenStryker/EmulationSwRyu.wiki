@@ -2,10 +2,11 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.4767 - 2020-06-26
-### Added
-- Games list sorting is now persistent across restarts.
-
-
+### Changed
+- Games list GUI changes:
+  - Sort-by method is now persistent across application restarts.
+  - Removed unused SaveDataPath to speed up game list loading.
+  - Vertical scrollbar position now resets to the top when titles finish loading.
 
 ## 1.0.4761 - 2020-06-23
 ### Added
