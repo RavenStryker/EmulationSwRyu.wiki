@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4796 - 2020-07-01
+### Changed
+- Removed dummy LLE project from Github
+
 ## 1.0.4767 - 2020-06-26
 ### Changed
 - Games list GUI changes:
