@@ -1,6 +1,3 @@
-# Ryujinx Configuration Guide **(Windows)**
-
-
 This article assumes you have already dumped your Nintendo Switch keys
 (prod.keys) and firmware file(s). This guide illustrates using a
 properly dumped recent game cartridge as an untrimmed XCI file to
