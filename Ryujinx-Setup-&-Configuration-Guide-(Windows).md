@@ -222,10 +222,11 @@ DLC.
 
 4.  You will now see your DLC in the *Ryujinx - DLC Manager* window.
     **Click *Save*** to save your configuration.\
-    ![image](https://user-images.githubusercontent.com/62343878/86278940-6c9df080-bb96-11ea-98e2-d3c871b388f8.png)\
+    ![image](https://user-images.githubusercontent.com/62343878/86286616-08822900-bba4-11ea-838e-eaf95c98d6dc.png)\
     \
-    Repeat this process, if you wish, for any other games you would like
-    to manage DLC for.
+    **Note: always drill down to see the proper status of the DLC .nca file you are managing. Checking and unchecking the .nca file is the way to enable and disable the DLC. The parent container (.nsp file) shows unchecked by default, even if the DLC is enabled.**  
+
+Repeat this process, if you wish, for any other games you would like to manage DLC for.
 
 Input Configuration
 ===================
