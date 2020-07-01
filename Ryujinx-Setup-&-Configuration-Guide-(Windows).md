@@ -13,7 +13,7 @@ from: <https://ryujinx.org/download>
 
 [System Requirements](#system-requirements)
 
-[Initial Setup - Placement of prod.keys](#initial-setup---placement-of-prod.keys)
+[Initial Setup - Placement of prod.keys](#initial-setup---placement-of-prodkeys)
 
 [Initial Setup Continued - Installation of Firmware](#initial-setup-continued---installation-of-firmware)
 
