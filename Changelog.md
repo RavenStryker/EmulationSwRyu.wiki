@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.4822 - 2020-07-03
 ### Added
-- Implemented new GUI options for managing PPTC on a per-game basis.
+- Implemented new GUI options for managing PPTC cache files on a per-game basis.
 
 ## 1.0.4821 - 2020-07-03
 ### Added
