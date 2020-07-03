@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4824 - 2020-07-03
+### Changed
+- Game list reloads now only occur if a configuration change to game directories has been made.
+
 ## 1.0.4823 - 2020-07-03
 ### Added
 - GUI update: it is now possible to choose the audio backend. 
