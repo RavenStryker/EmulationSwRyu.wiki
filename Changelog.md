@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4821 - 2020-07-03
+### Added
+- GUI update: it is now possible to add multiple game directories at once
+
 ## 1.0.4820 - 2020-07-03
 ### Added
 - Stubbed nifm IRequest GetAppletInfo to be consistent with current GetResult implementation.
