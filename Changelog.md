@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4823 - 2020-07-03
+### Added
+- GUI update: it is now possible to choose the audio backend. 
+  - The audio backend is set to OpenAL by default.
+
 ## 1.0.4822 - 2020-07-03
 ### Added
 - Implemented new GUI options for managing PPTC cache files on a per-game basis.
