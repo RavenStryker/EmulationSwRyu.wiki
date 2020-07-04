@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4829 - 2020-07-03
+### Changed
+- Reintroduce SoundIO as a fallback backend of OpenAL when not found.
+
 ## 1.0.4827 - 2020-07-03
 ### Changed
 - Fixed compilation warnings.
