@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4847 - 2020-07-04
+### Changed
+- Added support for command 10104 & 10105 and updated naming of the old variants to match Switchbrew.
+  - Fixes crash in Animal Crossing: New Horizons 1.3.0
+
 ## 1.0.4829 - 2020-07-03
 ### Changed
 - Reintroduce SoundIO as a fallback backend of OpenAL when not found.
