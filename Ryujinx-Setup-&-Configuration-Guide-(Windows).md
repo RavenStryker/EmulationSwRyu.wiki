@@ -326,6 +326,22 @@ To enable *Profiled Persistent Translation Cache*:
     *Enable Profiled Persistent Translation Cache*\
     ![image](https://user-images.githubusercontent.com/62343878/86279433-3b71f000-bb97-11ea-8bd2-0435ba8ece33.png)
 
+From time to time you may wish to examine or purge your PPTC cache files if you are experiencing PPTC-related issues.
+
+To open the PPTC cache file location:
+1.  With Ryujinx open, right-click the game in the game list whose PPTC cache files you wish to view. This will bring up a pop-up menu.
+
+2.  Navigate to _Cache Management_ > _Open the PPTC directory_
+
+    ![image](https://user-images.githubusercontent.com/62343878/86624278-486c5600-bf80-11ea-9de5-47340af14a0c.png)
+
+To purge the PPTC cache files:
+1.  With Ryujinx open, right-click the game in the game list whose PPTC cache files you wish to purge. This will bring up a pop-up menu.
+
+2.  Navigate to _Cache Management_ > _Purge the PPTC cache_
+
+    ![image](https://user-images.githubusercontent.com/62343878/86625047-ac434e80-bf81-11ea-9dd7-7f3465f8c0d2.png)
+
 Graphics Enhancements
 =====================
 
