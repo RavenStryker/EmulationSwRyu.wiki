@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4876 - 2020-07-08
+### Fixed
+- Resolved games crashing on launch in Windows 7 after enabling PPTC.
+
 ## 1.0.4864 - 2020-07-06
 ### Added
 - Added resolution scaling with GUI-configurable ratio.
