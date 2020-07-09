@@ -251,7 +251,7 @@ To enable mods:
 
 This will open the `AppData\Roaming\Ryujinx\mods\contents\<game ID>\` folder.
 
-2. Create a subfolder under the game id folder with an appropriate name conveying the mod you will be using i.e. name the folder "Lana" if you were using a mod to add a Lana skin to Mario Kart 8 Deluxe.
+2. Create a subfolder under the game id folder with an appropriate name conveying the mod you will be using. For instance, you might name the folder "Lana" if you were using a mod to add a Lana skin to Mario Kart 8 Deluxe.
 
 ![image](https://user-images.githubusercontent.com/62343878/87060018-3d573700-c1c7-11ea-82f8-3a54c788490c.png)
 
