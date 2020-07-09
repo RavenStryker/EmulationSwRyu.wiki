@@ -241,9 +241,9 @@ Various game mods are available from enthusiasts & content creators online. _Ryu
 4. RomFS Partition Replacement
 5. RomFS File Replacement
 
-**For a in-depth explanation of mods implementation & advanced usage options in _Ryujinx_, check the description in the original PR [here](https://github.com/Ryujinx/Ryujinx/pull/1249)**.
+**For an in-depth explanation of the mods implementation & advanced usage options in _Ryujinx_, check the description in the original PR [here](https://github.com/Ryujinx/Ryujinx/pull/1249)**.
 
-To enable partition/file replacement mods for a particular game:
+To enable mods:
 
 1. With _Ryujinx_ open, right-click on the game you wish to manage mods for and click _Open Mods Directory_.
 
