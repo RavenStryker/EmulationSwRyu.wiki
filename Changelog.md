@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4880 - 2020-07-09
+### Added
+- Implemented modding support based on Atmosphere's implementation.
+
 ## 1.0.4876 - 2020-07-08
 ### Fixed
 - Resolved issue where games were crashing on launch in Windows 7 after enabling PPTC.
