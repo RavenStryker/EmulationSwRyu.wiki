@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4889 - 2020-07-10
+### Added
+- Implemented logical operation registers & functionality.
+  - Fixes interior lighting volumes in Xenoblade Chronicles 2 and Xenoblade Chronicles: Definitive Edition.
+
 ## 1.0.4880 - 2020-07-09
 ### Added
 - Implemented modding support based on Atmosphere's implementation.
