@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4906 - 2020-07-11
+### Added
+- Implemented initial support for FMV/in-game videos (NVDEC).
+
 ## 1.0.4902 - 2020-07-10
 ### Fixed
 - Corrected bug introduced in 1.0.4893 (PR 1358).
