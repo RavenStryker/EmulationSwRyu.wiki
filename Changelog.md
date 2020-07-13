@@ -9,7 +9,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4920 - 2020-07-13
 ### Changed
 - Miscellaneous CPU instruction additions and fixes.
-  - Fixes issues in FATE/Extella and Snipperclips Plus.
+  - Fixes issues in FATE/Extella and improves behavior in Snipperclips/Snipperclips Plus.
 
 ## 1.0.4918 - 2020-07-13
 ### Fixed
