@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4921 - 2020-07-13
 ### Changed
 - Modified depth stencil format copy compatibility check to check for equivalent color formats.
-  - Fixes broken fog on Pokémon Sword/Shield.
+  - Fixes broken fog on Pokémon Sword/Shield and Super Mario Odyssey.
 
 ## 1.0.4920 - 2020-07-13
 ### Changed
