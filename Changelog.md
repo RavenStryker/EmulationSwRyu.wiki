@@ -8,7 +8,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.4918 - 2020-07-13
 ### Fixed
-- Miscellaenous CPU instruction optimizations.
+- Miscellaneous CPU instruction optimizations.
   - Fixes issues in Monster Hunter (all versions) and Ni No Kuni (needs other instructions)
 
 ## 1.0.4916 - 2020-07-13
