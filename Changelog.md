@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.4936 - 2020-07-14
 ### Fixed
-- Fixes a crash involving mod loading when launching unpacked games.
+- Fixes a crash involving the loading of mods when launching unpacked games.
 
 ## 1.0.4921 - 2020-07-13
 ### Changed
