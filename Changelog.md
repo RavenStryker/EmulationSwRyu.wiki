@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4937 - 2020-07-14
+### Added
+- Implemented partial transform feedback support.
+  - Fixes grass in Xenoblade Chronicles: Definitive Edition and resolves other TFB-related issues in other games.
+
 ## 1.0.4936 - 2020-07-14
 ### Fixed
 - Fixes a crash involving the loading of mods when launching unpacked games.
