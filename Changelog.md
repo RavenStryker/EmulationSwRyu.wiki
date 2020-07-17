@@ -10,11 +10,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - Added Vadd and Vsub Wide CPU instructions.
  - Fixes missing opcode crashes in Duke Nukem 3D: 20th Anniversary World Tour and other games.
 
-## 1.0.4947 - 2020-07-16
-### Added
-- Added Vadd and Vsub Wide CPU instructions.
- - Fixes missing opcode crashes in Duke Nukem 3D: 20th Anniversary World Tour and other games.
-
 ## 1.0.4946 - 2020-07-16
 ### Changed
 - Improve kernel IPC related syscalls. Should not affect any games.
