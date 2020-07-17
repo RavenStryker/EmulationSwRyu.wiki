@@ -22,7 +22,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4945 - 2020-07-16
 ### Fixed
 - Fixed resource limit reserve taking too long.
-  - Fixes some LEGO and other games that suffered from the following error on boot: HLE.HostThread.0 KernelSvc PrintResult: SetHeapSize64 returned error ResLimitExceeded.
+  - Fixes games that suffered from the following error on boot: HLE.HostThread.0 KernelSvc PrintResult: SetHeapSize64 returned error ResLimitExceeded.
 
 ## 1.0.4941 - 2020-07-15
 ### Fixed
