@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.4957 - 2020-07-17
+### Changed
+- No longer prints guest stack trace for svcBreak debug calls.
+  - Fixes issues on some games that call svcBreak with the debug flag set.
+
 ## 1.0.4952 - 2020-07-17
 ### Fixed
 - Miscellaneous ARM32 instruction fixes.
