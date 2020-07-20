@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.4969 - 2020-07-19
 ### Fixed
-- Implemented a small bit of code missing from 1.0.4964 (PR 1397), now ensuring that all HLE ipc sessions will be disposed when needed.
+- Implemented a small part missing from 1.0.4964 (PR 1397), now ensuring that all HLE ipc sessions will be disposed when needed.
 
 ## 1.0.4964 - 2020-07-19
 ### Changed
