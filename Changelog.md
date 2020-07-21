@@ -9,7 +9,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.4980 - 2020-07-20
 ### Fixed
 - Fixed an issue with IDeliveryCacheProgressService GetEvent introduced in 1.0.4948 (PR 1362).
-   - Fixes a regression in Super Smash Bros. Ultimate
+   - Fixes a regression in Super Smash Bros. Ultimate.
 
 ## 1.0.4969 - 2020-07-19
 ### Fixed
