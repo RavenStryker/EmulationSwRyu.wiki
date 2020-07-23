@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5004 - 2020-07-23
+### Fixed
+- Fixed full-screen toggle issues.
+
 ## 1.0.5003 - 2020-07-23
 ### Added
 - Implemented GetIndirectLayerImageRequiredMemoryInfo call from vi service.
