@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5003 - 2020-07-23
+### Added
+- Implemented GetIndirectLayerImageRequiredMemoryInfo call from vi service.
+  - Fixes missing service crashes in Dark Souls Remastered and God Eater 3.
+
 ## 1.0.5000 - 2020-07-21
 ### Added
 - Implemented/stubbed some calls to the am service.
