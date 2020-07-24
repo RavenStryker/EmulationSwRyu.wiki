@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5021 - 2020-07-24
+### Changed
+- Minor miscellaneous fixes and code cleanup. 
+
 ## 1.0.5011 - 2020-07-23
 ### Added
 - Updated LibHac to version 0.11.3.
