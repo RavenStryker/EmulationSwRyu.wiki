@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5044 - 2020-07-25
 ### Added
 - Implemented BGRA texture support.
-  - Fixes incorrect texture colors (often manifesting as blue skin/blue tint issues) on affected games including (but not limited to) Valkyria Chronicles 4, Resident Evil 4, Onimusha Warlords, and Memories Off ~Innocent Fille~.
+  - Fixes incorrect texture colors (often manifesting as blue skin/blue tint issues) on affected games including (but not limited to) Valkyria Chronicles 4, Resident Evil 4, Onimusha Warlords, and Memories Off ~ Innocent Fille ~.
 
 ## 1.0.5034 - 2020-07-25
 ### Fixed
