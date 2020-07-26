@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5047 - 2020-07-26
+### Changed
+- Polygon offset clamp value is now set by the game if the host supports it. Should not affect any games.
+
 ## 1.0.5044 - 2020-07-25
 ### Added
 - Implemented BGRA texture support.
