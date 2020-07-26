@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5044 - 2020-07-25
+### Added
+- Implemented BGRA texture support.
+  - Fixes incorrect texture colors (often manifesting as blue skin/blue tint issues) on affected games including Valkyria Chronicles 4.
+
 ## 1.0.5034 - 2020-07-25
 ### Fixed
 - Incremented PPTC version, which was missed in 1.0.5021 (PR 1410).
