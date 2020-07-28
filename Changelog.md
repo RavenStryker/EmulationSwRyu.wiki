@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5072 - 2020-07-28
+### Fixed
+- Fixed a shader regression on Intel iGPUs (and possibly AMD GPUs) by reverting layout changes introduced in 1.0.4937 (PR 1370). NOTE: transform feedback is not going to work on Intel iGPUs in Windows.
+
 ## 1.0.5071 - 2020-07-28
 ### Added
 - Implemented alpha test using legacy functions using an OpenGL compatibility profile. This will bridge the gap until alpha test is re-implemented via pixel shaders later on once a disk shader cache exists in Ryujinx.
