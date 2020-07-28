@@ -6,7 +6,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - Implemented alpha test using legacy functions using an OpenGL compatibility profile. This will bridge the gap until alpha test is re-implemented via pixel shaders later on once a disk shader cache exists in Ryujinx.
   - Fixes alpha test issues on games including Mega Man 11 (black eyes, etc.).
 
-
 ## 1.0.5070 - 2020-07-28
 ### Added
 - Implemented VIC BGRA output surface format.
