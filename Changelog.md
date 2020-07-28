@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5070 - 2020-07-28
 ### Added
 - Implemented VIC BGRA output surface format
-  - Fixes swapped/incorrect colors during video decoding on some games including The Caligula Effect.
+  - Fixes swapped/incorrect colors during video decoding on games requiring it, including The Caligula Effect.
 
 ## 1.0.5049 - 2020-07-26
 ### Added
