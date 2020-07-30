@@ -1,9 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5090 - 2020-07-30
-### Added
-- Implemented inline memory load/store, improving the speed of exclusive and ordered memory accesses.
+## 1.0.5094 - 2020-07-30
+### Fixed
+- Fixed WMI exception errors on startup.
 
 ## 1.0.5088 - 2020-07-30
 ### Changed
