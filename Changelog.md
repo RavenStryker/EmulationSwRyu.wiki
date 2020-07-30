@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5087 - 2020-07-29
 ### Changed
-- Refactored shader translator ShaderConfig and reduce number of out args.
+- Refactored shader translator ShaderConfig and reduced number of out args.
   - Improves code without changing any functionality.
 
 ## 1.0.5086 - 2020-07-29
