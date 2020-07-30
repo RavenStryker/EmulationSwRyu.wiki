@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5088 - 2020-07-30
 ### Changed
-- Changed logging to print the guest stack trace on several crash conditions, making troubleshooting easier.
+- Changed logging to print the guest stack trace on several crash conditions, which will provide necessary troubleshooting information.
 
 ## 1.0.5087 - 2020-07-29
 ### Changed
