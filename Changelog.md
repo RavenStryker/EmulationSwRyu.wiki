@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5105
+## 1.0.5105 - 2020-07-31
 ### Added
 - Added stub for ReadSaveDataFileSystemExtraDataWithMaskBySaveDataAttribute call.
   - Fixes missing service crash in Animal Crossing: New Horizons 1.4.0; "ignore Missing Services" no longer needs to be enabled.
