@@ -1,7 +1,6 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-
 ## 1.0.5115 - 2020-08-01
 ### Added
 - Implemented IServiceCreator::GetPlayHistoryRegistrationKey call.
