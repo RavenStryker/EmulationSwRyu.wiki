@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5115 - 2020-08-01
 ### Added
 - Implemented IServiceCreator::GetPlayHistoryRegistrationKey call.
-  - Fixes missing service crashes on Diablo III: Eternal Collection, BLAZBLUE CENTRALFICTION, and other games that utilize this call.
+  - Fixes missing service crashes on Diablo III: Eternal Collection, BLAZBLUE CENTRALFICTION, The Escapists 2, and other games that utilize this call.
 
 ## 1.0.5105 - 2020-07-31
 ### Added
