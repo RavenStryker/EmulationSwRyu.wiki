@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5110 - 2020-08-02
+## 1.0.5119 - 2020-08-02
 ### Added
 - Facilitated OpenGL debug logging that can be configured via the GUI. This is for development use only.
 
