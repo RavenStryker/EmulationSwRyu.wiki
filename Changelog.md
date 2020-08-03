@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5122 - 2020-08-02
 ### Added
 - Implemented software keyboard GTK frontend. 
-  - Enables the user to enter a custom player name when prompted instead of having the default "Ryujinx" name hardcoded in.
+  - Enables the user to enter a custom player name when prompted instead of having the default "Ryujinx" name hardcoded in, as well as input custom text any time the user is prompted throughout the game play experience.
 
 ## 1.0.5119 - 2020-08-02
 ### Added
