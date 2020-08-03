@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5122 - 2020-08-02
+### Added
+- Implemented software keyboard GTK frontend. 
+  - Enables the user to enter in a custom player name when prompted instead of having the default "Ryujinx" name hardcoded in.
+
 ## 1.0.5119 - 2020-08-02
 ### Added
 - Facilitated OpenGL debug logging that can be configured via the GUI. This is for development use only.
