@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5138 - 2020-08-06
+### Changed
+- Silenced several build warnings (for those who build their own version of Ryujinx) and performed minor code cleanup.
+
 ## 1.0.5131 - 2020-08-04
 ### Changed
 - Miscellaneous CPU emulation code optimization. There should not be any noticeable changes in emulator performance.
