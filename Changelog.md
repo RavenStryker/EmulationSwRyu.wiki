@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5142 - 2020-08-07
+### Added
+- Added issue templates on the Ryujinx GitHub site. No emulator code was changed.
+
 ## 1.0.5140 - 2020-08-07
 ### Changed
 - Renamed openGL debug logging option "performance" to "slowdowns" to reduce the likelihood of an end user, believing there to be some sort of associated performance gain in the emulator, errantly enabling the option.
