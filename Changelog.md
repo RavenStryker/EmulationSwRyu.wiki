@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5143 - 2020-08-08
+### Added
+- Forwarded OpenSaveDataInfoReaderOnlyCacheStorage call to OpenSaveDataInfoReaderWithFilter.
+  - Fixes a missing service crash in Mortal Kombat 11. The game now boots to the title screen.
+
 ## 1.0.5142 - 2020-08-07
 ### Added
 - Added issue templates on the Ryujinx GitHub site. No emulator code was changed.
