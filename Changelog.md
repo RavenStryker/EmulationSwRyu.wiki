@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5144 - 2020-08-08
+### Fixed
+- Miscellaneous CPU emulation fixes.
+
 ## 1.0.5143 - 2020-08-08
 ### Added
 - Forwarded OpenSaveDataInfoReaderOnlyCacheStorage call to OpenSaveDataInfoReaderWithFilter.
