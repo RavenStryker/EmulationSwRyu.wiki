@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5155 - 2020-08-09
+### Changed
+- Changed default audio backend to be OpenAL by default. If OpenAL is not found, it will default to SoundIO.
+  - Resolves audio renderer crashes due to Dummy being selected by default.
+
 ## 1.0.5152 - 2020-08-09
 ### Fixed
 - Incremented PPTC version, which was missed in 1.0.5144 (PR 1433).
