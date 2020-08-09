@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5152 - 2020-08-09
+### Fixed
+- Incremented PPTC version, which was missed in 1.0.5144 (PR 1433).
+
 ## 1.0.5144 - 2020-08-08
 ### Fixed
 - Miscellaneous CPU emulation fixes.
