@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5167 - 2020-0812
+## 1.0.5167 - 2020-08-12
 ### Fixed
 - Fixed the InitializeBluetoothLe call which previously did not return any event handle.
 
