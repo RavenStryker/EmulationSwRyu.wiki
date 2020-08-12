@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5167 - 2020-0812
+### Fixed
+- Fixed the InitializeBluetoothLe call which previously did not return any event handle.
+
 ## 1.0.5155 - 2020-08-09
 ### Changed
 - Changed default audio backend to be OpenAL by default. If OpenAL is not found, it will default to SoundIO.
