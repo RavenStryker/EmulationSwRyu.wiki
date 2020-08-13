@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5175 - 2020-08-13
+### Fixed
+- The Purge PPTC cache option now purges all versioned PPTC caches for a particular game; previously it was only purging the PPTC cache for the currently selected game version e.g. 1.0.3.
+
 ## 1.0.5173 - 2020-08-13
 ### Fixed
 - Fixed MacroJIT SubtractWithBorrow Alu Reg Operation.
