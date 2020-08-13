@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5173 - 2020-08-13
 ### Fixed
 - Fixed MacroJIT SubtractWithBorrow Alu Reg Operation.
-  - Resolves black screen & memory leak issues with Duke Nukem 3D: 20th Anniversary World Tour and possibly other games. 
+  - Resolves black screen & memory leak issues with Duke Nukem 3D: 20th Anniversary World Tour and a crash on launch in Waifu Uncovered. 
 
 ## 1.0.5171 - 2020-08-12
 ### Added
