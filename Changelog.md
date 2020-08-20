@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5200 - 2020-08-19
+### Fixed
+- Fixed some build warnings and debug asserts caused by uninitialized fields on the VP9 decoder.
+  - Does not affect gameplay or performance in any way.
+
 ## 1.0.5191 - 2020-08-18
 ### Added
 - Implemented IManagerForApplication calls and IAsyncContext.
