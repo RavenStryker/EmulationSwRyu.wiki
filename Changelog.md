@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5221 - 2020-08-23
 ### Changed
-- HID now allows reconfiguration controllers during runtime! No need to restart emulation.
+- HID now allows reconfiguration of controllers during runtime! No need to restart emulation.
 - Controller Applet now supports multiple controllers
   - Mario Tennis Aces console multiplayer now works properly. Other games that had similar issues with the controller applet should also be working now.
 - Controller Applet now displays a Message dialog indicating config issues if any, and waits for user to correct them.
