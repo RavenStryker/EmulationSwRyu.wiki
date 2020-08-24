@@ -51,7 +51,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   At least 8GB RAM
 
--   A video card/GPU that supports OpenGL 4.4 or higher.
+-   A video card/GPU that supports OpenGL 4.4 or higher
 
 -   [OpenAL binaries](https://www.openal.org/downloads/oalinst.zip) --
     these only need to be installed if you are experiencing
