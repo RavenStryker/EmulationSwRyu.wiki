@@ -11,7 +11,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - Auto-reassignment is dialed back (wasn't assigning valid configs most of the time anyway) to rely more on Controller Applet.
 - Fun change: Adds official LED patterns to Player IDs
 - Misc change: Hotkey toggles (such as Vsync) now only work when Emu window is focused.
-- **NEW** Controller Setup Window now only shows valid options for respective types e.g. prevents setting up Pro Controller to Handheld
+- Controller Setup Window now only shows valid options for respective types e.g. prevents setting up Pro Controller to Handheld
 
 ## 1.0.5200 - 2020-08-19
 ### Fixed
