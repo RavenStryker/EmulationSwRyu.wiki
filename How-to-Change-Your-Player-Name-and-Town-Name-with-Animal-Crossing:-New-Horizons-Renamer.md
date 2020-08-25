@@ -2,7 +2,7 @@
 
 ## For those of you who downloaded the Animal Crossing: New Horizons save file from our Patreon and want to take advantage of the new multiplayer support, this game requires that your player name and town be renamed to something unique. This guide will show you how!
 
-**Note:** New Horizons Renamer will automatically back up your current save (to a unique bak-**** subfolder) when launched.
+**Note:** New Horizons Renamer will automatically back up your current save (to a unique bak-**** subfolder) when launched. For more information on this utility, click [here](https://github.com/riperiperi/NewHorizonsRenamer/releases/tag/v1.0.1) to visit the developer's site.
 
 1. Download New Horizons Renamer from [here](https://github.com/riperiperi/NewHorizonsRenamer/releases/download/v1.0.1/NewHorizonsRenamer-v1.0.1.zip) and extract it.
 
