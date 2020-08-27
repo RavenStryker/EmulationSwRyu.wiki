@@ -4,7 +4,8 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5239 - 2020-08-27
 ### Fixed
 - Fixed inverted downmixing of center and LFE channels.
-  - Resolves missing background music in Mario Tennis Aces, missing voices in Fire Emblem: Three Houses and Resident Evil: Revelations, and other similarly affected games. 
+  - Resolves missing background music in Mario Tennis Aces, missing voices in Fire Emblem: Three Houses and Resident Evil: Revelations, and other 
+ missing audio in similarly affected games. 
 
 ## 1.0.5221 - 2020-08-23
 ### Changed
