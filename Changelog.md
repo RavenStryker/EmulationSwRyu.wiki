@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5246 - 2020-08-29
+### Fixed
+- Fixed a page count calculation regression introduced in 1.0.4453 (PR 856).
+  - Resolves a bug found in deko3d homebrew. There are no known games affected by the bug or this fix.
+
 ## 1.0.5239 - 2020-08-27
 ### Fixed
 - Fixed inverted downmixing of center and LFE channels.
