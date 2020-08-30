@@ -67,6 +67,9 @@ In order to use *Ryujinx* your computer will need:
 Initial Setup - Placement of prod.keys
 ======================================
 
+**NEW: Ryujinx now supports [portable mode!](#portable-mode) If you enable portable mode, note that any time the %appdata% folder is referenced in the guide below, it is referring to your custom data folder.**
+
+
 1.  Now that you've downloaded the *Ryujinx* archive, open it and
     extract the contents of the publish folder onto your hard drive in
     the location of your choice.
