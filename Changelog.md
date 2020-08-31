@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5255
+### Added
+- Implemented fixed point variants Scvtf_S_Fixed & Ucvtf_S_Fixed with Tests.
+  - Resolves missing opcode errors in a particular Switch homebrew application.
+
 ## 1.0.5251 - 2020-08-30
 ### Changed
 - Removed the unused Ryujinx.Debugger project.
