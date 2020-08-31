@@ -1,7 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5255
+## 1.0.5256 - 2020-08-31
+### Changed
+- Miscellaneous CPU code optimization.
+
+## 1.0.5255 - 2020-08-31
 ### Added
 - Implemented fixed point variants Scvtf_S_Fixed & Ucvtf_S_Fixed with Tests.
   - Resolves missing opcode errors in a particular Switch homebrew application.
