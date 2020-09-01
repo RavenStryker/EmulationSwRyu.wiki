@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5258 - 2020-08-31
+### Changed
+- Miscellaneous GPU code refactoring/improvement.
+
 ## 1.0.5256 - 2020-08-31
 ### Changed
 - Miscellaneous CPU code optimization.
