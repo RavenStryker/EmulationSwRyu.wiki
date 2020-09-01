@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5270 - 2020-09-01
+### Fixed
+- Miscellaneous CPU code fixes.
+  - Resolves a PPTC related crash during PPTC compilation.
+
 ## 1.0.5269 - 2020-09-01
 ### Fixed
 - Miscellaneous shader instruction fixes.
