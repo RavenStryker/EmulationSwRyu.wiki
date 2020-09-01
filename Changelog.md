@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5271 - 2020-09-01
+### Changed
+- Updated LibHac to version 0.12.0. General improvements to system stability and backend file system fixes & enhancements.
+  - Support reading NCA0 files and decrypted NCAs.
+  - Improves the performance of some save data operations when large numbers of save data exist.
+
 ## 1.0.5270 - 2020-09-01
 ### Fixed
 - Miscellaneous CPU code fixes.
