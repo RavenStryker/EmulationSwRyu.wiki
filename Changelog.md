@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5269 - 2020-09-01
+### Fixed
+- Miscellaneous shader instruction fixes.
+  - Resolves incorrect dithering pattern in Super Mario Odyssey.
+
 ## 1.0.5266 - 2020-09-01
 ### Changed
 - Reworked in-application user error prompts regarding keys & firmware to be more meaningful to the end user.
