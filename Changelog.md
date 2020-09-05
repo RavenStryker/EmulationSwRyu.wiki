@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5292 - 2020-09-05
 ### Changed
-- Removed redundant sentence in README.ME. No emulator code changes.
+- Removed redundant sentence in README.MD. No emulator code changes.
 
 ## 1.0.5271 - 2020-09-01
 ### Changed
