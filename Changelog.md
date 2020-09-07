@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5306 - 2020-09-06
+### Changed
+- Miscellaneous CPU emulation code optimization.
+
 ## 1.0.5305 - 2020-09-06
 ### Fixed
 - Fixed issue with music playing on only the left channel in several games using REV8 including Fairy Tail, SEGA AGES Sonic the Hedgehog 2, Family Mysteries: Poisonous Promises, and Harukanaru Toki no Naka de 7.
