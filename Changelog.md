@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5374 - 2020-09-19
+### Fixed
+- Fixes threshold for control stick buttons reported to games.
+
 ## 1.0.5346 - 2020-09-12
 ### Fixed
 - Fixes debug Config.json using resolution scaling 2x by default.
