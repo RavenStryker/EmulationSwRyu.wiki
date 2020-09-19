@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5381 - 2020-09-19
+### Fixed
+- Better viewport flipping method.
+  - Fixes upside down screen on some games on AMD, Intel and old NVIDIA GPUs. Example: Fire Emblem Three Houses on AMD.
+- Better depth mode detection method.
+  - Fixes lighting issues in a few games, including Zelda Link's Awakening and Burnout Paradise Remastered.
+
 ## 1.0.5374 - 2020-09-19
 ### Fixed
 - Fixes threshold for control stick buttons reported to games.
