@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5388 - 2020-09-19
+### Added
+- Stubbed several Begin/EndBlockingHomeButton calls.
+  - Fixes network related crashes in ARMS.
+
 ## 1.0.5387 - 2020-09-19
 ### Added
 - Stubbed SetShimLibraryVersion service call.
