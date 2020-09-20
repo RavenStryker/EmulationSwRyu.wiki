@@ -1,7 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5390 - 2020-09-19
+## 1.0.5391 - 2020-09-19
+### Added
+- Stubbed/implemented ListQualifiedUsers and SetTouchScreenConfiguration calls.
+  - Fixes missing service crashes in Clubhouse Games: 51 Worldwide Classics, Cyber Protocol, Bulletstorm: Duke of Switch Edition, Catherine Full Body, Truck & Logistics Simulator, CONTRA: ROGUE CORPS, Warhammer 40,000: Space Wolf, Borderlands 2: Game of the Year Edition, Our Two Bedroom Story, Grandia HD Collection, XCOM 2 Collection, Kissed by the Highest Bidder, Love Letter from Thief X, Baldur's Gate and Baldur's Gate II: Enhanced Editions, Planescape: Torment and Icewind Dale: Enhanced Editions, Psikyo Shooting Stars Alpha, Psikyo Shooting Stars Bravo, LA-MULANA 1&2, and possibly other games that are not yet tested in the Ryujinx game compatibility list.
+
+# 1.0.5390 - 2020-09-19
 ### Changed
 - Moved the "Open Logs Folder" function/button out from the application's Settings window and instead placed it under the main window File > menu.
 
