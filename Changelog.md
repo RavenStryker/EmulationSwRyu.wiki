@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5387 - 2020-09-19
+### Added
+- Stubbed SetShimLibraryVersion service call.
+  - Fixes missing service crash in Puzzle Book.
+
 ## 1.0.5386 - 2020-09-19
 ### Fixed
 - Fixes stack overflow crash in a few games, including Blaster Master Zero 2 and Terraria.
