@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5390 - 2020-09-19
+### Changed
+- Moved the "Open Logs Folder" function/button out from the application's Settings window and instead placed it under the main window File > menu.
+
 ## 1.0.5389 - 2020-09-19
 ### Added
 - Stubbed/implemented GetCompletionEvent and AddPlayHistory calls.
