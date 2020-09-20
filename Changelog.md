@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5389 - 2020-09-19
+### Added
+- Stubbed/implement GetCompletionEvent and AddPlayHistory calls.
+  - Fixes missing service crash in Worms W.M.D.
+
 ## 1.0.5388 - 2020-09-19
 ### Added
 - Stubbed several Begin/EndBlockingHomeButton calls.
