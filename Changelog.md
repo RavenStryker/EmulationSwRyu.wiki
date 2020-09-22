@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5396 - 2020-09-21
+## 1.0.5398 - 2020-09-21
 ### Fixed
 - Fixed a texture bug revealed by 1.0.5326 (PR 1408).
   - Resolves graphical regressions in Hatsune Miku: Project DIVA Mega mix and a few other games.
