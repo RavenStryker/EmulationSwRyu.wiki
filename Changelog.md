@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5417 - 2020-09-23
+### Changed
+- Return "NotAvailable" when no UserChannel data is present.
+  - Fixes a crashing regression in Splatoon 2 and Super Kirby Clash (among possible others) introduced in 1.0.5396 (PR 1560).
+
 ## 1.0.5414 - 2020-09-23
 ### Changed
 - Audio renderer services are now processed in a separate thread.
