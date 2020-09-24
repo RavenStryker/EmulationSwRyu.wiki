@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5418 - 2020-09-23
 ### Changed
 - Implemented small indexed draws and primitive topology override. This affects graphics emulation for games that use the Vulkan API on the Switch.
-  - Enables graphics to be rendered on Turok 2 and Doom 64.
+  - Enables graphics to be rendered on Turok 2, Doom 64, and other games that use the Vulkan API.
 - Miscellaneous minor gpu fixes.
 
 ## 1.0.5417 - 2020-09-23
