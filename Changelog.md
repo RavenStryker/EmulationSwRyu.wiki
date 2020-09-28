@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5442 - 2020-09-26
+### Added
+- Implemented a basic error applet.
+  - Fixes crashes in REKT and Ghost Blade HD, both of which are now considered playable.
+  - Adds certain necessary functionality for LDN.
+
 ## 1.0.5439 - 2020-09-26
 ### Changed
 - Changed texture copy handling to avoid issues with overlapping textures.
