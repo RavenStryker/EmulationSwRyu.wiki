@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5459 - 2020-09-29
 ### Added
 - Implemented motion controls.
-  - See https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#motion-controls for a guide on usage.
+  - See https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#motion-controls for a usage guide.
 
 ## 1.0.5457 - 2020-09-29
 ### Changed
