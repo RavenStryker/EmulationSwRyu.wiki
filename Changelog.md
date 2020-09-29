@@ -5,7 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Added
 - Implemented auto-updater functionality.
   - Ryujinx will now check on startup for the latest official master build and download & install it. It can also be performed by clicking Help > Check for Updates.
-  - You may disable the 'check for updates on launch' function in Options> Settings > General tab.
+  - You may disable the 'Check for updates on launch' function in Options> Settings > General tab.
 
 ## 1.0.5442 - 2020-09-27
 ### Added
