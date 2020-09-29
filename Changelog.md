@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5459 - 2020-09-29
+### Added
+- Implemented motion controls.
+  - See https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#motion-controls for a guide on usage.
+
 ## 1.0.5457 - 2020-09-29
 ### Changed
 - Modified the auto-updater to not notify for an update if the Appveyor package is still building on the website.
