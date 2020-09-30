@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5468 - 2020-09-30
+### Changed
+- Miscellaneous legacy code cleanup.
+
 ## 1.0.5459 - 2020-09-29
 ### Added
 - Implemented motion controls.
