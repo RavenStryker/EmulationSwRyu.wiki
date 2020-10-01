@@ -1,9 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5476 - 2020-09-30
+### Fixed
+- Fixed a bug in GetStream. This function is not currently used but may be used in the future.
+
 ## 1.0.5468 - 2020-09-30
 ### Changed
-- Miscellaneous legacy code cleanup.
+- Miscellaneous legacy CPU code cleanup.
 
 ## 1.0.5459 - 2020-09-29
 ### Added
