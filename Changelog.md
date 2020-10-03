@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5485 - 2020-10-02
+### Changed
+- Improved BRX target detection heuristics.
+  - Koi no Hanasaku Hyakkaen now renders properly. This may also potentially affect other games.
+
 ## 1.0.5480 - 2020-10-01
 ### Fixed
 - Support 2D array ASTC texture decoding.
