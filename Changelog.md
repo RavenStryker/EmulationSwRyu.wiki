@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5492 - 2020-10-09
 ### Fixed
-- Fixed an issue where attempting to stop emulation while playing an embedded game within a multi-game collection would insteadcause emulation to restart.
+- Fixed an issue where attempting to stop emulation while playing an embedded game within a multi-game collection would instead cause emulation to restart.
 
 ## 1.0.5485 - 2020-10-02
 ### Changed
