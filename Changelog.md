@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5493 - 2020-10-09
+### Added
+- Added a confirmation dialog prompt to the user when attempting to close the emulator while a game is being emulated.
+
 ## 1.0.5492 - 2020-10-09
 ### Fixed
 - Fixed an issue where attempting to stop emulation while playing an embedded game within a multi-game collection would instead cause emulation to restart.
