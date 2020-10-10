@@ -4,8 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5496 - 2020-10-10
 ### Changed
 - Disabled the async buffer in SurfaceFlinger.
-  - Fixes a memory corruption on Super Mario All-Stars 3D, which now has improved compatibility but still does not go in-game without modifications.
-  - May fix crashes on other games.
+  - Fixes a memory corruption on Super Mario All-Stars 3D, which now has improved compatibility but still does not go in-game without modifications. May also fix crashes on other games.
 
 ## 1.0.5493 - 2020-10-09
 ### Added
