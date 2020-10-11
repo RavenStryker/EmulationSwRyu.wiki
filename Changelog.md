@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5499 - 2020-10-11
 ### Fixed
 - Fixed NVDEC FFMPEG related crash that could occur when frame sizes change.
-  - Fixes random crashes in Super Mario 3D All-Stars main menu/launcher.
+  - Resolves random crashes in Super Mario 3D All-Stars main menu/launcher.
 
 ## 1.0.5496 - 2020-10-10
 ### Changed
