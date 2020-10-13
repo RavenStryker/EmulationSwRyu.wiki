@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5522 - 2020-10-13
+### Added
+- Implemented several 32-bit CPU instructions.
+  - Super Mario Galaxy is now bootable inside Super Mario 3D All-Stars.
+
 ## 1.0.5517 - 2020-10-13
 ### Fixed
 - Fixed incorrect OpenGL BlendFunc enumeration values
