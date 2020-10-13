@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5525 - 2020-10-13
+### Fixed
+- Fixed LOP3 (cbuf) shader instruction encoding.
+  - Resolves rendering issues on DOOM 64. The game is now playable.
+
 ## 1.0.5523 - 2020-10-13
 ### Changed
 - Replaced "Host FPS" counter with GPU Command Queue Load reading "FIFO %".
