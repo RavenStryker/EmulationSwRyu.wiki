@@ -14,7 +14,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Added
 - Implemented several 32-bit CPU instructions.
   - Super Mario Galaxy is now bootable inside Super Mario 3D All-Stars.
-  - Fixes missing opcode crashes on Dies irae Amantes amentes and Sky Gamblers: Storm Raiders. Note: neither of these games are able to go in-game still.
+  - Fixes missing opcode crashes on Dies irae Amantes amentes and Sky Gamblers: Storm Raiders. Note: neither of these games are able to go in-game still, but Sky Gamblers: Storm Raiders now boots, playing music briefly at a black screen.
 
 ## 1.0.5517 - 2020-10-13
 ### Fixed
