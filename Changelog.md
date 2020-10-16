@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5543 - 2020-10-16
+### Changed
+- Improved texture/buffer modification detection and flushing methods.
+  - Fixes missing thumbnail pictures in many games as well as the passport photo on Animal Crossing: New Horizons.
+  - Fixes broken logic in Snipperclips and Pooplers and potentially other games that use similar logic.
+
 ## 1.0.5525 - 2020-10-13
 ### Fixed
 - Fixed LOP3 (cbuf) shader instruction encoding.
