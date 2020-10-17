@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5545 - 2020-10-17
+### Fixed
+- Miscellaneous geometry shader fix. No known changes in games.
+
 ## 1.0.5543 - 2020-10-16
 ### Changed
 - Improved texture/buffer modification detection and flushing methods.
