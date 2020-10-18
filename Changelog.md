@@ -9,7 +9,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Changed
 - Improved texture/buffer modification detection and flushing methods.
   - Fixes missing thumbnail pictures in many games as well as the passport photo on Animal Crossing: New Horizons.
-  - Fixes broken logic in Snipperclips/Plus, Pooplers and potentially other games that use similar logic.
+  - Fixes broken logic in Snipperclips/Plus, Pooplers, Shanky: The Vegan's Nightmare and potentially other games that use similar logic.
 
 ## 1.0.5525 - 2020-10-13
 ### Fixed
