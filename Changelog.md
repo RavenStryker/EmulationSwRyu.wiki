@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5548 - 2020-10-20
+### Fixed
+- Changed buffer textures to ensure storage is set when binding an image.
+  - Fixes Pascal (NVIDIA GTX 10-series) GPUs suffering a driver crash when booting Unreal Engine 4 games. Note: there are still remaining issues with UE4 games to be ironed out in the future.
+
 ## 1.0.5545 - 2020-10-17
 ### Fixed
 - Miscellaneous geometry shader fix. No known changes in games.
