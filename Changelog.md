@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5549 - 2020-10-20
+### Fixed
+- Fixed image binding format.
+  - Resolves broken fire & ice effects in Kirby Star Allies as well as incorrect dark/black ground in Xenoblade Chronicles Definitive Edition.
+
 ## 1.0.5548 - 2020-10-20
 ### Fixed
 - Changed buffer textures to ensure storage is set when binding an image.
