@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5552 - 2020-10-20
+### Changed
+- Added a missing null check on image binding.
+  - Resolves a regression introduced in 1.0.5549 (PR 1625) that could result in a crash.
+
 ## 1.0.5549 - 2020-10-20
 ### Fixed
 - Fixed image binding format.
