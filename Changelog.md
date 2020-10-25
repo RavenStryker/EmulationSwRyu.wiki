@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5569 - 2020-10-25
+### Fixed
+- Miscellaneous transform feedback fixes.
+  - Fixes T-pose in SNK Heroines: Tag Team and black grass in Xenoblade Chronicles: Definitive Edition.
+
 ## 1.0.5568 - 2020-10-25
 ### Changed
 - Modified ASTC texture data update handling to skip updates if the data did not change.
