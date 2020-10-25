@@ -1,4 +1,5 @@
 # How to Change Your Player Name and Town Name with Animal Crossing: New Horizons Renamer
+## Note: this renaming utility only works up to game version 1.4.2
 
 ## For those of you who downloaded the Animal Crossing: New Horizons save file from our Patreon and want to take advantage of the new multiplayer support, this game requires that your player name and town be renamed to something unique. This guide will show you how!
 
