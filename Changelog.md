@@ -6,7 +6,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - Improved motion controls.
   - Reduces input lag.
   - Alt slots now work for paired joycons.
-  - Fixes issue with input settings not saving properly unless default profile is loaded.
+  - Fixes issue with input settings not saving unless default profile is loaded.
 
 ## 1.0.5573 - 2020-10-25
 ### Fixed
