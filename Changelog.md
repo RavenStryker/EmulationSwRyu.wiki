@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5584 - 2020-10-29
+### Changed
+- Command line arguments are now preserved when the auto-updater restarts Ryujinx. This prevents unexpected/unwanted behavior that could delete files in a custom specified user folder.
+
 ## 1.0.5583 - 2020-10-29
 ### Changed
 - Miscellaneous resolution scaling change: now scales the texture size before sending it to the OpenGL backend.
