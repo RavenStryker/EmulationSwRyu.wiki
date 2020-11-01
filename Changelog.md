@@ -1,7 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5596 - 2020-11-1
+## 1.0.5597 - 2020-11-01
+### Fixed
+- Fixed compressed to non-compressed texture copy size. No expected changes in any games.
+
+## 1.0.5596 - 2020-11-01
 ### Changed
 - Removed unused texture and sampler pool invalidation code. No expected changes in any games.
 
