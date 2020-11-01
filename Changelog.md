@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5598 - 2020-11-01
+### Added
+- Implemented preliminary support for 3D BC4 and BC5 compressed textures.
+  - Fixes water in Hyrule Warriors: Age of Calamity Demo and potentially other issues in games that may use these texture formats.
+
 ## 1.0.5597 - 2020-11-01
 ### Fixed
 - Fixed compressed to non-compressed texture copy size. No expected changes in any games.
