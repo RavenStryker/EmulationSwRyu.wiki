@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5596 - 2020-11-1
+### Changed
+- Removed unused texture and sampler pool invalidation code. No expected changes in any games.
+
 ## 1.0.5584 - 2020-10-29
 ### Changed
 - Command line arguments are now preserved when the auto-updater restarts Ryujinx. This prevents unexpected/unwanted behavior that could delete files in a custom specified user folder.
