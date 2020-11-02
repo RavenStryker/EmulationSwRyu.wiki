@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5604 - 2020-11-02
+### Added
+- Added seamless cubemap flag in sampler parameters.
+  - Removes hard edges from cubemaps, and specifically improves low resolution cubemaps (used for glossy surfaces). Improvements are visible in Mario Kart 8 Deluxe.
+
 ## 1.0.5603 - 2020-11-02
 ### Changed
 - Support resolution scaling on images. Correctly blacklist for SUST. Move logic out of the backend.
