@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5611 - 2020-11-05
+### Fixed
+- Miscellaneous CPU emulation code fix. May speed up translation in a minor way.
+
 ## 1.0.5604 - 2020-11-02
 ### Added
 - Added seamless cubemap flag in sampler parameters.
