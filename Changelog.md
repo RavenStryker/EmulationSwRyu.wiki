@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5634 - 2020-11-06
+### Changed
+- Updated README.md
+
 ## 1.0.5629 - 2020-11-06
 ### Changed
 - Enabled expanded logging of NSO files: Module name, Libraries and SDK Version are now logged when they are available. Also cleaned up NsoExecutable class a bit.
