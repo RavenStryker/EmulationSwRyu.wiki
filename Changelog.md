@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5617 - 2020-11-05
+### Fixed
+- Increased depth-stencil accuracy by modifying zeta formats to only be valid for depth-stencil render targets. No expected changes in any games.
+
 ## 1.0.5611 - 2020-11-05
 ### Fixed
 - Miscellaneous CPU emulation code fix.
