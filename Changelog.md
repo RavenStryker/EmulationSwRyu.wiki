@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5628 - 2020-11-06
+### Fixed
+- Fixed a regression introduced in 1.0.5584 (PR 1643) that caused the next boot of a just auto-updated emulator to try to launch itself as a game.
+
 ## 1.0.5626 - 2020-11-06
 ### Added
 - Added support for single precision constants for double precision operations. No expected changes in any games.
