@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5639 - 2020-11-07
+### Changed
+- Update rasterizer discard before texture clears.
+  - Fixes shadow trail bug on Xenoblade Chronicles 2.
+
 ## 1.0.5634 - 2020-11-06
 ### Changed
 - Updated README.md
