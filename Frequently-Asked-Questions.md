@@ -1,0 +1,1 @@
+* ###  Where can I get Ryujinx?You can get the latest version from our website: https://ryujinx.org/download/
