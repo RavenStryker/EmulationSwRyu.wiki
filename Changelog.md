@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5667 - 2020-11-11
+### Fixed
+- Fixed a bug that caused SMO to behave as if it was in handheld mode, even when Docked mode was enabled.
+
 ## 1.0.5659 - 2020-11-10
 ### Fixed
 - Do not report unmapped pages as modified to the GPU.
