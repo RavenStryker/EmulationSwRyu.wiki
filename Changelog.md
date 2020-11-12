@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5674 - 2020-11-12
+### Added
+- Implemented a disk shader cache.
+  - Progressively reduces stutter & FPS drops on subsequent play of a game.
+  - Optimized shader compile process to be more efficient.
+
 ## 1.0.5667 - 2020-11-11
 ### Fixed
 - Fixed a bug that caused Super Mario Odyssey to behave as if it was in handheld mode, even when Docked mode was enabled.
