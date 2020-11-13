@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5682 - 2020-11-12
+### Added
+- Added an 'Apply' button in the Options menu. This allows setting & saving options without having to close the menu.
+
 ## 1.0.5678 - 2020-11-12
 ### Changed
 - Modified size hints for render targets to use "Screen Scissor" instead of viewport 0's width.
