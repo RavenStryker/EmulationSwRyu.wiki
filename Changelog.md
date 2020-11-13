@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5682 - 2020-11-12
+## 1.0.5683 - 2020-11-12
 ### Fixed
 - Fixed patch sets toggling for mods.
 
