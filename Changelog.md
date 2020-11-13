@@ -2,6 +2,10 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5682 - 2020-11-12
+### Fixed
+- Fixed patch sets toggling for mods.
+
+## 1.0.5682 - 2020-11-12
 ### Added
 - Added an 'Apply' button in the Options menu. This allows setting & saving options without having to close the menu.
 
