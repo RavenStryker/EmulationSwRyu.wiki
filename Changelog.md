@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5705 - 2020-11-15
+### Changed
+- Migrated project and CI to .NET 5. This update brings across the board improvements to JIT performance.
+  - Minor FPS improvements in some games.
+  - Significant performance increase in some NVDEC videos, especially on client CPUs that do not have hyperthreading. Up to 130% increase in performance was observed in Super Smash Bros. Ultimate intro video during testing.
+
 ## 1.0.5683 - 2020-11-12
 ### Fixed
 - Fixed patch sets toggling for mods.
