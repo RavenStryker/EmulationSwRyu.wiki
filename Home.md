@@ -25,7 +25,7 @@ To run this emulator, we recommend that your PC have at least 8GB of RAM; less t
 If you use a pre-built version, you can use the graphical interface to run your games and homebrew: simply add the directory containing your homebrew or games in the Options > Settings > General tab > Game Directories menu item.
 
 If you build it yourself you will need to:
-**Step one:** Install the [.NET Core 5.0 (or higher) SDK](https://dotnet.microsoft.com/download/dotnet-core).
+**Step one:** Install the X64 version of [.NET Core 5.0 (or higher) SDK](https://dotnet.microsoft.com/download/dotnet-core).
 
 **Step two (choose one):**  
 **(Variant one)**
