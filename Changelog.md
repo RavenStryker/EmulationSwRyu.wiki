@@ -2,6 +2,10 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5718 - 2020-11-15
+### Fixed
+- Fixed a regression introduced in 1.0.5718 (PR 1688) that enabled VR by default. This caused graphical issues in games such as Super Smash Bros. Ultimate when VR mode is not used.
+
+## 1.0.5718 - 2020-11-15
 ### Added
 - Implemented VR rendering in games supported by the Toy-Con VR Goggles.
 
