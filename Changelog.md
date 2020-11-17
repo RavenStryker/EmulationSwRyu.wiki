@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5737 - 2020-11-17
+### Fixed
+- Fixed a possible crash at startup when cleaning up missing shaders.
+
 ## 1.0.5736 - 2020-11-17
 ### Fixed
 - Resolved an issue causing the virtual address of texture descriptors not be cleaned up when caching, instead cleaning texture format and swizzle.
