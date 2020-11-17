@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5739 - 2020-11-17
+### Changed
+- Updated README.MD for clarity and a working .NET 5 build command.
+
 ## 1.0.5738 - 2020-11-17
 ### Fixed
 - Fixed a regression introduced in 1.0.5674 (PR 1701 - Shader Cache implementation) that caused the Linux client to crash on startup.
