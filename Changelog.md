@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5738 - 2020-11-17
+### Fixed
+- Fixed an regression introduced in 1.0.5674 (PR 1701) preventing successful launch of the Linux client.
+
 ## 1.0.5737 - 2020-11-17
 ### Fixed
 - Fixed a possible crash at startup when cleaning up missing shaders.
