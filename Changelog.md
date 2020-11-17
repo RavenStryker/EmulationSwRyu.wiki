@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.5738 - 2020-11-17
 ### Fixed
-- Fixed a regression introduced in 1.0.5674 (PR 1701) preventing successful launch of the Linux client.
+- Fixed a regression introduced in 1.0.5674 (PR 1701 - Shader Cache implementation) that caused the Linux client to crash on startup.
 
 ## 1.0.5737 - 2020-11-17
 ### Fixed
