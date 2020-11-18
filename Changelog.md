@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5754 - 2020-11-18
+### Changed
+- Updated & cleaned up code to take advantage of .NET 5 functions/bugfixes. No expected changes in any games.
+
 ## 1.0.5753 - 2020-11-18
 ### Fixed
 - Fixed possible parsing errors of information on NSOs at load time.
