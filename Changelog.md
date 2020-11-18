@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5753 - 2020-11-18
+### Fixed
+- Fixed possible parsing errors of information on NSOs at load time.
+
 ## 1.0.5742 - 2020-11-17
 ### Changed
 - Removed some redundant code related to OpenGL depth testing. Should not affect any games.
