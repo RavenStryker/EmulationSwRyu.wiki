@@ -1,6 +1,14 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5763 - 2020-11-18
+### Added
+- Added click-to-toggle functionality for Vsync on/off and Docked/Handheld modes in the status bar (bottom of the Ryujinx window). Simply click once on the respective item in the status bar to toggle.
+
+## 1.0.5761 - 2020-11-18
+### Added
+- Added the ability to use a keybinding to toggle between Docked and Handheld modes at any time. To toggle between Docked and Handheld, press the F9 key.
+
 ## 1.0.5756 - 2020-11-18
 ### Changed
 - Modified buffer textures to restrict layout conversions from being performed.
