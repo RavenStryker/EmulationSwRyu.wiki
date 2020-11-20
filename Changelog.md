@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5775 - 2020-11-19
+### Added
+- Added PTC decompression error check and treats it as a loading failure, allowing a fallback to the backup file instead of crashing.
+
 ## 1.0.5773 - 2020-11-19
 ### Added
 - Added olsc:u service and stubbed some associated calls.
