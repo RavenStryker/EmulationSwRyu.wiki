@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5773 - 2020-11-19
+### Added
+- Added olsc:u service and stubbed some associated calls.
+  - Fixes boot-time crash for Animal Crossing: New Horizons update version 1.6.0.
+
 ## 1.0.5763 - 2020-11-18
 ### Added
 - Added click-to-toggle functionality for Vsync on/off and Docked/Handheld modes in the status bar (bottom of the Ryujinx window). Simply click once on the respective item in the status bar to toggle.
