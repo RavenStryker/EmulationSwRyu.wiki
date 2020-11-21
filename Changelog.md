@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5796 - 2020-11-21
+### Changed
+- Cleaned up IApplicationFunctions.
+- Stubbed TryPopFromFriendInvitationStorageChannel.
+  - Resolves missing service crashes in Mini Motor Racing X and Fight Crab, which are now playable.
+
 ## 1.0.5795 - 2020-11-21
 ### Fixed
 - Fixed reverb 3d mono having the wrong delay line offset (was using -1 instead of 1). Added this value to be used by all channel variants.
