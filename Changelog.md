@@ -8,7 +8,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5793 - 2020-11-21
 ### Fixed
 - Fixed an underflow in the setup of delay time within the delay effect.
-  - Fixes a regression introduced in Amadeus causing a crash on boot on Shovel Knight: Treasure Trove.
+  - Fixes a regression introduced in Amadeus causing a crash on boot on Shovel Knight: Treasure Trove. The game is once again playable.
 
 ## 1.0.5792 - 2020-11-21
 ### Fixed
