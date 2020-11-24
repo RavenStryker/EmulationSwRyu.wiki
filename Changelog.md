@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5815 - 2020-11-24
+### Fixed
+- Fixed IApplicationFunctions::GetSaveDataSize call of the am service.
+  - Resolves a crash on boot on The Language of Love (which now goes in-game) and potentially other games that had been suffering from a similar issue.
+
 ## 1.0.5796 - 2020-11-21
 ### Changed
 - Cleaned up IApplicationFunctions.
