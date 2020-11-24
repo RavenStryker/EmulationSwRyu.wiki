@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5816 - 2020-11-24
+### Added
+- Implemented IsRestrictionEnabled call of the pctl service.
+  - Fixed an issue where the game Momotaro Dentetsu: Showa, Heisei, Reiwa mo Teiban! could not be restarted after a save had been created.
+
 ## 1.0.5815 - 2020-11-24
 ### Fixed
 - Fixed IApplicationFunctions::GetSaveDataSize call of the am service.
