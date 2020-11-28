@@ -1,8 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5835 - 2020-11-27
+## 1.0.5837 - 2020-11-27
 ### Changed
+- Cleaned up Ryujinx.Audio and fixed an issue about the GetVolume function in the OpenAL backend.
+
+## 1.0.5835 - 2020-11-27
+### Added
 - Added a preference system to selection of matching textures, where it will pick the "most perfect" match available in the texture cache.
   - Fixes white screen issue that appears immediately after loading in The Legend of Zelda: Breath of the Wild.
 
