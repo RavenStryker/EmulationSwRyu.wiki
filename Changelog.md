@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5895 - 2020-12-01
+### Added
+- Added a button option to "Remove All" in the DLC and Title Update management windows.
+
 ## 1.0.5888 - 2020-12-01
 ### Added
 - Added the ability for a user to launch games in fullscreen mode. 
