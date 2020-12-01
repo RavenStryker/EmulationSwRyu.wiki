@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5883 - 2020-12-01
+### Fixed
+- Fixed a warning of the SystemInfo class constructor for macOS. Cleaned up the info / Info at the end of specific OS class names.
+
 ## 1.0.5880 - 2020-12-01
 ### Fixed
 - Corrected a parsing issue of the MaxAnistropy field that could cause a crash on different system locales.
