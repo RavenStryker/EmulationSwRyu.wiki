@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5888 - 2020-12-01
 ### Added
 - Added the ability for a user to launch games in fullscreen mode. 
-  - This can be done in the menu or by using a command line option of "--fullscreen".
+  - This can be enabled in the options menu or by using a command line option of "--fullscreen".
 
 ## 1.0.5885 - 2020-12-01
 ### Fixed
