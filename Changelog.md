@@ -1,11 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.5837 - 2020-11-27
-### Changed
-- Cleaned up Ryujinx.Audio
-- Fixed an issue about the GetVolume function in the OpenAL backend.
-- Fixed ContainsAudioOutBuffer which previously did not return the right value.
+## 1.0.5880 - 2020-12-01
+### Fixed
+- Corrected a parsing issue of the MaxAnistropy field that could cause a crash on different system locales.
 
 ## 1.0.5835 - 2020-11-27
 ### Added
