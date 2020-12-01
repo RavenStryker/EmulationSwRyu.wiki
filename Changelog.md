@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.5899 - 2020-12-01
 ### Changed
 - This is part 2 of an intended 4 part IPC (Inter-Process Communication) refactor. Part 2: HLE services now use the ReplyAndReceive syscall to receive IPC requests, rather than having special handling on the kernel that would call the service function directly after a call to SendSyncRequest by the game.
-  - This represents a more accurate approach to these processes.
+  - This represents a more accurate approach to these processes, as it attempts to more closely mimic how the Switch OS behaves.
 
 ## 1.0.5897 - 2020-12-01
 ### Changed
