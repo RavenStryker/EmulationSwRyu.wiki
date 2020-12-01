@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5897 - 2020-12-01
+### Changed
+- Added a forced early Z test register.
+  - Resolves broken interior volumes on Xenoblade Chronicles: Definitive Edition and Xenoblade Chronicles 2.
+
 ## 1.0.5895 - 2020-12-01
 ### Added
 - Added a button option to "Remove All" in the DLC and Title Update management windows.
