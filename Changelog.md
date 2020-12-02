@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5913 - 2020-12-02
+### Changed
+- Created a single process for the Bsd service, which was crashing due to a regression introduced in 1.0.5899 (PR 1458)
+  - Fixes out of memory crashes on Pokemon: Sword/Shield and other games encountering this same crash.
+
 ## 1.0.5900 - 2020-12-01
 ### Fixed
 - Fixed a typo in TapFrame logic.
