@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.5959 - 2020-12-07
+### Added
+- Added the Ryujinx build version to the log file names generated during runtime.
+
 ## 1.0.5942 - 2020-12-03
 ### Changed
 - Texture target is now extracted from Info for quick access
