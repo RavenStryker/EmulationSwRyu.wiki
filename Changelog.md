@@ -4,7 +4,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6005 - 2020-12-09
 ### Changed
 - Modified ThreadPool process handling to keep it active so that there is never a reason to terminate the GateThread.
-  - Dramatically improves the perceived visual smoothness of games.
   - Raises FPS from 57-58 to 60 in games where the game should have been pegged at 60FPS already.
 
 ## 1.0.6004 - 2020-12-09
