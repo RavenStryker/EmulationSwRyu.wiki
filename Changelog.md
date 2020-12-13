@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6051 - 2020-12-13
+### Changed
+- Improved shader cache resilience by supporting read-only mode if the cache.zip archive is already opened (i.e. if the game is launched in a second instance of the emulator).
+
 ## 1.0.6050 - 2020-12-13
 ### Fixed
 - Corrected the type of NSO executable sizes.
