@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6050 - 2020-12-13
+### Fixed
+- Corrected the type of NSO executable sizes.
+  - Fixes the following games which used to hang forever on boot: Hatsune Miku: Project DIVA Megamix (non-JP version), Super Chariot, Death Mark, Darkest Dungeon, Dairoku: Ayakashimori, CHAOS CODE -NEW SIGN OF CATASTROPHE-, Doukoku Soshite..., Air Missions: HIND, and possibly other (untested) similarly coded games in the switch library. These games now boot and most go in-game.
+
 ## 1.0.6047 - 2020-12-12
 ### Fixed
 - Corrected the GetNintendoAccountUserResourceCacheForApplication stub.
