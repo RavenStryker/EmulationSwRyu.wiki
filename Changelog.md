@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6062 - 2020-12-14
+### Fixed
+- Fixed pre-allocator shift instruction copies. No known impact in games.
+
 ## 1.0.6052 - 2020-12-13
 ### Fixed
 - Fixed a regression introduced in 1.0.5090 (PR 1413) regarding the STREX instruction implementation that caused Sonic Forces to fail to boot.
