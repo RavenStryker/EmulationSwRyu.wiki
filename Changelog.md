@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6069 - 2020-12-14
+### Added
+- Implemented VFMA (Vector) instructions.
+  - Fixes missing opcode crashes on TY the Tasmanian Tiger, Sky Gamblers: Storm Raiders, No more Heroes, No More Heroes 2 Desperate Struggle, Sphinx and the Cursed Mummy, and Valkyria Chronicles.
+
 ## 1.0.6062 - 2020-12-14
 ### Fixed
 - Fixed pre-allocator shift instruction copies. No known impact in games.
