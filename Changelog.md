@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6096 - 2020-12-16
+### Changed
+- Modified JIT cache to be cleared on exit.
+- Miscellaneous CPU JIT cache operational cleanup & bugfixes.
+
 ## 1.0.6086 - 2020-12-15
 ### Added
 - Implemented aspect ratio options that can be selected either through the Options > Settings > Graphics menu or by clicking through the different options on the bottom status bar. Note: non-16:9 will give games a stretched or squeezed appearance unless also using mods that change the expected resolution of the game.
