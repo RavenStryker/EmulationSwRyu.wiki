@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6086 - 2020-12-15
 ### Added
-- Implemented aspect ratio options that can be selected either through the Options > Settings menu or by clicking through the different options on the bottom status bar. Note: non-standard will give games a stretched or squeezed appearance unless also using mods that change the expected resolution of the game.
+- Implemented aspect ratio options that can be selected either through the Options > Settings > Graphics menu or by clicking through the different options on the bottom status bar. Note: non-standard will give games a stretched or squeezed appearance unless also using mods that change the expected resolution of the game.
 
 ## 1.0.6082 - 2020-12-15
 ### Added
