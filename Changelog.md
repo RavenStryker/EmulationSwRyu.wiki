@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6082 - 2020-12-15
+### Added
+- Implemented a wake-up (resume) message/event. This can be triggered in-game by navigating to Options > Simulate Wake-up Message.
+  - Allows the game The World Ends with You -Final Remix- to proceed past a point in the game where it prompts the end user to put the Switch to sleep and then wake it back up.
+
 ## 1.0.6069 - 2020-12-14
 ### Added
 - Implemented VFMA (Vector) instructions.
