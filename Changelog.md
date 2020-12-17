@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6127 - 2020-12-17
+### Added
+- Added Vfms_V inst. with Fma fast path and slow path.
+- Added Vfma_S & Vfms_S Fma fast paths.
+- Added Vfnma_S & Vfnms_S Sse fast paths.
+- Added Tests for all affected inst.s.
+
 ## 1.0.6125 - 2020-12-17
 ### Changed
 - Miscellaneous PPTC optimizations to increase resilience and reduce overhead. Note for users: existing .info (profiling) files will be invalidated.
