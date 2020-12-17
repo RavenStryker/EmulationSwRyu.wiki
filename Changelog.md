@@ -2,11 +2,10 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6127 - 2020-12-17
-### Added
-- Added Vfms_V inst. with Fma fast path and slow path.
-- Added Vfma_S & Vfms_S Fma fast paths.
-- Added Vfnma_S & Vfnms_S Sse fast paths.
-- Added Tests for all affected inst.s.
+### Changed
+- Fixed Vnmls_S instruction.
+- Improved Vfma_S, Vfms_S & Vfnma_S, Vfnms_S instructions performance.
+- Added Vfms_V instruction.
 
 ## 1.0.6125 - 2020-12-17
 ### Changed
