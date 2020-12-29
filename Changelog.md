@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6176 - 2020-12-29
 ### Added
-- Implemented the ability add new executables when running a game. This allows more possibilities for game modding.
+- Implemented the ability to add new executables when running a game. This allows more possibilities for game modding.
 
 ## 1.0.6144 - 2020-12-26
 ### Changed
