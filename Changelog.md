@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6144 - 2020-12-24
+## 1.0.6144 - 2020-12-26
 ### Changed
 - Auto-updater restart after update function now only requires a single click on the "Yes" button.
 
