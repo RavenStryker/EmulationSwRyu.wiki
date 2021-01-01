@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6200- 2021-01-01
+### Changed
+- Cleaned up/removed long < > ulong casts from Nvservices code.
+  - Code cleanup only. No emulator functionality change.
+
 ## 1.0.6196- 2021-01-01
 ### Changed
 - Updated KAddressArbiter implementation to 11.x kernel.
