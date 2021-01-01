@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6194 - 2021-01-01
+### Changed
+- Profiled Persistent Translation Cache (PPTC) is now enabled by default.
+
 ## 1.0.6190 - 2021-01-01
 ### Changed
 - Update copyright headers for 2021.
