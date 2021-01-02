@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6209 - 2021-01-02
+### Added
+- Implemented apm:p service call. This seems to be used only by homebrew at this time.
+
 ## 1.0.6200 - 2021-01-01
 ### Changed
 - Cleaned up/removed long <-> ulong casts from Nvservices code.
