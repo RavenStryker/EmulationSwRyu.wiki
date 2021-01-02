@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6213 - 2021-01-02
+### Changed
+- Refactored & cleaned up account services implementation.
+
 ## 1.0.6212 - 2021-01-02
 ### Fixed
 - Fixes a regression introduced in 1.0.6122 (PR 1741) that caused issues with homebrew apps/games not always using fences.
