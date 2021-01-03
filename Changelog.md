@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6213 - 2021-01-03
+## 1.0.6215 - 2021-01-03
 ### Fixed
 - Fixed a regression introduced by 1.0.6176 (PR 1766) affecting unpacked games.
 
