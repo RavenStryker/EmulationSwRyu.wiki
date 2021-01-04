@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6229 - 2021-01-04
+### Added
+- Implemented Pmull_V instructions with Clmul fast path for the "1/2D -> 1Q" variant & Sse fast path and slow path for both the "8/16B -> 8H" and "1/2D -> 1Q" variants; with Test.
+
 ## 1.0.6215 - 2021-01-03
 ### Fixed
 - Fixed a regression introduced by 1.0.6176 (PR 1766) affecting unpacked games.
