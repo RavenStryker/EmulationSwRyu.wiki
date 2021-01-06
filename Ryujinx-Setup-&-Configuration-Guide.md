@@ -72,9 +72,7 @@ In order to use *Ryujinx* your computer will need:
 Dependencies
 ============
 **Windows**
--   [OpenAL binaries](https://www.openal.org/downloads/oalinst.zip) --
-    these only need to be installed if you are experiencing
-    audio-related crashes
+-   The emulator works without any additional software installation.
 
 **Linux**<br>
 copy the command into your terminal emulator of choice and execute it
