@@ -67,7 +67,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   Your dumped Nintendo Switch games or homebrew
 
--   Have the needed dependencies installed
+-   OS-specific dependencies installed
 
 Dependencies
 ============
