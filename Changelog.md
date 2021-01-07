@@ -1,10 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6235 - 2021-01-04
-### Added
-- Implemented some missing texture formats.
-  - Improves rendering in Psikyo Shooting Stars Alpha and Bravo, Sky Gamblers - Afterburner, and possibly other games that use these texture formats.
+## 1.0.6245 - 2021-01-07
+### Fixed
+- Updated the missing sample timestamp in DebugPad.
+  - Fixes a regression introduced in the HID Sharedmem Rework (PR 1003) that caused several games not to boot. These games now boot again.
 
 ## 1.0.6229 - 2021-01-04
 ### Added
