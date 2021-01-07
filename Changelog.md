@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6248 - 2021-01-07
 ### Changed
-- Updated README.MD to reflect recent emulator changes
+- Updated README.MD to reflect recent emulator changes.
 
 ## 1.0.6245 - 2021-01-07
 ### Fixed
