@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6250 - 2021-01-08
+### Changed
+- Refactored GUI code. This is part 1 of a multi-part GUI code cleanup.
+  - Subscribers to the $10 or $20 monthly Patreon tiers are now listed in the emulator's About > Help section. Thank you for your support!
+
 ## 1.0.6248 - 2021-01-07
 ### Changed
 - Updated README.MD to reflect recent emulator changes.
