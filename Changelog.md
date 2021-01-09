@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6269 - 2021-01-09
+### Fixed
+- Fixed remap ioctl when the handle value is 0.
+  - Fixes an invalid address crash on Monster Hunter Rise Demo.
+
 ## 1.0.6260 - 2021-01-08
 ### Added
 - Stubbed PresetLibraryAppletGpuTimeSliceZero service call.
