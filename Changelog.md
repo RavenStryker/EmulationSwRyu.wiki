@@ -10,6 +10,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Changed
 - Added support for conditional on BRK and SYNC shader instructions.
   - Improves rendering on Monster Hunter Rise Demo, but there are still other bugs preventing most objects from being drawn.
+  - As shader changes occurred, shader caches have been gracefully invalidated; the next time a game is launched the cache will automatically rebuild at boot time.
 
 ## 1.0.6250 - 2021-01-08
 ### Changed
