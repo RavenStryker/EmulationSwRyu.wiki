@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6259 - 2021-01-08
+### Changed
+- Added support for conditional on BRK and SYNC shader instructions.
+  - Improves rendering on Monster Hunter Rise Demo, but there are still other bugs preventing most objects from being drawn.
+
 ## 1.0.6250 - 2021-01-08
 ### Changed
 - Refactored GUI code. This is part 1 of a multi-part GUI code cleanup.
