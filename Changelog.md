@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6260 - 2021-01-08
+### Added
+- Stubbed PresetLibraryAppletGpuTimeSliceZero service call.
+  - Resolves missing service crash on boot on Monster Hunter Rise Demo. Note that the game is still not playable at this time.
+
 ## 1.0.6259 - 2021-01-08
 ### Changed
 - Added support for conditional on BRK and SYNC shader instructions.
