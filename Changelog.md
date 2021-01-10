@@ -8,7 +8,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6276 - 2021-01-10
 ### Fixed
-- Fixed a recent code typo that is suspected to have broken the auto-updater.
+- Fixed a recent code typo that broke the auto-updater.
 
 ## 1.0.6269 - 2021-01-09
 ### Fixed
