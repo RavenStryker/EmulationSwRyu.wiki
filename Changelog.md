@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6283 - 2021-01-10
+### Added
+- Stubbed IsFreeCommunicationAvailable service call.
+  - Fixes a missing service crash in Monster Hunter Rise Demo. The game now boots without having to enable 'Ignore Missing Services'.
+
 ## 1.0.6281 - 2021-01-10
 ### Fixed
 - Fixed an issue with compute reserved constant buffers not being updated when, in fact, they should have been.
