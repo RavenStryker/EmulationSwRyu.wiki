@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6281 - 2021-01-10
 ### Fixed
 - Fixed an issue with compute reserved constant buffers not being updated when, in fact, they should have been.
-  - Fixes a bug on Monster Hunter Rise demo where the screen would randomly turn black with white elements due to compute reading values from the wrong SSBO.
+  - Fixes a bug on Monster Hunter Rise Demo where the screen would randomly turn black with white elements due to compute reading values from the wrong SSBO.
 
 ## 1.0.6276 - 2021-01-10
 ### Fixed
