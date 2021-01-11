@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6291 - 2021-01-11
+### Added
+- Added support for inline software keyboard.
+  - Enables Monster Hunter Generations Ultimate and Gnosia to go in-game without a save file, and allows Fate EXTELLA/LINK to enter a custom player name.
+
 ## 1.0.6288 - 2021-01-11
 ### Changed
 - Disabled the "Simulate Wake-up" function from being able to be executed while a game is not running.
