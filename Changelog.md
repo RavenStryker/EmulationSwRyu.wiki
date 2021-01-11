@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6288 - 2021-01-11
+### Changed
+- Disabled the "Simulate Wake-up" function from being able to be executed while a game is not running.
+  - Resolves an error message & potential crash in the emulator if this function is used while not running a game.
+
 ## 1.0.6286 - 2021-01-10
 ### Changed
 - Only attempt to parse/load "Common" ticket type.
