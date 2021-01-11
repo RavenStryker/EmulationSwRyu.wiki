@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6291 - 2021-01-11
 ### Added
 - Added support for inline software keyboard.
-  - Enables Monster Hunter Generations Ultimate and Gnosia to go in-game without a save file, and allows Fate EXTELLA/LINK to enter a custom player name.
+  - Enables Monster Hunter Generations Ultimate and Gnosia to go in-game without a save file, fixes a crash in menus on Dark Souls Remastered, and allows Fate EXTELLA/LINK to enter a custom player name.
 
 ## 1.0.6288 - 2021-01-11
 ### Changed
