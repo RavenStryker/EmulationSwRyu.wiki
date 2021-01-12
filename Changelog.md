@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6301 - 2021-01-12
 ### Added
 - Added a simple pools limiter.
-  - Reduces emulator memory usage. The amount of memory usage savings are dependent on the game but tests results showed an average of 50% reduction.
+  - Reduces emulator memory usage. The amount of memory usage savings are dependent on the game but test results showed an average of 50% reduction.
   - Avoids memory peaks on launch; spikes nearing or equaling the amount of your RAM should no longer occur.
   - Further reduces game load times, with the amount of time saved varying game to game. Average time reduction of 10-15%.
   
