@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6324 - 2021-01-14
+### Added
+- Added a menu option to disable the prompt displayed when closing the emulator while a game is playing. This can be found in Options > Settings and is called 'Show "Confirm Exit" Dialog'.
+
 ## 1.0.6318 - 2021-01-13
 ### Fixed
 - Fixed a bug in the LOP3 shader causing a condition to be read from the wrong bits.
