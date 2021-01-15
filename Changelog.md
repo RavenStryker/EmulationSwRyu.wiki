@@ -5,6 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed
 - Fixed mipmap base level being ignored for sampled textures and images. This change allows the correct mipmap level to be accessed from the shader.
   - Improves shadow rendering on Monster Hunter Rise Demo.
+  - Fixes the black faces/other corruption in Catherine: Full Body. The game now renders correctly.
 
 ## 1.0.6324 - 2021-01-14
 ### Added
