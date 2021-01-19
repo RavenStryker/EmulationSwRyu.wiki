@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6367 - 2021-01-19
+### Added
+- Implemented Fmaxnmp & Fminnmp Scalar instructions.
+  - Fixes a missing opcode crash in Mortal Kombat 11. The game is still not playable due to rendering issues.
+
 ## 1.0.6355 - 2021-01-18
 ### Changed
 - Enabled parallel ASTC decoding by default.
