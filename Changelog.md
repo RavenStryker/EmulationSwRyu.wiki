@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6355 - 2021-01-18
 ### Changed
-- Enabled parallel ASTC decoding by default
+- Enabled parallel ASTC decoding by default.
   - Mitigates some ASTC texture load related stutter on games with ASTC textures.
 
 ## 1.0.6354 - 2021-01-18
