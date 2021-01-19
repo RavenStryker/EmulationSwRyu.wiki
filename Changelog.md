@@ -12,7 +12,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6353 - 2021-01-18
 ### Fixed
-- Fixed a crash on exit of the emulator and a crash on stopping emulation on Linux.
+- Fixed a crash on exit of the emulator and a crash on stopping emulation, both occurring on Linux.
   - Resolves an issue preventing embedded games from launching on Linux (as launching embedded games first stops emulation, which was crashing the emulator).
 
 ## 1.0.6352 - 2021-01-18
