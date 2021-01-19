@@ -3,7 +3,8 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6351 - 2021-01-18
 ### Added
-- Implemented ILibraryAppletCreator::CreateHandleStorage call.
+- Implemented ILibraryAppletCreator::CreateHandleStorage call, and 
+  - Fixes the am IStorage Write ReadOnly check.
   - Fixes a regression introduced in 1.0.6291 (PR 1868) that caused Monster Hunter Generations Ultimate to crash on launch in certain scenarios.
 
 ## 1.0.6348 - 2021-01-18
