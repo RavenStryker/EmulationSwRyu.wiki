@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6373 - 2021-01-20
+### Fixed
+- Fixed an issue preventing the SL + SR buttons from being mapped properly.
+
 ## 1.0.6369 - 2021-01-19
 ### Fixed
 - Fixed a regression introduced in 1.0.6351 (PR 1929) that caused swkbd prompts to softlock or crash the respective game when called.
