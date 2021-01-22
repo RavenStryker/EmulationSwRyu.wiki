@@ -2,8 +2,8 @@
 
 ## Ryujinx now offers multiplayer support over the internet via LDN/Local Wireless emulation in a special preview build. LDN2 has been released, offering LAN Mode connectivity with Switch consoles!
 ## Get it here!
-### Windows: https://www.patreon.com/file?h=45268370&i=6979837
-### Linux: https://www.patreon.com/file?h=45268370&i=6979836
+### Windows: https://www.patreon.com/file?h=45268370&i=7206532
+### Linux: https://www.patreon.com/file?h=45268370&i=7206533
 This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game. Now with LAN Mode support! Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games  
 Give these games a try and let us know how they work!  
 For Animal Crossing: New Horizons, if you previously downloaded the Patreon save file and still have the default player name and town name, you will need to change them in order to use the multiplayer connection. Click [here](https://github.com/Ryujinx/Ryujinx/wiki/How-to-Change-Your-Player-Name-and-Town-Name-with-Animal-Crossing:-New-Horizons-Renamer) for an easy guide!
