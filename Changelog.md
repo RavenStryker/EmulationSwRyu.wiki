@@ -7,7 +7,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6406 - 2021-01-24
 ### Added
-- Added vector fast paths for VCLZ ARM instructions
+- Added vector fast paths for VCLZ ARM instructions.
 
 ## 1.0.6405 - 2021-01-24
 ### Changed
