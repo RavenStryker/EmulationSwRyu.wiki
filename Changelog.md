@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6404 - 2021-01-24
+### Changed
+- Updated the controller images in the input mapping UI for better visibility across multiple themes.
+
 ## 1.0.6403 - 2021-01-24
 ### Changed
 - Implemented a workaround for Github Actions windows-latest restore failures. No emulator code changes.
