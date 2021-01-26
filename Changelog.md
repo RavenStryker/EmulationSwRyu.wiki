@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+##1.0.6424 - 2021-01-26
+### Changed
+- Ryujinx will now re-check for keys before verifying a firmware install. The user will no longer have to close & reopen the application in order for keys to be recognized on initial setup/clean install.
+
 ##1.0.6423 - 2021-01-26
 ### Fixed
 - Fixed a regression that broke compute shader code dumping.
