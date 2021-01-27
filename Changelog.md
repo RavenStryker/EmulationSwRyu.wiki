@@ -5,6 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed
 - Fixed a regression introduced in 1.0.6420 (PR 1948) that would generate invalid code for atomic SSBO operations.
   - Fixes regression on Persona 5 Scramble where it could slow to a crawl and/or crash before or at the title screen.
+  - Fixes regression on Monster Hunter Rise Demo where objects were rendered completely black.
 
 ## 1.0.6426 - 2021-01-26
 ### Changed
