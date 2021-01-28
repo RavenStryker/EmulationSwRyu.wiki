@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6443 - 2021-01-27
+### Changed
+- Enabled Docked Mode by default
+  - The emulator will now default to emulating a Docked console. This provides higher resolutions and improved quality in a significant portion of titles out of the box.
+
 ## 1.0.6441 - 2021-01-27
 ### Added
 - Added support for multiple destination operands on the IR rather than just one.
