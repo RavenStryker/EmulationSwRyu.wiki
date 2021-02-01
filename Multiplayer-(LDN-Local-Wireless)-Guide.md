@@ -62,9 +62,11 @@ Press [Left Analog stick button] + [L] + [R] on the main menu screen. The "Local
 
 **Bayonetta 2**  
 Enter tag climax and highlight local play. Press [Left Analog (hold down)] and press [L] + [R].
-
+![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
 **Mario & Sonic at the Olympic Games Tokyo 2020**  
+Press [L] + [R] + [Left Analog] on the main menu screen. The "Local Play" option will change to "LAN Play".
+![image](https://user-images.githubusercontent.com/62343878/106519747-01ecc480-6499-11eb-83b4-5b7487e00baf.png)
 
 **Mario Kart 8 Deluxe**  
 Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play"
