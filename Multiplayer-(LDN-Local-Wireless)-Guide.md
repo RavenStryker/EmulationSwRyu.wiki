@@ -61,7 +61,7 @@ Press [Left Analog stick button] + [L] + [R] on the main menu screen. The "Local
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
 **Bayonetta 2**  
-Enter tag climax and highlight local play. Press [Left Analog (hold down)] and press [L] + [R].
+Enter tag climax and highlight local play. Press [Left Analog stick button (hold down)] and press [L] + [R].
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
 **Mario & Sonic at the Olympic Games Tokyo 2020**  
@@ -69,12 +69,13 @@ Press [L] + [R] + [Left Analog] on the main menu screen. The "Local Play" option
 ![image](https://user-images.githubusercontent.com/62343878/106519747-01ecc480-6499-11eb-83b4-5b7487e00baf.png)
 
 **Mario Kart 8 Deluxe**  
-Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play"
+Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play".
 ![image](https://user-images.githubusercontent.com/62343878/106518403-1203a480-6497-11eb-8f9d-99063198d6ed.png)
 
 
 **Mario Tennis Aces**  
-Select Free Play from the Main Menu. Press [Left Analog (hold down)] and press [L] + [R].
+Select Free Play from the Main Menu. Press [Left Analog (hold down)] and press [L] + [R]. The "Local Play" option will change to "LAN Play".
+![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
 
 **Pokkén Tournament DX**  
