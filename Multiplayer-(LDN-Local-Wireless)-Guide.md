@@ -7,7 +7,7 @@
 
 ## Table of Contents
 
-[LDN](#ldn)
+[LDN/Local Wireless](#ldn)
 
 [LAN Mode](#lan-mode)
 
@@ -50,7 +50,7 @@ LAN Mode
 ========
 
 LAN Mode, or LAN Play, allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!  
-![unknown](https://user-images.githubusercontent.com/62343878/102736355-f3d84f80-4301-11eb-8b1a-78d6004c595c.png)
+![image](https://user-images.githubusercontent.com/62343878/106516185-eaf7a380-6493-11eb-9625-def43e8ad31a.png)
 
 Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
 
