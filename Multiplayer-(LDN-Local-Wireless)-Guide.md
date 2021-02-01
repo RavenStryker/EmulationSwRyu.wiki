@@ -14,7 +14,7 @@
 LDN
 ===
 
-This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game. Now with LAN Mode support! Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games  
+This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game. 
 Give these games a try and let us know how they work!  
 For Animal Crossing: New Horizons, if you previously downloaded the Patreon save file and still have the default player name and town name, you will need to change them in order to use the multiplayer connection. Click [here](https://github.com/Ryujinx/Ryujinx/wiki/How-to-Change-Your-Player-Name-and-Town-Name-with-Animal-Crossing:-New-Horizons-Renamer) for an easy guide!
 
@@ -49,7 +49,7 @@ Empty by default. In this state, you will be able to connect to anyone else play
 LAN Mode
 ========
 
-Enabling this mode allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!
+Enabling this mode allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option! Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games  
 
 
 ![unknown](https://user-images.githubusercontent.com/62343878/102736355-f3d84f80-4301-11eb-8b1a-78d6004c595c.png)
