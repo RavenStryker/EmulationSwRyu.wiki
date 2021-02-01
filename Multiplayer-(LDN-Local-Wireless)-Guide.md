@@ -62,7 +62,7 @@ Check this website for a quick reference list of games that support this multipl
 [Mario Tennis Aces](#mario-tennis-aces)  
 [Pokkén Tournament DX](#pokkén-tournament-dx)  
 [Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield)  
-[Saints Row: the Third - The Final Package](#saints-row-the-third--the-final-package)  
+[Saints Row: the Third - The Final Package](#saints-row-the-third-the-final-package)  
 [Splatoon 2](#splatoon-2)  
 
 
@@ -101,7 +101,7 @@ Pokémon Sword and Pokémon Shield
 Press [L] + [R] + [Left Analog] in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to  unlock multiplayer in order to use LAN Mode!
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
-SAINTS ROW THE THIRD - THE FULL PACKAGE
+SAINTS ROW THE THIRD THE FULL PACKAGE
 ========================================  
 At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".
 ![image](https://user-images.githubusercontent.com/62343878/106521866-1e3e3080-649c-11eb-9f79-6cbb3e9b4245.png)
