@@ -62,7 +62,7 @@ Check this website for a quick reference list of games that support this multipl
 [Mario Tennis Aces](#mario-tennis-aces)  
 [Pokkén Tournament DX](#pokkén-tournament-dx)  
 [Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield)  
-[Saints Row: the Third - The Final Package](#saints-row-the-third-the-final-package)  
+[Saints Row: the Third - The Final Package](#saints-row-the-third--the-final-package)  
 [Splatoon 2](#splatoon-2)  
 
 
