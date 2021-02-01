@@ -76,7 +76,7 @@ Press [Left Analog stick button] + [L] + [R] on the main menu screen. The "Local
 
 Bayonetta 2  
 ===========  
-Enter tag climax and highlight local play. Press [Left Analog stick button (hold down)] and press [L] + [R].
+Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
 Mario and Sonic at the Olympic Games Tokyo 2020
