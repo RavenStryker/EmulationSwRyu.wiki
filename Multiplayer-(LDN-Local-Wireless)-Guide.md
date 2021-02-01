@@ -74,42 +74,50 @@ Press Press `Left Analog stick button (hold down)` and press `L` + `R` on the ma
 
 Bayonetta 2  
 ===========  
-Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.
+Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.  
+
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
 Mario and Sonic at the Olympic Games Tokyo 2020
 ===========================================  
-Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Local Play" option will change to "LAN Play".
+Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Local Play" option will change to "LAN Play".  
+
 ![image](https://user-images.githubusercontent.com/62343878/106519747-01ecc480-6499-11eb-83b4-5b7487e00baf.png)
 
 Mario Kart 8 Deluxe
 ===================
-Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Wireless Play" option will change to "LAN Play".
+Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Wireless Play" option will change to "LAN Play".  
+
 ![image](https://user-images.githubusercontent.com/62343878/106518403-1203a480-6497-11eb-8f9d-99063198d6ed.png)
 
 Mario Tennis Aces
 =================
-Select Free Play from the Main Menu. Press `Left Analog stick button (hold down)` and press `L` + `R`. The "Local Play" option will change to "LAN Play".
+Select Free Play from the Main Menu. Press `Left Analog stick button (hold down)` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
+
 ![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
 Pokkén Tournament DX  
 ====================  
-You must use game version 1.3.3 or newer. From the main screen select a game. Press `B` + `X` + `Dpad-Down` and press `L` + `R`. A new screen asking if you want to enter Event Mode will appear.
+You must use game version 1.3.3 or newer. From the main screen select a game. Press `B` + `X` + `Dpad-Down` and press `L` + `R`. A new screen asking if you want to enter Event Mode will appear.  
+
 ![image](https://user-images.githubusercontent.com/62343878/106525027-9870b400-64a0-11eb-9625-d65a5383b3ae.png)
 
 Pokémon Sword and Pokémon Shield
 ==================== 
-Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to  unlock multiplayer in order to use LAN Mode!
+Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to  unlock multiplayer in order to use LAN Mode!  
+
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
 SAINTS ROW THE THIRD THE FULL PACKAGE
 =====================================  
-At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".
+At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".  
+
 ![image](https://user-images.githubusercontent.com/62343878/106521866-1e3e3080-649c-11eb-9f79-6cbb3e9b4245.png)
 
 Splatoon 2
 ==========  
-Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:
+Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
+
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
 Titan Quest
