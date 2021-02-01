@@ -86,10 +86,12 @@ Press [L] + [R] + [Left Analog] in the options menu. The following screen/prompt
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
 **SAINTS ROW: THE THIRD - THE FULL PACKAGE**  
-
+At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".
+![image](https://user-images.githubusercontent.com/62343878/106521866-1e3e3080-649c-11eb-9f79-6cbb3e9b4245.png)
 
 **Splatoon 2**  
-Press [L] + [R] + [Left Analog] at the local play option. Hold down until the lan mode is activated.
+Press [L] + [R] + [Left Analog] at the local play option. Hold down until the LAN mode is activated.
+
 
 **Titan Quest**  
 
