@@ -14,7 +14,7 @@
 LDN
 ===
 
-This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game. 
+This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game, but connects you with other Ryujinx players anywhere in the world with internet access. 
 Give these games a try and let us know how they work!  
 For Animal Crossing: New Horizons, if you previously downloaded the Patreon save file and still have the default player name and town name, you will need to change them in order to use the multiplayer connection. Click [here](https://github.com/Ryujinx/Ryujinx/wiki/How-to-Change-Your-Player-Name-and-Town-Name-with-Animal-Crossing:-New-Horizons-Renamer) for an easy guide!
 
