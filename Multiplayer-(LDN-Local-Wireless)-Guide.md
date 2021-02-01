@@ -69,7 +69,8 @@ LAN Mode Games Cheat Sheet
 
 ARMS  
 ====
-Press Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".
+Press Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
+
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
 Bayonetta 2  
