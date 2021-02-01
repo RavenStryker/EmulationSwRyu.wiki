@@ -59,8 +59,8 @@ Check this website for a quick reference list of games that support this multipl
 [Bayonetta 2](#bayonetta-2)  
 [Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020)    
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
-[Mario Tennis Aces](#mario-tennis-aces)
-[Pokkén Tournament DX](#pokken-tournament-dx)  
+[Mario Tennis Aces](#mario-tennis-aces)  
+[Pokkén Tournament DX](#pokkén-tournament-dx)  
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
 
