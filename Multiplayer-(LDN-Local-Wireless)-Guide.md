@@ -55,10 +55,10 @@ LAN Mode, or LAN Play, allows you to connect with a Switch console on the same n
 Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
 
 ## Full list of LAN-enabled games and how to enable LAN Mode in each:
- 
-**ARMS**  
-Press [L] + [R] + [Left Analog] on the main menu screen.
 
+**ARMS**  
+Press [Left Analog stick button] + [L] + [R] on the main menu screen. The "Local" option will change to "LAN Play".
+![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
 **Bayonetta 2**  
 Enter tag climax and highlight local play. Press [Left Analog (hold down)] and press [L] + [R].
