@@ -9,7 +9,7 @@
 
 [LDN](#ldn)
 
-[LAN mode](#lan-mode)
+[LAN Mode](#lan-mode)
 
 LDN
 ===
@@ -49,7 +49,48 @@ Empty by default. In this state, you will be able to connect to anyone else play
 LAN Mode
 ========
 
-Enabling this mode allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option! Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games  
-
-
+LAN Mode, or LAN Play, allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!  
 ![unknown](https://user-images.githubusercontent.com/62343878/102736355-f3d84f80-4301-11eb-8b1a-78d6004c595c.png)
+
+Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
+
+## Full list of LAN-enabled games and how to enable LAN Mode in each:
+ 
+**ARMS**  
+Press [L] + [R] + [Left Analog] on the main menu screen.
+
+
+**Bayonetta 2**  
+Enter tag climax and highlight local play. Press [Left Analog (hold down)] and press [L] + [R].
+
+
+**Mario & Sonic at the Olympic Games Tokyo 2020**  
+
+**Mario Kart 8 Deluxe**  
+Press [L] + [R] + [Left Analog] on the main menu screen.
+
+
+**Mario Tennis Aces**  
+Select Free Play from the Main Menu. Press [Left Analog (hold down)] and press [L] + [R].
+
+
+**Pokkén Tournament DX**  
+From the main screen select a game. Press [X] + [Dpad-Down] and press [L] + [R].
+
+
+**Pokémon Shield**  
+Press [L] + [R] + [Left Analog] in the options menu.
+
+
+**Pokémon Sword**  
+Press [L] + [R] + [Left Analog] in the options menu.
+
+
+**SAINTS ROW: THE THIRD - THE FULL PACKAGE**  
+
+**Splatoon 2**  
+Press [L] + [R] + [Left Analog] at the local play option. Hold down until the lan mode is activated.
+
+**Titan Quest**  
+
+
