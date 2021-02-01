@@ -9,7 +9,9 @@
 
 [LDN/Local Wireless](#ldn)
 
-[LAN Mode](#lan-mode)
+[LAN Mode](#lan-mode) 
+ 
+[LAN Mode Game List & Cheat Sheet](#lan-mode-games-cheat-sheet)  
 
 LDN
 ===
@@ -54,7 +56,8 @@ LAN Mode, or LAN Play, allows you to connect with a Switch console on the same n
 
 Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
 
-## Full list of LAN-enabled games and how to enable LAN Mode in each:
+LAN Mode Games Cheat Sheet
+=======================================
 [ARMS](#arms)  
 [Bayonetta 2](#bayonetta-2)  
 [Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020)    
