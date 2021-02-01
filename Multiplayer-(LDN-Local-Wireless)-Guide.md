@@ -109,7 +109,7 @@ At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".
 
 Splatoon 2
 ==========  
-Press [L] + [R] + [Left Analog] at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:
+Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
 Titan Quest
