@@ -68,7 +68,7 @@ Enter tag climax and highlight local play. Press [Left Analog (hold down)] and p
 
 **Mario Kart 8 Deluxe**  
 Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play"
-![image](https://user-images.githubusercontent.com/62343878/106518089-9efa2e00-6496-11eb-9377-a347dd2ee738.png)
+![image](https://user-images.githubusercontent.com/62343878/106518403-1203a480-6497-11eb-8f9d-99063198d6ed.png)
 
 
 **Mario Tennis Aces**  
