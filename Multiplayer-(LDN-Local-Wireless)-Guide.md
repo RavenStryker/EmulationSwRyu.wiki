@@ -55,8 +55,12 @@ LAN Mode, or LAN Play, allows you to connect with a Switch console on the same n
 Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
 
 ## Full list of LAN-enabled games and how to enable LAN Mode in each:
+[ARMS](#arms)
 
-**ARMS**  
+[LAN Mode](#lan-mode)
+
+ARMS
+====
 Press [Left Analog stick button] + [L] + [R] on the main menu screen. The "Local" option will change to "LAN Play".
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
@@ -72,13 +76,11 @@ Press [L] + [R] + [Left Analog] on the main menu screen. The "Local Play" option
 Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play".
 ![image](https://user-images.githubusercontent.com/62343878/106518403-1203a480-6497-11eb-8f9d-99063198d6ed.png)
 
-
 **Mario Tennis Aces**  
 Select Free Play from the Main Menu. Press [Left Analog stick button (hold down)] and press [L] + [R]. The "Local Play" option will change to "LAN Play".
 ![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
-
-**Pokkén Tournament DX**  (1.3.3 or newer)
+**Pokkén Tournament DX**  (1.3.3 or newer)  
 From the main screen select a game. Press [B] + [X] + [Dpad-Down] and press [L] + [R]. A new screen asking if you want to enter Event Mode will appear.
 ![image](https://user-images.githubusercontent.com/62343878/106525027-9870b400-64a0-11eb-9625-d65a5383b3ae.png)
 
@@ -95,5 +97,5 @@ Press [L] + [R] + [Left Analog] at the local play option. Hold down for 4-5 seco
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
 **Titan Quest**  
-
+This game has graphical issues and is not recommended to play in LAN Mode.
 
