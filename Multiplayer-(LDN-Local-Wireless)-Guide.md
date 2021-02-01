@@ -55,9 +55,9 @@ LAN Mode, or LAN Play, allows you to connect with a Switch console on the same n
 Check this website for a quick reference list of games that support this multiplayer mode: http://www.lan-play.com/games, or just scroll down for a cheat sheet!
 
 ## Full list of LAN-enabled games and how to enable LAN Mode in each:
-[ARMS](#arms)
-[Bayonetta 2](#bayonetta-2)
-
+[ARMS](#arms)  
+[Bayonetta 2](#bayonetta-2)  
+[Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020)  
 [LAN Mode](#lan-mode)
 
 ARMS  
@@ -70,7 +70,8 @@ Bayonetta 2
 Enter tag climax and highlight local play. Press [Left Analog stick button (hold down)] and press [L] + [R].
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
-**Mario & Sonic at the Olympic Games Tokyo 2020**  
+Mario and Sonic at the Olympic Games Tokyo 2020
+===========================================  
 Press [L] + [R] + [Left Analog] on the main menu screen. The "Local Play" option will change to "LAN Play".
 ![image](https://user-images.githubusercontent.com/62343878/106519747-01ecc480-6499-11eb-83b4-5b7487e00baf.png)
 
