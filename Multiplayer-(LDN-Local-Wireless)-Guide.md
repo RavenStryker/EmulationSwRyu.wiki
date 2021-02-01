@@ -79,18 +79,14 @@ Select Free Play from the Main Menu. Press [Left Analog (hold down)] and press [
 
 
 **Pokkén Tournament DX**  
-From the main screen select a game. Press [X] + [Dpad-Down] and press [L] + [R].
+From the main screen select a game. Press [X] + [Dpad-Down] and press [L] + [R]. A new screen asking if you want to enter Event Mode will appear.
 
-
-**Pokémon Shield**  
-Press [L] + [R] + [Left Analog] in the options menu.
-
-
-**Pokémon Sword**  
-Press [L] + [R] + [Left Analog] in the options menu.
-
+**Pokémon Sword/Shield**  
+Press [L] + [R] + [Left Analog] in the options menu. The following screen/prompt will pop up. NOTE: you must have already unlocked multiplayer in order to use LAN Mode!
+![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
 **SAINTS ROW: THE THIRD - THE FULL PACKAGE**  
+
 
 **Splatoon 2**  
 Press [L] + [R] + [Left Analog] at the local play option. Hold down until the lan mode is activated.
