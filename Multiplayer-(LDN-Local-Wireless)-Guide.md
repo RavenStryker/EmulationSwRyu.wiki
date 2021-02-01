@@ -34,8 +34,10 @@ Set to _Player_ by default. Change this if you wish to identify yourself to othe
 _**Network Passphrase:**_  
 Empty by default. In this state, you will be able to connect to anyone else playing the same game version as yourself. We do recommend changing this to something unique, by either creating a passphrase yourself or clicking the "Generate Random" button and sharing it with your friends to enter the same passphrase. This will protect unwanted parties from joining your game, as well as limit the number of potential rooms to join for popular games like Animal Crossing: New Horizons. We want to make sure you get to the right island!
 
+![image](https://user-images.githubusercontent.com/62343878/91091163-6f0b4c80-e613-11ea-8dc6-fe44a30cb4e0.png)
+
 _**LAN Mode:**_
 Enabling this mode allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!
 
-![image](https://user-images.githubusercontent.com/62343878/91091163-6f0b4c80-e613-11ea-8dc6-fe44a30cb4e0.png)
+
 ![unknown](https://user-images.githubusercontent.com/62343878/102736355-f3d84f80-4301-11eb-8b1a-78d6004c595c.png)
