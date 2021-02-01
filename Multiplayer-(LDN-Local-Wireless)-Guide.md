@@ -67,7 +67,8 @@ Enter tag climax and highlight local play. Press [Left Analog (hold down)] and p
 **Mario & Sonic at the Olympic Games Tokyo 2020**  
 
 **Mario Kart 8 Deluxe**  
-Press [L] + [R] + [Left Analog] on the main menu screen.
+Press [L] + [R] + [Left Analog] on the main menu screen. The "Wireless Play" option will change to "LAN Play"
+![image](https://user-images.githubusercontent.com/62343878/106518089-9efa2e00-6496-11eb-9377-a347dd2ee738.png)
 
 
 **Mario Tennis Aces**  
