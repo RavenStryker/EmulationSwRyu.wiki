@@ -61,8 +61,9 @@ Check this website for a quick reference list of games that support this multipl
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
 [Mario Tennis Aces](#mario-tennis-aces)  
 [Pokkén Tournament DX](#pokkén-tournament-dx)  
-[Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
-[Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
+[Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield)  
+[Saints Row: the Third - The Final Package](#saints-row-the-third-the-final-package)  
+[Splatoon 2](#splatoon-2)  
 
 
 ARMS  
@@ -95,7 +96,7 @@ Pokkén Tournament DX
 You must use game version 1.3.3 or newer. From the main screen select a game. Press [B] + [X] + [Dpad-Down] and press [L] + [R]. A new screen asking if you want to enter Event Mode will appear.
 ![image](https://user-images.githubusercontent.com/62343878/106525027-9870b400-64a0-11eb-9625-d65a5383b3ae.png)
 
-Pokémon Sword/Shield
+Pokémon Sword and Pokémon Shield
 ==================== 
 Press [L] + [R] + [Left Analog] in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to  unlock multiplayer in order to use LAN Mode!
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
