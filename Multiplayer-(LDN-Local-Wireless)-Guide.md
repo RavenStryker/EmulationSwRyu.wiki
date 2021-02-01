@@ -46,7 +46,9 @@ Empty by default. In this state, you will be able to connect to anyone else play
 
 ![image](https://user-images.githubusercontent.com/62343878/91091163-6f0b4c80-e613-11ea-8dc6-fe44a30cb4e0.png)
 
-_**LAN Mode:**_
+LAN Mode
+========
+
 Enabling this mode allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!
 
 
