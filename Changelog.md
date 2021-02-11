@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6544 - 2021-02-10
+### Changed
+- Improved inline keyboard compatibility.
+  - Implements a new keyboard request used by Monster Hunter Rise Demo.
+  - Fixes a softlock or crash on Monster Hunter Generations Ultimate in certain situations when using the keyboard.
+  - Fixes a softlock in Dark Souls Remastered if entering a player name for a second time that is shorter than the first.
+
 ## 1.0.6540 - 2021-02-10
 ### Changed
 - Edited the global.json file to allow the use of dotnet sdk 5.0.xxx rather than locking it to 5.0.100.
