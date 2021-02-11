@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6548 - 2021-02-11
+### Changed
+- Corrected joy-con image aspect ratio.
+
 ## 1.0.6546 - 2021-02-10
 ### Changed
 - Enabled multithreaded decoding of VP9 NVDEC videos.
