@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6551 - 2021-02-11
+### Added
+- Implemented GetSystemSessionId and added associated prepo permission levels.
+  - Fixes a missing service crash on launch on Super Mario 3D World + Bowser's Fury.
+
 ## 1.0.6548 - 2021-02-11
 ### Changed
 - Corrected joy-con image aspect ratio.
