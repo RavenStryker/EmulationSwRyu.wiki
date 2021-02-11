@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6545 - 2021-02-10
+### Changed
+- Updated joy-con images in GUI for better visibility.
+
 ## 1.0.6544 - 2021-02-10
 ### Changed
 - Improved inline keyboard compatibility.
