@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6551 - 2021-02-15
 ### Added
-- Added an option to hide the mouse cursor on inactivity.
+- Added an option to hide the mouse cursor on inactivity. No more pesky mouse cursor while you're playing!
   - This option can be enabled in Options > Settings > General tab > "Hide Cursor On Idle".
 
 ## 1.0.6551 - 2021-02-11
