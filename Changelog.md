@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6604 - 2021-02-17
 ### Fixed
-- Fixed an issue introduced in the IPC refactoring changes involving returned buffer sizes, which are now provided explicitly in GetFirmwareVersion calls. 
+- Fixed an issue introduced in the IPC refactoring changes involving returned buffer sizes. These are now provided explicitly in GetFirmwareVersion calls. 
 
 ## 1.0.6587 - 2021-02-16
 ### Fixed
