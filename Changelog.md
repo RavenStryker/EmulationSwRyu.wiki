@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6662 - 2021-02-21
+### Added
+- Implemented SetLcdBacklighOffEnabled service call.
+  - Fixes a missing service crash that could occur in Super Smash Bros. Ultimate vault menus.
+
 ## 1.0.6659 - 2021-02-20
 ### Changed
 - Miscellaneous input handling refactoring.
