@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6682 - 2021-02-22
+### Changed
+- Updated README.ME to include the latest game compatibility list counts.
+
 ## 1.0.6680 - 2021-02-22
 ### Added
 - The auto-updater now uses multiple download threads, noticeably reducing download time in most cases.
