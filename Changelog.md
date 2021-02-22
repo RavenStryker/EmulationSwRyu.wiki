@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6674 - 2021-02-22
 ### Added
 - Implemented VCNT instruction.
-  - Fixes a missing opcode crash on Valkyria Chronicles.
+  - Fixes a missing opcode crash on Valkyria Chronicles, which now goes in-game.
 
 ## 1.0.6670 - 2021-02-21
 ### Changed
