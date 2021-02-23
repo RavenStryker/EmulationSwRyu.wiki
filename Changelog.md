@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6690 - 2021-02-23
 ### Changed
 - Modified the auto-updater behavior to only purge Ryujinx files when installing a new update.
-  - Allows "portable mode" relative paths beneath the Ryujinx executable or other subfolders to be safely used as data directories.
+  - Allows "portable mode" relative paths beneath the Ryujinx executable or other subfolders to be safely used as data directories. Make sure to wait until after this update is installed before changing your portable mode paths!
 
 ## 1.0.6687 - 2021-02-23
 ### Fixed
