@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6687 - 2021-02-23
+### Fixed
+- Fixed the unwanted propagation of a relocatable constant in a specific case.
+  - Resolves a particular PPTC-related crash presenting a "failed to encode constant" error.
+
 ## 1.0.6682 - 2021-02-22
 ### Changed
 - Updated README.MD to include the latest game compatibility list counts.
