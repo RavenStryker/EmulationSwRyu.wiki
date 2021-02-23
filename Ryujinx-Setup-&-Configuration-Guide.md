@@ -546,7 +546,7 @@ If you wish, you may use a custom folder location for all Ryujinx data (as oppos
 
 **NOTE: You must manually create the custom folder first before using portable mode! After enabling portable mode, you will need to copy your prod.keys file and any desired game data/save data from its original location to the new data folder.**
 
-To enable *Portable Mode* **WARNING: _DO NOT_ PUT YOUR CUSTOM DATA FOLDER INSIDE THE RYUJINX PROGRAM FOLDER. THE RYUJINX PROGRAM FOLDER IS PURGED EACH TIME THE AUTO-UPDATER INSTALLS AN UPDATE:**
+To enable *Portable Mode*
 
 **Option 1:** Command-line
 1. Open a command prompt, navigate to the location of the Ryujinx executable and type the following command: ryujinx.exe -r d:\[folderpath]. For example, if your custom folder was d:\ryujinxdata, your command would be the following, without quotes (_THIS IS ONLY AN EXAMPLE. USE WHATEVER CUSTOM FOLDER NAME YOU PREFER_):
