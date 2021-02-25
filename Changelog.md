@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6714 - 2021-02-24
+### Fixed
+- Modified the auto-updater to preserve user execute permissions in Unix/Linux environments.
+
 ## 1.0.6690 - 2021-02-23
 ### Changed
 - Modified the auto-updater behavior to only purge Ryujinx files when installing a new update.
