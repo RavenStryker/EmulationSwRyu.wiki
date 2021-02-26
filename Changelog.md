@@ -11,7 +11,7 @@ All updates to the Ryujinx official master build will be documented in this file
   - All audio backend implementations are now in their own project.
   - Ryujinx.Audio.Renderer was renamed to Ryujinx.Audio and as such appropriately refactored.
   - Resolves a missing audin service crash in FUZE4.
-  - Resolves a audout-related crash on launch in OniNaki.
+  - Resolves an audout-related crash on launch in OniNaki.
 
 ## 1.0.6714 - 2021-02-24
 ### Fixed
