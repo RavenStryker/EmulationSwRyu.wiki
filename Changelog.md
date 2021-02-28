@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6767 - 2021-02-28
+### Fixed
+- Modified the SoundIO session implementation to be lock-free.
+  - Fixes a rarely occurring random crash related to SoundIO introduced in 1.0.6732 (PR 2007).
+  - Mildly improves performance while using SoundIO.
+
 ## 1.0.6764 - 2021-02-28
 ### Changed
 - Switched ci to use Github artifacts for PRs. No emulator code changes.
