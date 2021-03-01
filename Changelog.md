@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6769 - 2021-03-01
 ### Fixed
-- Fixed a regression in SignalMemoryTracking, introduced in 1.0.6763 (PR2044), that could cause a black screen on the Monster Hunter Rise Demo.
+- Fixed a regression in SignalMemoryTracking, introduced in 1.0.6763 (PR 2044), that could cause a black screen on the Monster Hunter Rise Demo.
 
 ## 1.0.6768 - 2021-02-28
 ### Changed
