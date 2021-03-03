@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6773 - 2021-03-02
 ### Changed
 - Added loading bars at the bottom of the main window for pre-boot host shader cache building and PPTC translation operations to give users a visual indicator of boot progress. 
-  - Removed associated console entries for both of these activities. Rebuilding shaders after an invalidating event will remain in the console.
+  - Removed associated console entries for both of these activities. Rebuilding shaders after an invalidating event will show both in the console and in the loading bar.
 
 ## 1.0.6772 - 2021-03-02
 ### Added
