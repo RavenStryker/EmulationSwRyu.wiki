@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6774 - 2021-03-04
+### Fixed
+- Fixed SetStandardSteadyClockInternalOffset permission check.
+
 ## 1.0.6773 - 2021-03-02
 ### Changed
 - Added loading bars at the bottom of the main window for pre-boot host shader cache building and PPTC translation operations to give users a visual indicator of boot progress. 
