@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6777 - 2021-03-07
+### Changed
+- Modified the component mask to be flipped if the target is BGRA.
+  - On its own, should not result in any visible changes. Requires better bindless texture handling in order for visual improvements to be realized (such as fixing the shadows in Braveley Default II battles).
+
 ## 1.0.6776 - 2021-03-06
 ### Changed
 - Removed unused physical region memory tracking.
