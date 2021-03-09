@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6778 - 2021-03-09
 ### Changed
 - Emulator now allows bindless handles to be found for image/texture instructions with predicates, when the assignment of the texture handle is within the same predicate.
-  - Fixes character shadows and eye rendering on Bravely Default II.
+  - Fixes character shadows and eye animations on Bravely Default II.
   - Fixes broken rendering in the Billiards and Shooting Gallery mini-games in 51 Worldwide Games.
   - Probably fixes other broken rendering in games with bindless textures.
   - Resolves conflicts between bindless textures and shader cache that previously required shader cache to be purged or disabled prior to each boot of an affected game.
