@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6778 - 2021-03-09
+## 1.0.6779 - 2021-03-09
 ### Changed
 - Emulator now allows bindless handles to be found for image/texture instructions with predicates, when the assignment of the texture handle is within the same predicate.
   - Fixes character shadows and eye animations on Bravely Default II.
