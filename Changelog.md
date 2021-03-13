@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6782 - 2021-03-13
+### Fixed
+- Fixed a Github actions warning. No emulator code changes.
+
 ## 1.0.6781 - 2021-03-10
 ### Fixed
 - ILibraryAppletAccessor handles are now closed on disposal.
