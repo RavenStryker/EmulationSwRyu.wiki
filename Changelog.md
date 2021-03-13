@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6783 - 2021-03-13
+### Changed
+- Implemented an override to the openal-soft audio output mode to fix a potential loss in audio quality while using the OpenAL backend if Windows audio output was in headphone mode.
+
 ## 1.0.6782 - 2021-03-13
 ### Fixed
 - Fixed a Github actions warning. No emulator code changes.
