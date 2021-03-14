@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6785 - 2021-03-14
+### Fixed
+- Fixed a typo in a debug assert message within the OpenAL implementation details.
+
 ## 1.0.6784 - 2021-03-14
 ### Changed
 - The active audio device is now reported as a TV, rather than internal speakers.
