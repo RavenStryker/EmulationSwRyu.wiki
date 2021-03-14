@@ -5,6 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Changed
 - The active audio device is now reported as a TV, rather than internal speakers.
   - Fixes noticeably poor audio quality in Pokemon Sword and Shield, and potentially other games.
+  - May also enable 5.1 audio output on games where it was not functioning properly before.
 
 ## 1.0.6783 - 2021-03-13
 ### Changed
