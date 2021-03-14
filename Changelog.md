@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6784 - 2021-03-14
+### Changed
+- The active audio device is now reported as a TV, rather than internal speakers.
+  - Fixes noticeably poor audio quality in Pokemon Sword and Shield, and potentially other games.
+
 ## 1.0.6783 - 2021-03-13
 ### Changed
 - Implemented an override to the openal-soft audio output mode to fix a potential loss in audio quality while using the OpenAL backend if Windows audio output was in headphone mode.
