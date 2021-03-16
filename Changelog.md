@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6787 - 2021-03-16
+### Changed
+- Improved the grammar in a code comment. No emulator functionality changes.
+
 ## 1.0.6786 - 2021-03-15
 ### Changed
 - Improved portable mode operation:
