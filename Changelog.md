@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6789 - 2021-03-18
+### Changed
+- Reworded some pop-up dialog boxes for better clarity of the messages to the end user. No emulator functionality changes.
+
 ## 1.0.6788 - 2021-03-18
 ### Added
 - Added Amiibo scan emulation of all Amiibos.
