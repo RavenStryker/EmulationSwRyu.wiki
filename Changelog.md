@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6791 - 2021-03-18
 ### Added
 - Added more items to standard logs for troubleshooting purposes.
-  - Includes Docked/Handheld state/toggling, selected audio backend, and Vsync status/toggling.
+  - Now logs Docked/Handheld state/toggling, selected audio backend, and Vsync status/toggling.
 
 ## 1.0.6790 - 2021-03-18
 ### Added
