@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6792 - 2021-03-18
+### Changed
+- Removed the IIpcService.cs interface references as it is no longer needed or used.
+
 ## 1.0.6791 - 2021-03-18
 ### Added
 - Added more items to standard logs for troubleshooting purposes.
