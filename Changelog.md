@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6797 - 2021-03-22
+### Changed
+- Optimized the operation of & code for the GUI progress reporting (PPTC & Shader Cache loading bars).
+  - Fixes an issue that could cause a string of GTK-related code warnings to pop-up in the console upon opening the emulator.
+
 ## 1.0.6795/1.0.6796 - 2021-03-20
 ### Changed
 - Adjusted some CI build configurations.
