@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6800 - 2021-03-25
+### Added
+- Implemented CPU instructions: Sqdmulh_Ve & Sqrdmulh_Ve Inst.s with tests.
+  - Fixes missing opcode crash on Monster Hunter Rise.
+
 ## 1.0.6799 - 2021-03-25
 ### Added
 - Implemented SetRequestExitToLibraryAppletAtExecuteNextProgramEnabled and added a placeholder for the ectx services.
