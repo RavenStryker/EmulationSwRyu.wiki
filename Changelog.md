@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6799 - 2021-03-25
+### Added
+- Implemented SetRequestExitToLibraryAppletAtExecuteNextProgramEnabled and added a placeholder for the ectx services.
+  - Fixes a missing service crash on CARRION, The Witch and The 66 Mushrooms, Pixel Game Maker Series Werewolf Princess Kaguya, and Monster Hunter Rise v1.1.1.
+
 ## 1.0.6798 - 2021-03-24
 ### Changed
 - Cleaned up sfdnsres service implementation and added several related services:
