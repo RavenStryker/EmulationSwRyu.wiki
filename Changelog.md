@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6802 - 2021-03-26
 ### Changed
 - Moved the bindless check stopgap from translation to decode phase, and disables cache-related processing early.
-  - Fixes Monster Hunter Rise 1.1.1's issue with Ryujinx's shader cache. You may enable it again while using this version of the game.
+  - Fixes Monster Hunter Rise 1.1.1's issue with Ryujinx's shader cache. You may now enable it while using this version of the game.
 
 ## 1.0.6801 - 2021-03-25
 ### Added
