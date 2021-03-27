@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6804 - 2021-03-27
+### Changed
+- Added credit to AmiiboAPI in the emulator's About window as well as in the README.MD file.
+- Fixed an incorrect warning code in an am service. 
+
 ## 1.0.6803 - 2021-03-27
 ### Added
 - Implemented the TamperMachine module, which fully supports runtime mods & all Atmosphere style cheats (except game pause/resume).
