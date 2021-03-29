@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6808 - 2021-03-29
+### Changed
+- Modified the DNS blacklist to be case-insensitive.
+
 ## 1.0.6807 - 2021-03-29
 ### Changed
 - Optimized PrintRoSectionInfo code.
