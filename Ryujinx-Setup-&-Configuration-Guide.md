@@ -497,7 +497,7 @@ All Amiibo are able to be virtually scanned within the emulator, as long as you 
 1. While playing a game that supports Amiibo, either navigate to the area where Amiibo scanning is expected, or press/hold the correct button to enable the Amiibo scan prompt (this site has a basic list of supported games and what benefits are provided by each: https://amiibo.life/games  
 2. Click the "Actions" menu header, then click "Scan an Amiibo"  
 ![unknown1](https://user-images.githubusercontent.com/4905390/111011795-d82d9400-839a-11eb-8798-c426fe5bc973.png)  
-3. Choose the Amiibo you want from the Amiibo Series and Character dropdowns. Note that only the Amiibo that have content for the game you are playing are shown. All the same, if you'd like to see all Amiibo, you can check the box that says "Show All Amiibo".  
+3. Choose the Amiibo you want from the Amiibo Series and Character dropdowns. Note: only the Amiibo that have content for the game you are currently playing are shown in this window. All the same, if you'd like to see all Amiibo you may check the box that says "Show All Amiibo".  
   ![unknown2](https://user-images.githubusercontent.com/4905390/111011810-e8de0a00-839a-11eb-8a5c-d03b0e094ec4.png)  
 **Addendum:** In The Legend of Zelda: Breath of the Wild, you may continually scan Amiibo as many times as you wish by checking the box labeled "Hack: Use Random Tag Uuid" box.
 
