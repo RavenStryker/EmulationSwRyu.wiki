@@ -34,6 +34,8 @@ Ryujinx checks for updates automatically at startup. You can disable this featur
 
 [Motion Controls](#motion-controls)
 
+[Amiibo Emulation](#amiibo-emulation)
+
 [Profiled Persistent Translation Cache](#profiled-persistent-translation-cache)
 
 [Graphics Enhancements](#graphics-enhancements)
@@ -485,6 +487,19 @@ If you set your controller type to Joycon Pair, an option called "Mirror Input" 
 5. Click Save to save your configuration.
 
 Repeat steps 2 through 5 for any other motion controllers you wish to configure. If you have more than one, make sure to choose the respective slot # for each controller!
+
+Amiibo Emulation
+================
+
+All Amiibo are able to be virtually scanned within the emulator, as long as you are actively connected to the internet. No files or dumps are required!
+
+**To scan an Amiibo:**
+1. While playing a game that supports Amiibo, either navigate to the area where Amiibo scanning is expected, or press/hold the correct button to enable the Amiibo scan prompt (this site has a basic list of supported games and what benefits are provided by each: https://amiibo.life/games  
+2. Click the "Actions" menu header, then click "Scan an Amiibo"  
+![unknown1](https://user-images.githubusercontent.com/4905390/111011795-d82d9400-839a-11eb-8798-c426fe5bc973.png)  
+3. Choose the Amiibo you want from the Amiibo Series and Character dropdowns. Note that only the Amiibo that have content for the game you are playing are shown. All the same, if you'd like to see all Amiibo, you can check the box that says "Show All Amiibo".  
+  ![unknown2](https://user-images.githubusercontent.com/4905390/111011810-e8de0a00-839a-11eb-8a5c-d03b0e094ec4.png)  
+**Addendum:** In The Legend of Zelda: Breath of the Wild, you may continually scan Amiibo as many times as you wish by checking the box labeled "Hack: Use Random Tag Uuid" box.
 
 Profiled Persistent Translation Cache
 =====================================
