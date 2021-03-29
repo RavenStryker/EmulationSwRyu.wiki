@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6807 - 2021-03-29
 ### Changed
 - Optimized PrintRoSectionInfo code.
-  - Reduces game launch time by a small amount. May not be noticeable in many cases.
+  - Reduces game load time by a small amount. May not be noticeable in many cases.
 
 ## 1.0.6806 - 2021-03-27
 ### Added
