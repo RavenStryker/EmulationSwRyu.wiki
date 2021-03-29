@@ -502,13 +502,13 @@ game.
 **unlocked on the third launch! These improvements are permanent and do**
 **not require any extra launches going forward.**
 
-To enable *Profiled Persistent Translation Cache*:
+PPTC (Profiled Persistent Translation Cache) is now enabled by default. To disable it:
 
 1.  With *Ryujinx* open, click on *Options \> Settings*\
     ![image](https://user-images.githubusercontent.com/62343878/86279303-082f6100-bb97-11ea-92bc-68f24612d7e2.png)
     
 
-2.  Then navigate to the *System* tab and **check the box** marked
+2.  Then navigate to the *System* tab and **uncheck the box** marked
     *Enable Profiled Persistent Translation Cache*\
     ![image](https://user-images.githubusercontent.com/62343878/86279433-3b71f000-bb97-11ea-8bd2-0435ba8ece33.png)
 
