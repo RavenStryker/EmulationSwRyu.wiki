@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6810 - 2021-04-02
+### Added
+- Implemented shader HelperThreadNV/gl_HelperInvocation.
+  - Fixes flickering textures on Monster Hunter Rise.
+  - OpenGL requirements for the emulator have been raised to OpenGL 4.5 minimum (previously 4.4).
+
 ## 1.0.6809 - 2021-03-29
 ### Changed
 - Command flushes are now forced after creating a syncpoint.
