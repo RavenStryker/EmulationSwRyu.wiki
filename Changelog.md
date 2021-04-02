@@ -5,7 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed
 - Updated the Tamper Machine module with the following fixes:
   - Fixed a crash that could occur while applying runtime mods/cheats to an unpacked game.
-  - Fixed an inconsistency in sleep timings and adjusted the duration to more closely match Atmosphere.
+  - Fixed an inconsistency in sleep timings and adjusted the duration to more closely match Atmosphere's.
 
 ## 1.0.6810 - 2021-04-02
 ### Added
