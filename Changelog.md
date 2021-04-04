@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6819 - 2021-04-04
+### Added
+- Exposes an option on the UI to increase the amount of the emulated Switch memory from 4GB to 6GB.
+  - Since there are no known retail Switch consoles with 6GB of RAM, this option has been placed under the Hacks section next to the "Ignore Missing Services" option.
+
 ## 1.0.6818 - 2021-04-03
 ### Changed
 - Debug builds posted by github-actions on pull requests are now hidden.
