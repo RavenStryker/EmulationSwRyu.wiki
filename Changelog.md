@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6824 - 2021-04-08
+### Changed
+- Auto-updating has been once again enabled in portable mode configurations.
+  - NOTE: if you are currently using portable mode, please download this update manually from the link above or from https://ryujinx.org/download
+
 ## 1.0.6823 - 2021-04-07
 ### Fixed
 - Fixed PermissionLevel names within the FriendService.
