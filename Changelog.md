@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6830 - 2021-04-13
+### Changed
+- Added several new items to logging, for troubleshooting and log analysis purposes.
+- Now logs hotkey and UI menu item changes while a game is running.
+
 ## 1.0.6829 - 2021-04-12
 ### Changed
 - Miscellaneous PPTC optimizations to handle games with large exeFS.
