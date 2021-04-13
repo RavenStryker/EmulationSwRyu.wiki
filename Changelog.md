@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6832 - 2021-04-13
+### Changed
+- Applied lossless image compression to various image resources within the GUI, saving a whopping 69KB.
+
 ## 1.0.6831 - 2021-04-13
 ### Added
 - Added initial support for 12.x IPC system.
