@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6831 - 2021-04-13
+### Added
+- Added initial support for 12.x IPC system.
+  - Also adds support for the new SM commands ids available on TIPC.
+
 ## 1.0.6830 - 2021-04-13
 ### Changed
 - Added several new items to logging, for troubleshooting and log analysis purposes.
