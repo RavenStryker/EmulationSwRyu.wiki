@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6833 - 2021-04-14
 ### Changed
-- Miria has arrived! As a preparation for the upcoming new UI and for Vulkan, this udpate removes OpenTK 3 dependency entirely.
+- Miria has arrived! As a preparation for the upcoming new UI and for Vulkan, this update removes OpenTK 3 dependency entirely.
 - Switched to OpenTK 4 for OpenAL implementation and mark OpenAL implementation as obsolete.
 - Switched to OpenTK 4 for the Ryujinx.Graphics.OpenGL project.
 - The emulator now uses SPB for context creation and manipulations instead of OpenTK 3.
