@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6836 - 2021-04-15
+### Changed
+- Subtracted haptic and sensor initialization in the SDL2 implementation as they are not needed.
+  - Fixes an issue that could occur in certain Windows 10 environments with group policy set in a way that prevented the emulator from launching.
+
 ## 1.0.6835 - 2021-04-14
 ### Added
 - Stubbed IApplicationFunctions ExtendSaveData
