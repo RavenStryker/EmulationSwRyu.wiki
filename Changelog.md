@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6837 - 2021-04-17
+### Fixed
+- Fixed a controller applet related softlock occurring in Mario Kart 8 Deluxe while navigating multiplayer menus.
+
 ## 1.0.6836 - 2021-04-15
 ### Changed
 - Subtracted haptic and sensor initialization from the SDL2 implementation as they are not needed.
