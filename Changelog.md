@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6838 - 2021-04-17
+### Fixed
+- Fixed a bug in the Intel view copy workaround to take the texture target from the storage rather than the view, when using the storage handle for the copy.
+
 ## 1.0.6837 - 2021-04-17
 ### Fixed
 - Fixed a controller applet related softlock occurring in Mario Kart 8 Deluxe while navigating multiplayer menus.
