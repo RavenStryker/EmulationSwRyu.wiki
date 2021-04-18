@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6843 - 2021-04-18
 ### Changed
-- Miscellaneous CPU emulation code optimization.
+- Miscellaneous CPU emulation optimization.
 
 ## 1.0.6842 - 2021-04-18
 ### Fixed
