@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6846 - 2021-04-22
+### Changed
+- Cleaned up the mm:u services, replacing previously unknown values with those that are now known.
+
 ## 1.0.6845 - 2021-04-20
 ### Changed
 - Keyboard input is no longer queried if a controller is not set/selected.
