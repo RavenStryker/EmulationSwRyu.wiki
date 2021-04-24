@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6848 - 2021-04-24
+### Fixed
+- Cleaned up various incorrect types in code from 2018 across the Ryujinx.HLE project.
+
 ## 1.0.6847 - 2021-04-23
 ### Added
 - Implemented custom user profile emulation.
