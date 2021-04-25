@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6850 - 2021-04-24
+### Fixed
+- Fixed a typo in NpadIdType (changed uint to int).
+  - Resolved a regression causing a crash on launch in Bayonetta 2 and possibly other games with similar HID calls.
+
+## 1.0.6849 - 2021-04-24
+### Fixed
+- Fixed IsRegionInUse check on NV memory allocator. This was a non-fatal error calling the AllocSpace ioctl on a few games.
+
 ## 1.0.6848 - 2021-04-24
 ### Fixed
 - Cleaned up various incorrect types in code from 2018 across the Ryujinx.HLE project.
