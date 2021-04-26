@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6852 - 2021-04-26
+### Fixed
+- Fixed a bug in GetClockSnapshot that was causing the steady clock timepoint to fail to be written.
+  - Resolves a soft-lock occurring in early splash screens on Shantae. The game is now playable.
+
 ## 1.0.6851 - 2021-04-26
 ### Fixed
 - Fixed unsolicited input (buttons pressing themselves/analog directions without user input) in all games known to exhibit the issue, including Mega Man 11, Crash Bandicoot 4, Black Legend, Balan Wonderworld, ADVERSE, Effie, and many other UE4 games.
