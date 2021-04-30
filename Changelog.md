@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6854 - 2021-04-30
+### Changed
+- Changed logger to include certain values that were previously only written in the console.
+
 ## 1.0.6853 - 2021-04-30
 ### Changed
 - Increased the Amiibo internal scan delay from 50ms to 125ms.
