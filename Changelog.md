@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6853 - 2021-04-30
 ### Changed
-- Changed the Amiibo internal scan delay from 50ms to 125ms.
+- Increased the Amiibo internal scan delay from 50ms to 125ms.
   - Fixes Amiibo scanning in Hyrule Warriors: Age of Calamity and Fire Emblem: Three Houses.
 
 ## 1.0.6852 - 2021-04-26
