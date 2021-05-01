@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6855 - 2021-05-01
 ### Fixed
-- Fixed a bug that caused buffer memory modified shaders to not be flushed.
+- Fixed a bug that caused buffer memory modified shaders to not be flushed in certain cases.
   - Fixes a bug in New Pokémon Snap causing photos to not be identified.
 
 ## 1.0.6854 - 2021-04-30
