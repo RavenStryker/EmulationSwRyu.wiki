@@ -5,6 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed
 - Fixed a bug that caused buffer memory modified shaders to not be flushed in certain cases.
   - Fixes a bug in New Pokémon Snap causing photos to not be identified.
+  - Fixes a regression in Monster Hunter Rise where insects were invisible.
 
 ## 1.0.6854 - 2021-04-30
 ### Changed
