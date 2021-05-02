@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6857 - 2021-05-02
+### Changed
+- Update to FFmpeg 4.4.0 
+
 ## 1.0.6856 - 2021-05-02
 ### Changed
 - Rewrite HID shared memory management
