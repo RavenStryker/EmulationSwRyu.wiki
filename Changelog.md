@@ -1,13 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6858 - 2021-05-02
+### Changed
+- Cleaned Discord Precense
+  - Removed hardcoded title list and special icons for them.
+  - Added a buttton to https://ryujinx.org/
+  - Updated to latest version.
+
 ## 1.0.6857 - 2021-05-02
 ### Changed
-- Update to FFmpeg 4.4.0 
+- Updated to FFmpeg 4.4.0 
 
 ## 1.0.6856 - 2021-05-02
 ### Changed
-- Rewrite HID shared memory management
+- Rewrited HID shared memory management
   - This have no impacts on inputs.
 
 ## 1.0.6855 - 2021-05-01
