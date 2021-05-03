@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.0.6859 - 2021-05-03
+### Fixed
+- Fixed an issue that caused Linux to be unable to use FFmpeg since 1.0.6857.
+
 ## 1.0.6858 - 2021-05-02
 ### Changed
 - Cleaned Discord Precense
