@@ -1,6 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6860 - 2021-05-03
+### Added
+- Implemented a base for a possible future Vulkan integration with the current GTK3 UI.
 
 ## 1.0.6859 - 2021-05-03
 ### Fixed
