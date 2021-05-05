@@ -66,7 +66,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   At least 8GB RAM
 
--   A video card/GPU that supports OpenGL 4.4 or higher
+-   A video card/GPU that supports OpenGL 4.5 or higher
 
 -   Your Switch keys and either your dumped firmware or recent game
     cartridge untrimmed XCI
