@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6865 - 2021-05-07
+### Fixed
+- Fixed the default value for GraphicsConfig.MaxAnisotropy. No expected changes in emulator operation.
+
 ## 1.0.6864 - 2021-05-05
 ### Changed
 - Corrected a couple of issues regarding SM instances and TIPC.
