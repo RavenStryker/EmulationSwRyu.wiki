@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6868 - 2021-05-11
 ### Fixed
 - Fixed a specific core migration bug on the scheduler that could occur during context switching.
-  - There are no currently known triggers for this bug; as such the end user experience during emulation is not expected to change.
+  - There are no currently known triggers for this bug; as such, there are no expected changes to emulator behavior.
 
 ## 1.0.6867 - 2021-05-08
 ### Fixed
