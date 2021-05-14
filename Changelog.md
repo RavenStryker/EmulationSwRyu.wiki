@@ -1,6 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6872 - 2021-05-14
+No changes.
+
 ## 1.0.6871 - 2021-05-13
 ### Changed
 - Miscellaneous x86 code generation optimizations.
