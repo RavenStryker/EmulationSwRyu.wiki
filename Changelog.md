@@ -1,6 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6873 - 2021-05-16
+- Decoupled the Ryujinx configuration instance from all Ryujinx subprojects and moved directly to the Ryujinx project.
+
 ## 1.0.6872 - 2021-05-14
 No changes.
 
