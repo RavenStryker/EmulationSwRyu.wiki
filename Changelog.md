@@ -1,6 +1,9 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6878 - 2021-05-19
+- Refactored shader resource description creation and moved it out of the GLSL backend to the translator. No expected changes to emulator behavior.
+
 ## 1.0.6877 - 2021-05-19
 - Shader recompilation/rebuilding triggered at boot-time (such as in the case of a driver upgrade of shader code change) is now multi-threaded.
   - Reduces boot-time shader recompilation time by up to 75%.
