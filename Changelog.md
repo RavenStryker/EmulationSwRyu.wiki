@@ -1,9 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6876 - 2021-05-19
+- Fixed an issue with bindless textures when CbufSlot is not equal to the current TextureBufferIndex.
+  - Fixes random chance of screen color flickering in Super Mario Party.
+
 ## 1.0.6875 - 2021-05-16
 - LocalVariable is now allowed to be assigned more than once.
-  -Allows flow controls such as loops and if-elses with LocalVariables participating in phi nodes.
+  - Allows flow controls such as loops and if-elses with LocalVariables participating in phi nodes.
 
 ## 1.0.6874 - 2021-05-16
 - Moved the Windows Intel/AMD view format workaround out of the backend and replaced it with copy dependencies.
