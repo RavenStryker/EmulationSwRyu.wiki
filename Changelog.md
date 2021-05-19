@@ -2,7 +2,7 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6877 - 2021-05-19
-- Shader re-compilation/rebuilding triggered at boot-time (such as in the case of a driver upgrade of shader code change) is now multi-threaded.
+- Shader recompilation/rebuilding triggered at boot-time (such as in the case of a driver upgrade of shader code change) is now multi-threaded.
   - Reduces boot-time shader recompilation time by up to 75%.
 
 ## 1.0.6876 - 2021-05-19
