@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6881 - 2021-05-20
+### Changed
+- Assigned _backgroundContext before starting its working thread.
+  - Fixes a random chance for an embedded game to crash on launch.
+
 ## 1.0.6880 - 2021-05-20
 ### Changed
 - Minor optimization to CPU emulation code.
