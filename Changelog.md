@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6879 - 2021-05-20
+## 1.0.6880 - 2021-05-20
 ### Changed
 - Minor optimization to CPU emulation code.
 
