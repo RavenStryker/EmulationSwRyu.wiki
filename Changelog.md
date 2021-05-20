@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6885 - 2021-05-20
+### Fixed
+- Fixed a regression that had broken resolution scaling in the Hyrule Warriors/Fire Emblem Warriors series of games.
+
 ## 1.0.6884 - 2021-05-20
 ### Fixed
 - Fixed a regression introduced in 1.0.6878 (PR 2290) where buffer and texture information from one vertex shader was not propagated to the other after they were merged.
