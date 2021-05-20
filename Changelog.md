@@ -2,6 +2,10 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6879 - 2021-05-20
+### Changed
+- Minor optimization to CPU emulation code.
+
+## 1.0.6879 - 2021-05-20
 ### Added
 - Added VIC/ORR Vd.T, #imm fast paths.
 
