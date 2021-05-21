@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6889 - 2021-05-21
+### Added
+- Implemented another Depth32F texture variant.
+  - Along with the previous merge and the one following, greatly improves rendering on Yo-kai Watch 1.
+
 ## 1.0.6888 - 2021-05-21
 ### Fixed
 - Fixed non-independent blend state entries being missing from the state table.
