@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6895 - 2021-05-25
+### Changed
+- Implemented all changes made in audren REV9 on 12.0.0.
+
 ## 1.0.6894 - 2021-05-24
 ### Changed
 - POWER Update: implemented a new host mapped memory manager for major performance improvements across the board. Fastest option is now set by default.
