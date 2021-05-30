@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6897 - 2021-05-30
+### Fixed
+- Fixed an inverted low/high mask value on GetThreadCoreMask32 syscall.
+  - Allows Game Tengoku CruisinMix Special to boot further.
+
 ## 1.0.6896 - 2021-05-29
 ### Changed
 - Implemented a multi-level function table.
