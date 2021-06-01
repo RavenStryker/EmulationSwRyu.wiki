@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6900 - 2021-06-01
 ### Changed
-- Changed the clear alpha channel to be applied on the bound framebuffer instead of clearing by its handle.
+- Changed the clear alpha channel to be applied on the bound framebuffer instead of clearing the alpha channel by its handle.
   - Fixes the infamous "black screen" bug occurring on AMD GPUs since driver 21.4.1.
 
 ## 1.0.6899 - 2021-05-31
