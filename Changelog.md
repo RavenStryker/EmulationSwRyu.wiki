@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6904 - 2021-06-02
+### Fixed
+- Resolved a bug involving texture blit off-by-one errors that caused the destination textures to have a black border.
+  - Fixes overly bright lighting on Fast RMX.
+  - Fixes incorrect Mii character face rendering on Mario Kart 8 Deluxe.
+
 ## 1.0.6903 - 2021-06-02
 ### Changed
 Oops! Looks like quite a few of you are still using Dinput controllers. 
