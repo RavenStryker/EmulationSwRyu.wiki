@@ -6,6 +6,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - Resolved a bug involving texture blit off-by-one errors that caused the destination textures to have a black border.
   - Fixes overly bright lighting on Fast RMX.
   - Fixes incorrect Mii character face rendering on Mario Kart 8 Deluxe.
+  - Fixes a blue or transparent bar appearing at the top of the screen in Kirby Star Allies with resolution scaling enabled.
 
 ## 1.0.6903 - 2021-06-02
 ### Changed
