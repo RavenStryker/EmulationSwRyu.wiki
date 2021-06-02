@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6906 - 2021-06-02
+### Changed
+- Updated README.MD with latest motion/audio/SDL2 information as well as current game compatibility statistics.
+
 ## 1.0.6905 - 2021-06-02
 ### Fixed
 - Fixed a shader bug with mixed PBK and SSY addresses on the stack.
