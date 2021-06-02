@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6903 - 2021-06-02
 ### Changed
 Oops! Looks like quite a few of you are still using Dinput controllers. 
-- Reverted the change that fixed the rare emulator hang on launch issue for now while we look into alternative fixes.
+- Reverted the specific change that fixed the rare emulator hang on launch issue for now while we look into alternative fixes.
   - Fixes Dinput controllers not being recognized by the emulator.
 
 ## 1.0.6902 - 2021-06-02
