@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6901 - 2021-06-02
 ### Changed
+- Updated SDL2-CS.
+  - Fixes motion controls not working in Linux.
+  - Fixes a rare situation where the emulator could hang on launch for an undetermined period of time.
+
+## 1.0.6901 - 2021-06-02
+### Changed
 - Now uses quads on OpenGL hosts when supported.
   - Improves OpenGL performance in Xenoblade Chronicles DE/2, Fast RMX, and potentially other games.
 
