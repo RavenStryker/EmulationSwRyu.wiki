@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6901 - 2021-06-02
+### Changed
+- Now uses quads on OpenGL hosts when supported.
+  - Improves OpenGL performance in Xenoblade Chronicles DE/2, Fast RMX, and potentially other games.
+
 ## 1.0.6900 - 2021-06-01
 ### Changed
 - Changed the clear alpha channel to be applied on the bound framebuffer instead of clearing the alpha channel by its handle.
