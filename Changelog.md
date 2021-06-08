@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6908 - 2021-06-09
+### Fixed
+- Fixed a long-standing regression caused by the addition of GPU syncpoints (PR 980) that was causing a crash on New Super Lucky's Tale.
+
 ## 1.0.6907 - 2021-06-09
 ### Changed
 - Added support for bindless textures with separate constant buffers for texture and sampler.
