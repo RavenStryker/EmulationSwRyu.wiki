@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6913 - 2021-06-16
 ### Changed
-- Loading the default controller profile once again sets the controller type to Pro Controller. When Miria was released, this function had been changed to load Joycon Pair instead; this update reverts that change.
+- Loading the default controller profile once again sets the controller type to Pro Controller. When Miria released, the function was changed to load Joycon Pair; this update reverts that change.
 
 ## 1.0.6912 - 2021-06-14
 ### Changed
