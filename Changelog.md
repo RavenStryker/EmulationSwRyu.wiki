@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6918 - 2021-06-22
+### Fixed
+- Remove size checks for IPC buffer type 0x21/0x22.
+  - Fixes a bsd service issue with homebrews and some games included Knockout City.
+
 ## 1.0.6917 - 2021-06-21
 ### Fixed
 - Fix a bug that caused one of the account service functions to return an invalid user id if more than one user profile was configured on the emulator.
