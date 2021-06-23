@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6921 - 2021-06-22
 ### Fixed
-- Implement GetSharedFontInOrderOfPriorityForSystem in pl services.
+- Implement GetSharedFontInOrderOfPriorityForSystem in pl service.
 
 ## 1.0.6920 - 2021-06-22
 ### Fixed
