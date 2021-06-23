@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6919 - 2021-06-23
+### Changed:
+- Kernel: Implement SVC MapTransferMemory and UnmapTransferMemory.
+
 ## 1.0.6918 - 2021-06-22
 ### Fixed
 - Remove size checks for IPC buffer type 0x21/0x22.
