@@ -1,6 +1,73 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6935 - 2021-06-23
+### Changed:
+- Improves game searching when you start typing something while browsing the game list. You can now searching by TitleID and keyword (For example, allows to type "odyssey" and find Super Mario Odyssey).
+
+## 1.0.6934 - 2021-06-23 
+### Changed:
+- Implements direct mouse support, similar to the direct keyboard support. This enables games and homebrew that support USB mouse to have that option enabled.
+  - Touchscreen is disabled when direct mouse is enabled. Also, the real cursor is hidden while inside the client area (GTK seems to reset the mouse cursor state often, so you will see the mouse pop in once in a short while).
+
+## 1.0.6933 - 2021-06-23
+### Changed:
+- Implementing supports for multiple GPU channels, enabling games to have separate GPU state. This is usually used when videos are played, as some games creates a separate channel for that. Before this change, a single channel was used for everything, which resulted in crashes as the state ended being corrupted.
+  - Fixes rendering of Doukoku Shoshite..., Skullgirls 2nd Encore, COTTOn Reboot!, Dragonball Xenoverse 2 and more.
+
+## 1.0.6932 - 2021-06-23
+### Changed:
+- This greatly speeds up games that constantly resize buffers, and removes stuttering on games that resize large buffers occasionally.
+  - Large improvement on Super Mario 3D All-Stars. Slowdown now is just due to the creation of the OGL buffer resources. (#1663 needed for best performance)
+  - Improvement to Hyrule Warriors: AoC, and UE4 games. These games still stutter in general due to texture creation/loading.
+  - Small improvement to other games, potential 1-frame stutters avoided.
+  - ForceSynchronizeMemory, which was added with POWER, is no longer needed. Some tests have been added for the MultiRegionHandle.
+
+## 1.0.6931 - 2021-06-23
+### Changed:
+- Implements GetDeviceNickName and SetDeviceNickName in settings service.
+  - Animal Crossing Island Transfer Tool is now bootable.
+
+## 1.0.6930 - 2021-06-23
+### Changed:
+- Implements CreateUserInterface/CreateSystemInterface and stubs Initialize/IsNfcEnabled in nfc service.
+- Implements CreateDebugInterface, CreateSystemInterface and GetRegisterInfo2 in nfp service.
+  - Fixes a wrong size in RegisterInfo struct.
+
+## 1.0.6929 - 2021-06-23
+### Changed:
+- Enables the single file publish feature at the project level to embed the managed dependencies on the executable, and remove some unused dependencies/files.
+
+## 1.0.6928 - 2021-06-23
+### Fixed:
+- Fixes wrong TouchPoint Attribute in the hid shared memory and wrong main window focus value.
+  - Fixes Fullscreen hotkey which needed minimize the window one time before.
+  - Fixes Touch input in Mini Metro, Umineko no Naku Koro ni Saku and probably more games.
+
+## 1.0.6927 - 2021-06-23
+### Fixed:
+- The component order of the instruction is the inverse of the vector returned by textureQueryLod.
+  - Fixes blurry graphics on Mario + Rabbids Kingdom Battle, caused by the shader sampling from the wrong texture level (due to the incorrect LOD value).
+
+## 1.0.6926 - 2021-06-23
+### Changed:
+- Implement VORN (register) Arm32 instruction.
+  - MushihimeSama is now bootable.
+
+## 1.0.6925 - 2021-06-23
+### Fixed:
+- Fixes an issue preventing some outputs from being passed to the pixel shader when geometry shader passthrough is enabled. 
+  - Fixes missing graphics on Game Builder Garage, Nintendo Labo Toy-Con 04: VR Kit and possibly other games. (Note: Does not fix missing apple bug on Game Builder Garage.)
+
+## 1.0.6924 - 2021-06-23
+### Changed:
+- Implement GetPlayerLedPattern, SetNpadJoyHoldType, GetNpadJoyHoldType, IsVibrationDeviceMounted (Needed by Super Mario Odyssey) in hid service.
+- Implement GetLastActiveNpad, GetNpadSystemExtStyle, GetAppletFooterUiType and stub ApplyNpadSystemCommonPolicy in hid:sys service.
+
+## 1.0.6923 - 2021-06-23
+### Changed:
+- Unbind input keys in the controller window by middle-clicking while an input is selected.
+
 ## 1.0.6922 - 2021-06-22
 ### Fixed
 - Implement SaveSystemReport and SaveSystemReportWithUser in prepo services.
