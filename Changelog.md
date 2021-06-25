@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6939 - 2021-06-25
+### Changed:
+- Implements custom (greater than 1) line width support, along with line smoothing support.
+  - Fixes incorrect line thickness on the grid that shows on Mario Golf: Super Rush.
+
 ## 1.0.6938 - 2021-06-25
 ### Fixed:
 - Fixes unwritten shader output values, which was previously using a value of 0 instead of 1.
