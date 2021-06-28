@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.0.6940 - 2021-06-28
+### Added:
+- Support for running the Mii Editor applet was added.
+  - Requires installed firmware 4.0.0+.
+  - Mii Editor applet must be launched outside of a game.
+
 ## 1.0.6939 - 2021-06-25
 ### Changed:
 - Implements custom (greater than 1) line width support, along with line smoothing support.
