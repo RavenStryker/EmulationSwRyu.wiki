@@ -6,7 +6,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Added:
 - Support for taking screenshot was added.
   - You can take screenshot by pressing F8.
-  - Screenshots are saved in your picture folder in the "Ryujinx" subdirectory.
+  - Screenshots are saved in your pictures folder in the "Ryujinx" subdirectory.
   - This support resolution scaling. (example: if you configured a 8K resolution your screenshot will be 8K)
 
 ## 1.0.6940 - 2021-06-28
