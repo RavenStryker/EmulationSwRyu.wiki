@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.0.6942 - 2021-06-29
 ### Changed:
 - Cleanup AOC service and implement some stub calls in AM service.
-  - Tony Hawk’s Pro Skater 1+2 is now bootable:
+  - Tony Hawk’s Pro Skater 1+2 is now bootable.
 
 ## 1.0.6941 - 2021-06-28
 ### Added:
