@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6958 - 2021-07-10
 ### Fixed:
-- Fixes some misc bugs in writable region writeback.
+- Fixes some misc bugs in writable region write-back.
   - No changes expected on games.
 
 ## 1.0.6957 - 2021-07-08
