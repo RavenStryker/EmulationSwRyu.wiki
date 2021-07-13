@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6966 - 2021-07-13
+### Changed:
+- Revert LibHac update
+  - There have been multiple reports of save being destroyed. The issue is being investigated and the update will be rolled again once fixed.
+
 ## 1.0.6965 - 2021-07-13
 ### Fixed:
 - Fixes build error of the headless project caused by changes on version 1.0.6964.
