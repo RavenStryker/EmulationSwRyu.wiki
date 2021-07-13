@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.6965 - 2021-07-13
 ### Fixed:
-- Fix build error of the headless project caused by changes on version 1.0.6964.
+- Fixes build error of the headless project caused by changes on version 1.0.6964.
 
 ## 1.0.6964 - 2021-07-13
 ### Changed:
