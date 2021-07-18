@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6972 - 2021-07-18
+### Changed:
+- Improves drastically the code generation of the audren's DSP.
+  - This may reduce CPU usage on the audio processing side and result in a better CPU time allocation.
+
+
 ## 1.0.6971 - 2021-07-18
 ### Changed:
 - Improves shader tools command line by adding support for target language and API.
