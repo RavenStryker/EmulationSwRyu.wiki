@@ -1,7 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.6975 2021-07-24
+## 1.0.6976 - 2021-07-24
+### Added:
+- Implement an option to hide status and menu bar
+  - The option can be found in the Actions menu. You can press alt to make them appears again.
+
+## 1.0.6975 - 2021-07-24
 ### Fixed
 - Fixes a bug where the right JoyCon is not retrieved from Cemuhook and that the right JoyCon motion shared memory is cleared after update.
   - This should allow right JoyCon to work in The Legend of Zelda: Skyward Sword HD.
