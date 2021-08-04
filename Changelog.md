@@ -1,6 +1,14 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.6982 - 2021-08-04
+### Added
+- Implement (non-HD) vibrations support:
+  - Implement vibration calls of hid service accurately to reverse engineering.
+  - You can enable/disable rumble in the controller settings window.
+  - HD rumble values are converted to non-HD vibration values, you can choose the multipliers for rumble in the controller settings window.
+- Tested working controller are DualSense (PS5), Xbox One, Xbox 360, ProController but working on probably more controllers. Users reports rumble doesn't work on real JoyCons, this will be fixed later if confirmed.
+
 ## 1.0.6981 - 2021-08-04
 ### Fixes:
 - Fixes a regression introduced in #2411:
