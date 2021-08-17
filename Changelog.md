@@ -1,6 +1,23 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7000 - 2021-08-17
+### Changed:
+- Optimizes JIT memory allocations by using an arena allocator, along with other optimizations.
+  - Greatly improves PPTC compilation speeds, reducing the total duration by around 20%-60% depending on the game.
+  - Lowers memory usage when rebuilding PPTC.
+  - Reduces stutters and time taken to reach peak performance with PPTC disabled and on the first run (before PPTC is built).
+  - Fixes a bug that could cause incorrect code to be generated in some rare cases, where a shift value was overwritten with an incorrect value.
+
+## 1.0.6999 - 2021-08-17
+### Fixed:
+- Fixes a crash that could happen when mounting save data if the keys or SD seed changed.
+
+## 1.0.6998 - 2021-08-17
+### Fixed:
+- Allows transform feedback data to be flushed when accessed from CPU.
+  - Fixes some vertex explosions on SNK Heroines: Tag Team Frenzy.
+
 ## 1.0.6997 - 2021-08-12
 ### Changed:
 - Updates the LibHac dependency to version 0.13.1. This improves the accuracy of the emulator file system implementation, and solve some file system and save related issues on games. See below for a more detailed list of changes.
