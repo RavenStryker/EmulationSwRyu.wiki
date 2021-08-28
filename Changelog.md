@@ -1,6 +1,58 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7018 - 2021-08-27
+- Avoid redundant texture scale updates.
+  - Minor performance improvements on some games, most notably Xenoblade Chronicles: Definitive Edition.
+
+## 1.0.7017 - 2021-08-26
+### Added:
+- Added support for attribute indexing, required by Donkey Kong Country Tropical Freeze, and a few other games.
+  - This improves the rendering on some Donkey Kong Country Tropical Freeze levels.
+
+## 1.0.7016 - 2021-08-26
+### Added:
+- The Graphic Abstraction Layer is now multithreaded.
+  - Allows more finer controls over vendor drivers.
+    - Allows to disable NVIDIA threaded optimization and remove stuttering related to it.
+  - Allows multithreaded shader compilation at runtime and reduce stuttering when multiple shaders can be build at the same time.
+  - This can be enabled or disabled via an option in the settings called "Backend Threading". The default option is "Auto", which always means on right now, but could change for some vendors or backends.
+  - Consult the [pull request](https://github.com/Ryujinx/Ryujinx/pull/2501) for more details.
+
+## 1.0.7015 - 2021-08-26
+### Added:
+- Implement MSR instruction for A32.
+  - Pocket Rumble is now playable.
+
+## 1.0.7014 - 2021-08-26
+### Added:
+- Added support for HLE macros allowing to improve macro efficiency.
+  - For now, the only HLE macro function implemented is MultiDrawElementsIndirectCount, used by Monster Hunter Rise.
+
+## 1.0.7013 - 2021-08-26
+### Fixed
+- Remove missing unicorn files included in the Tests project.
+  - Fixes build warning.
+
+## 1.0.7012 - 2021-08-26
+### Fixed
+- Updates to the 0.13.3 bugfix release of LibHac and removes the workaround introduced in PR #2576.
+  - Fixes regression: SD card saves will now be placed in /Nintendo/save instead of /save/Nintendo.
+
+## 1.0.7011 - 2021-08-26
+### Changed:
+- Added fallbacks for all Audio backends.
+  - SDL2 is now the default audio backend, then OpenAL, then SoundIO. 
+
+## 1.0.7010 - 2021-08-26
+### Fixed:
+- Swap BGR565 components by changing the format.
+  - Fixes regression on some homebrew using a BGR565 framebuffer that stopped rendering.
+
+## 1.0.7009 - 2021-08-26
+### Fixed:
+- Update to Ryujinx.SDL2-CS 2.0.17 (Fix runtime issues on Gentoo)
+
 ## 1.0.7008 - 2021-08-20
 ### Fixed:
 - Adds a workaround for a Libhac issue where an exception is thrown when trying to delete an inexistent folder recursively.
