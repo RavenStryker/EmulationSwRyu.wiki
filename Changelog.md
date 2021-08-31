@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7023 - 2021-08-31
+### Added:
+- Implements support for the shader image atomic instructions.
+  - Fixes object interaction not animating on Yoshi Crafted World in some levels.
+  - Fixes missing lighting on several UE4 games, such as Bravely Default 2, Tony Hawk's Pro Skater 1 + 2, No More Heroes 3, Densha de Go!! and more.
+  - Fixes missing facial animations on several UE4 games, such as Bravely Default 2 and Trials of Mana.
+
 ## 1.0.7022 - 2021-08-30
 ### Fixed:
 - Fixes shader shuffle up instruction, when the source thread ID is out of range.
