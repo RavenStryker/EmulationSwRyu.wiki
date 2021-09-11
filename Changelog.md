@@ -69,6 +69,10 @@ All updates to the Ryujinx official master build will be documented in this file
   - Some instances of glowing objects were also fixed.
   - Note that this does not fix all texture issues with those games, but they are greatly improved now.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.0.7019 - 2021-08-29
 ### Fixed:
 - Fixes a case where threads would not wait until the GPU written data is flushed if more than one thread was trying to access it at the same time.
@@ -3440,4 +3444,5 @@ Known issues:
 ### Added
 - Added Pclmulqdq intrinsic
   - Implemented crc32 in terms of pclmulqdq, which improves performance in some games when performing data integrity verification.
-  
+
+</details>
