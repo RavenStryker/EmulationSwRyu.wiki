@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.7034** - __2021-09-14__
+## 1.0.7034 - 2021-09-14
 ### Fixed:
 - Replace FileChooserDialog with FileChooserNative.
   - Fixes a crash when you add a drive as folder.
