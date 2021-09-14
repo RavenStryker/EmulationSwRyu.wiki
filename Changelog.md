@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7036 - 2021-09-14
+### Fixed:
+- Add Linux Unicorn (for Tests) patch and description.
+
 ## 1.0.7035 - 2021-09-14
 ### Fixed:
 - HOS project cleanup.
