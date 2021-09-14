@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7033 - 2021-09-13
+### Fixed:
+- Refactor PtcInfo.
+  - Reduces the coupling of PtcInfo and the backend by moving relocation tracking to the backend. RelocEntrys remains as RelocEntrys through out the pipeline until it actually needs to be written to the PTC streams. Keeping this representation makes inspecting and manipulating relocations after compilations less painful.
+
 ## 1.0.7032 - 2021-09-11
 ### Fixed:
 - Account for negative strides on DMA copy.
