@@ -3,8 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.7039 - 2021-09-18
 ### Fixed:
-- Pause/Resume entry in Action menu now is properly disabled after switching fullscreen mode.
+- Pause/Resume entry in Action menu now is properly disabled after switching to fullscreen mode.
 - An issue with the Pause changes was fixed that caused Ryujinx to not be properly close.
+
+## 1.0.7038 - 2021-09-15
+### Fixed:
+- Fixes a regression introduced in 1.0.7034, when you try to extract data from games dump.
 
 ## 1.0.7037 - 2021-09-14
 ### Fixed:
