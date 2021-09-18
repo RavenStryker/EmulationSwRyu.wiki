@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.0.7038 - 2021-09-18
+## 1.0.7039 - 2021-09-18
 ### Fixed:
 - Pause/Resume entry in Action menu now is properly disabled after switching fullscreen mode.
 - An issue with the Pause changes was fixed that caused Ryujinx to not be properly close.
