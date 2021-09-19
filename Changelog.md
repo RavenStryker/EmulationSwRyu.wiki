@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7040 - 2021-09-19
+## Added:
+- Amadeus: Implements all the changes made with REV10 (audio service) on 13.0.0.
+
 ## 1.0.7039 - 2021-09-18
 ### Fixed:
 - Pause/Resume entry in Action menu now is properly disabled after switching to fullscreen mode.
