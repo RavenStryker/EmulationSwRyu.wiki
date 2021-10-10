@@ -1,6 +1,22 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7066 - 2021-10-08
+### Changed:
+- Optimize the JIT linear scan register allocator.
+  - The speed of PPTC compilation is greatly improved, in some cases taking half of the time compared to the previous version.
+  - First run or runs with PPTC disabled have also been improved, now taking less time to reach the peak performance.
+
+## 1.0.7065 - 2021-10-07
+### Fixed:
+- Implement the VIC X8B8G8R8 output pixel format.
+  - Fixes missing videos (black screen) on Metroid Dread title screen, menus, new ability guides, area change loading screens and more.
+
+## 1.0.7064 - 2021-10-07
+### Fixed:
+- Reregister flush actions when taking a buffer's modified range list.
+  - Fixes a regression introduced in 1.0.7061, where buffer flush would not happen for data written before buffers were joined.
+
 ## 1.0.7063 - 2021-10-05
 ### Changed:
 - Enable branch tightening when PPTC is enabled.
