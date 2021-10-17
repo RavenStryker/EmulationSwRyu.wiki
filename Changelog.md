@@ -1,6 +1,22 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7077 - 2021-10-17
+### Fixed:
+- Add missing U8/S8 types from shader I2I instruction.
+  - Fixes a regression introduced in 1.0.7069 where in some cases an exception would be thrown when emitting code for a shader.
+
+## 1.0.7076 - 2021-10-17
+### Fixed:
+- Extend bindless elimination to work with masked and shifted handles.
+  - Combined with the change in 1.0.7073, makes Hades render almost correctly.
+  - Improves rendering in The Witcher 3.
+
+## 1.0.7075 - 2021-10-17
+### Added:
+- Implement SHF (funnel shift) shader instruction.
+  - Improves rendering on Cotton/Guardian Saturn Tribute games, and potentially other games.
+
 ## 1.0.7074 - 2021-10-13
 ### Fixed:
 - Fixes a regression introduced on version 1.0.7067 that caused some games using the foreground software keyboard applet and the Mii editor to crash.
