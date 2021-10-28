@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7093 - 2021-10-28
+### Added:
+- Add support for fragment shader interlock.
+  - Fixes flickering lights in Super Mario Party and Mario Party Superstars.
+
 ## 1.0.7092 - 2021-10-28
 ### Added:
 - Add support for the brazilian portuguese language code. 
