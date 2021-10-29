@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7094 - 2021-10-29
+### Changed:
+- ci: Disable macOS x64 build on Appveyor.
+  - Reduces Appveyor build time significantly.
+  - The platform will still be built on Github Actions.
+
 ## 1.0.7093 - 2021-10-28
 ### Added:
 - Add support for fragment shader interlock.
