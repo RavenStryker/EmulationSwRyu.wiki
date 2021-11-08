@@ -7,7 +7,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - Support shader gl_Color, gl_SecondaryColor and gl_TexCoord built-ins.
   - Fixes black screens on games using OpenGL on the Switch, such as rRootate Reloaded and Dragon Quest III.
 
-
 ## 1.0.7100 - 2021-11-08
 ### Fixed:
 - Fix bindless/global memory elimination with inverted predicates.
