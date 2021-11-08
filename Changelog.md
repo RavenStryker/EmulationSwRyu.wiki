@@ -1,13 +1,17 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7100 - 2021-11-08
+### Fixed:
+- Fix bindless/global memory elimination with inverted predicates.
+  - Fixes lighting issues on Disaster Report 4, and possibly other games.
+
 ## 1.0.7099 - 2021-11-08
 ### Fixed:
 - Fix InvocationInfo on geometry shader and bindless default integer const.
   - Fixes a regression introduced in 1.0.7078. Worm Jazz is no longer missing graphics.
   - Fixes some shader compilation errors.
   - On AMD and Intel GPUs, fixes some UE4 games that showed a black screen due to a regression that broke geometry shaders.
-
 
 ## 1.0.7098 - 2021-11-04
 ### Fixed:
