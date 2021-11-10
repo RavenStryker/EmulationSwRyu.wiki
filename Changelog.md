@@ -11,7 +11,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.0.7102 - 2021-11-10
 ### Fixed:
--  Fix direct mouse access checkbox label.
+- Fix direct mouse access checkbox label.
   - Corrects the tooltip for direct mouse access.
 
 ## 1.0.7101 - 2021-11-08 
