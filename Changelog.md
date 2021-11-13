@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7104 - 2021-11-13
+### Fixed:
+- Limit Custom Anisotropic Filtering to only fully mipmapped textures.
+  - Fixes graphical bugs caused by non-Auto Anisotropic Filtering, affecting games such as Astral Chain or Shin Megami Tensei V.
+  - Allows changing Anisotropic Filtering while a game is running.
 
 ## 1.0.7103 - 2021-11-10 
 ### Added:
