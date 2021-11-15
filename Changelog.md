@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7106 - 2021-11-15
+### Fixed:
+- Nickname! - Init Amiibos with Profile's name!
+  - Amiibo now use the name of the current user profile when the name of the owner is requested, instead of "No Name".
+
 ## 1.0.7105 - 2021-11-14
 ### Fixed:
 - Fix shader integer from/to double conversion. 
