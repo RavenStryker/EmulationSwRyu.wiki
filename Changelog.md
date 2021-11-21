@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7107 - 2021-11-21
+### Fixed:
+- Better depth range detection.
+  - Improves rendering in Bastion.
+
 ## 1.0.7106 - 2021-11-15
 ### Fixed:
 - Nickname! - Init Amiibos with Profile's name!
