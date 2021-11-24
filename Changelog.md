@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7108 - 2021-11-24
+### Added:
+- account/ns: Implement 13.0.0+ service calls.
+  - Animal Crossing: New Horizons 2.0.0 (and newer) no longer crashes on boot.
+  - Dying Light no longer crashes on boot.
+
 ## 1.0.7107 - 2021-11-21
 ### Fixed:
 - Better depth range detection.
