@@ -41,7 +41,7 @@ _**Disable P2P Network Hosting:**_
 Unchecked by default. If you are experiencing connectivity issues and cannot get P2P to work, you may check the box labeled "Disable P2P Network Hosting (may increase latency)" to instead use the Ryujinx proxy host server.
 
 _**Username:**_  
-**This option is no longer in this menu.** Instead, we now have user profiles; create a profile and choose your username in **Options > Manager User profiles**.
+**This option is no longer in this menu.** Instead, we now have user profiles; create a profile and choose your username in **Options > Manage User profiles**.
 
 _**Network Passphrase:**_  
 Empty by default. In this state, you will be able to connect to anyone else playing the same game version as yourself. We do recommend changing this to something unique, by either creating a passphrase yourself or clicking the "Generate Random" button and sharing it with your friends to enter the same passphrase. This will protect unwanted parties from joining your game, as well as limit the number of potential rooms to join for popular games like Animal Crossing: New Horizons. We want to make sure you get to the right island!
