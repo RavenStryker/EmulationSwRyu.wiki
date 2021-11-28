@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7111 - 2021-11-28
+### Added:
+- infra: Migrate to .NET 6.
+  - Migrates projects and CI to .NET 6.
+  - May slightly improve performance in some games.
+
 ## 1.0.7110 - 2021-11-28
 ### Fixed:
 - kernel: Fix sleep timing accuracy.
