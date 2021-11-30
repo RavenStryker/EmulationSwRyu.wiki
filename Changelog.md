@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7113 - 2021-11-30
+### Fixed
+- Fix Amiibo hanging since .NET 6 changes.
+  - Fixes a regression introduced in 1.0.7111 where scanning an Amiibo would cause the emulator to lock up.
+
 ## 1.0.7112 - 2021-11-29
 ### Fixed:
 - Don't blow up everything if a DLC file is moved or renamed.
