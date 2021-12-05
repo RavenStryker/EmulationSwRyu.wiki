@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.0.7116 - 2021-12-05
+### Fixed:
+- Fix FLO.SH shader instruction with a input of 0.
+  - No known changes in games.
+
 ## 1.0.7115 - 2021-12-04
 ### Fixed:
 - kernel: Improve GetInfo readability and update to 13.0.0.
