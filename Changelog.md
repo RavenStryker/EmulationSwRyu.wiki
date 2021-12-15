@@ -2,6 +2,14 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7124 - 2021-12-14
+### Changed:
+- Remove unused empty Ryujinx.Audio.Backends project.
+
+## 1.0.7123 - 2021-12-12
+### Changed:
+- misc: Sync Config.json default debug config.
+
 ## 1.0.7122 - 2021-12-08
 ### Fixed:
 - Fix SUATOM and other texture shader instructions with RZ dest.
