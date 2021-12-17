@@ -2,6 +2,10 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7125 - 2021-12-15
+### Changed:
+- Remove debug configuration and schema.
+
 ## 1.0.7124 - 2021-12-14
 ### Changed:
 - Remove unused empty Ryujinx.Audio.Backends project.
