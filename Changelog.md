@@ -7,7 +7,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - Fix for texture pool not being updated when it should + buffer texture fixes.
   - Fixes black vertex explosions on Dragon Quest XI S and possibly other UE4 games.
   - Fixes vertex explosions in Minecraft: Bedrock Edition.
-  - Fixes black/flickering textures in SnowRunner, Balan Wonderworld Demo SpongeBob SquarePants: Battle for Bikini Bottom, Ender Lilies and Yoshi's Crafted World (costume menu).
+  - Fixes black/flickering textures in SnowRunner, Balan Wonderworld Demo, SpongeBob SquarePants: Battle for Bikini Bottom, Ender Lilies and Yoshi's Crafted World (costume menu).
   - Improves rendering slightly in GTA San Andreas (Trilogy).
 
 ## 1.0.7128 - 2021-12-19
