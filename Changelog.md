@@ -3,12 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 
 ## 1.0.7134 - 2021-12-23
-### Added:
+### Changed:
 - Remove PortRemoteClosed warning.
   - Removes the warning as the result is not really an error, but a normal result that is returned under normal operation, when a service session is closed. 
 
 ## 1.0.7133 - 2021-12-23
-### Added:
+### Changed:
 - misc: Update SPB to 0.0.4-build17.
   - Update to a new SPB version targeting .NET 6.
 
