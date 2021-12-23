@@ -2,6 +2,11 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7135 - 2021-12-23
+### Changed:
+- Revert "sdl2: Update to Ryujinx.SDL2-CS 2.0.19" (1.0.7132).
+  - Reverted as it was causing crashes on latest Windows 10 build for some people. 
+
 ## 1.0.7134 - 2021-12-23
 ### Changed:
 - Remove PortRemoteClosed warning.
