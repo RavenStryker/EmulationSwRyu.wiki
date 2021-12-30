@@ -2,6 +2,16 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7151 - 2021-12-30 
+### Fixed:
+- Add support for the R4G4 texture format.
+  - Fixes black HUD elements in the Nintendo 64 NSO version of Ocarina of Time. (The NSO games still require more changes to run.)
+
+## 1.0.7150 - 2021-12-30 
+### Fixed:
+- Fix A1B5G5R5 texture format.
+  - Fixes graphical glitches in the Nintendo 64 NSO version of Ocarina of Time. May fix similar glitches in other N64 emulated titles. (The NSO games still require more changes to run.)
+
 ## 1.0.7149 - 2021-12-30 
 ### Changed:
 - friend: Stub IsFriendListCacheAvailable and EnsureFriendListAvailable.
