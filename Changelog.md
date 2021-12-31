@@ -2,6 +2,13 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7152 - 2021-12-31
+### Fixed:
+- Force crop when presentation cached texture size mismatches.
+  - Fixes rendering being shifted up slightly in Hades.
+  - Fixes NSO Nintendo 64 game selection being shifted up (The NSO games still require more changes to run.)
+  - Fixes similar issue in Super Mario Sunshine.
+
 ## 1.0.7151 - 2021-12-30 
 ### Fixed:
 - Add support for the R4G4 texture format.
