@@ -2,6 +2,11 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7155 - 2022-01-03
+### Added:
+- ffmpeg: Add extra checks and error messages.
+  - In Linux, these logs will make it more evident that a game is crashing because the necessary ffmpeg packages aren't installed.
+
 ## 1.0.7154 - 2022-01-03
 ### Added:
 - Add Cheat Manager.
