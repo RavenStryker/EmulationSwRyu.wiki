@@ -2,6 +2,11 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7159 - 2022-01-04
+### Added:
+- CPU - Implement FCVTMS (Vector).
+  - Allows XCOM 2 Collection to boot.
+
 ## 1.0.7158 - 2022-01-03
 ### Fixed:
 - sfdnsres: Implement NSD resolution.
