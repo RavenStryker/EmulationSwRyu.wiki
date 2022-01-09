@@ -2,6 +2,15 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7162 - 2022-01-09
+### Fixed:
+- Texture Sync, incompatible overlap handling, data flush improvements.
+  - Fixes white water and teleportation animation in Breath of the Wild.
+  - Fixes rainbow lighting in Splatoon 2 after loading screens.
+  - Fixes many rendering/ texture streaming issues in (mostly) UE3/UE4 games, including A Hat in Time, Brothers: A Tale of Two Sons, Darksiders 3, Hellblade: Senua's Sacrifice, Life is Strange: True Colors, possibly more.
+  - Fixes texture corruption in The Witcher 3.
+  - Fixes Mario Kart 8 Deluxe replay thumbnails being from the previous race or black.
+
 ## 1.0.7161 - 2022-01-08 
 ### Fixed:
 - Return error on DNS resolution when guest internet access is disabled.
