@@ -2,6 +2,12 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+
+## 1.0.7163 - 2022-01-10 
+### Fixed:
+- Fix sampled multisample texture size.
+  - Fixes rendering in Okami HD.
+
 ## 1.0.7162 - 2022-01-09
 ### Fixed:
 - Texture Sync, incompatible overlap handling, data flush improvements.
