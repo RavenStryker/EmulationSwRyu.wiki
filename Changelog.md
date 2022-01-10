@@ -2,6 +2,11 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7164 - 2022-01-10 
+### Added:
+- Implement IMUL, PCNT and CONT shader instructions, fix FFMA32I and HFMA32I.
+  - Required by MelonDS Switch port and some homebrew applications. (MelonDS still needs more changes to work.)
+  - Fixes a regression introduced in 1.0.7069.
 
 ## 1.0.7163 - 2022-01-10 
 ### Fixed:
