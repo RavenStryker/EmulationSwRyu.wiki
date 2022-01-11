@@ -1,6 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.0.7167 - 2022-01-11 
+### Fixed:
+- Fix adjacent 3d texture slices being detected as Incompatible Overlaps.
+  - Fixes some regressions introduced in 1.0.7162 which caused 3D texture data to be lost for most slices.
+  - Fixes colour grading in Xenoblade Chronicles 2, and probably more games.
+
+## 1.0.7166 - 2022-01-11
+### Changed:
+- account: Rework LoadIdTokenCache to auto generate a random JWT token.
+
+## 1.0.7165 - 2022-01-11
+### Changed:
+- sfdnsres: Block communication attempt with NPLN servers.
+  - Blocks the emulator from communicating with Monster Hunter Rise servers.
 
 ## 1.0.7164 - 2022-01-10 
 ### Added:
