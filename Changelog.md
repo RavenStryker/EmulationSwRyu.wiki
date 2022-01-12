@@ -2,6 +2,16 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 
+## 1.0.7171 - 2022-01-12 
+### Changed:
+- bsd: Revamp API and make socket abstract.
+  - Cleans up the emulator's sockets code. No known changes to emulator functionality.
+
+## 1.0.7170 - 2022-01-12
+### Fixed:
+- sfdnsres: Fix serialization issues.
+  - Fixes a crash in Monster Hunter Rise when guest Internet access is enabled.
+
 ## 1.0.7169 - 2022-01-12
 ### Changed:
 - Update to LibHac 0.15.0.
