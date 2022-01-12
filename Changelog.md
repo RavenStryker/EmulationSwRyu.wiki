@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.0.7169 - 2022-01-12
+### Changed:
+- Update to LibHac 0.15.0.
+  - No changes to emulator functionality.
+
 ## 1.0.7168 - 2022-01-11
 ### Fixed:
 - Fix render target clear when sizes mismatch.
