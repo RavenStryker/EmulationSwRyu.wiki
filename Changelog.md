@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.31 - 2022-01-22
+**WARNING**: This version requires a manual update by redownloading it from <https://ryujinx.org/download> as a result of AppVeyor takedown of the project.
+### Changed:
+- Release system was switched to GitHub Release as a result of AppVeyor takedown of the project.
+
+
+<details open>
+<summary>Older releases</summary>
+<br>
 
 ## 1.0.7181 - 2022-01-21
 ### Fixed:
@@ -877,10 +886,6 @@ Ryujinx).
   - Fixes "white screen" issue on several Unreal Engine 4 games, including Yoshi Crafted World, Disaster Report 4, No More Heroes 3, JUMP FORCE Deluxe Edition and more.
   - Some instances of glowing objects were also fixed.
   - Note that this does not fix all texture issues with those games, but they are greatly improved now.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.0.7019 - 2021-08-29
 ### Fixed:
