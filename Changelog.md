@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.9 - 2022-01-25
+### Fixed:
+- Convert Octal-Mode to Decimal.
+  - Fixes autoupdater not setting the correct permissions on Linux/Unix. This would sometimes cause the Ryujinx file to lose its "executable" attribute after an autoupdate. 
+
 ## 1.1.8 - 2022-01-24
 ### Fixed:
 - Fix regression on PR builds version number since new release system.
