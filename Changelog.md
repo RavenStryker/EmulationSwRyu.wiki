@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.14 - 2022-01-30
+### Changed:
+- Remove Appveyor from Readme and SLN.
+
 ## 1.1.13 - 2022-01-29
 ### Fixed:
 - Fix small precision error on CPU reciprocal estimate instructions.
