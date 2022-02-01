@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.15 - 2022-01-31
+### Fixed:
+- Fix bug that could cause depth buffer to be missing after clear.
+  - Fixes a regression introduced in 1.0.7168 that caused models not to render in Sonic Colors: Ultimate.
+
 ## 1.1.14 - 2022-01-30
 ### Changed:
 - Remove Appveyor from Readme and SLN.
