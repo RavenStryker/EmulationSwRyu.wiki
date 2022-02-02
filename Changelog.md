@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.16 - 2022-02-02
+### Fixed:
+- Try to ensure save data always has a valid owner ID.
+  - Fixes "ResultFsPermissionDenied (2002-6400)" error that would cause games to close during boot with lots of "ThreadTerminating" errors.
+
 ## 1.1.15 - 2022-01-31
 ### Fixed:
 - Fix bug that could cause depth buffer to be missing after clear.
