@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.17 - 2022-02-06
+### Added:
+- ARMeilleure: OpCodeTable: Add CMN (RsReg).
+  - Implements missing CPU instruction.
+
 ## 1.1.16 - 2022-02-02
 ### Fixed:
 - Try to ensure save data always has a valid owner ID.
