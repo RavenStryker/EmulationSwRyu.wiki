@@ -9,7 +9,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.18 - 2022-02-06
 ### Added:
 - ARMeilleure: A32: Implement SHADD8.
-  - Implements SHADD8 CPU instruction.
+  - Implements SHADD8 CPU instruction. No expected changes in games.
 
 ## 1.1.17 - 2022-02-06
 ### Added:
