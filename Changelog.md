@@ -6,7 +6,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - ARMeilleure: OpCodeTable: Add CMN (RsReg).
   - Implements missing variant of CMN instruction.
 
-
 ## 1.1.16 - 2022-02-02
 ### Fixed:
 - Try to ensure save data always has a valid owner ID.
