@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.21 - 2022-02-08
+### Added:
+- ARMeilleure: A32: Implement SHSUB8 and UHSUB8.
+  - Implements missing CPU instructions. No known changes in games.
+
 ## 1.1.20 - 2022-02-07
 ### Fixed:
 - Fix headless sdl2 option string.
