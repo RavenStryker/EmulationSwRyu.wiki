@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.25 - 2022-02-11 
+### Fixed:
+- Fix missing geometry shader passthrough inputs.
+  - Fixes a regression introduced in 1.0.6988 that caused solid black characters on Game Builder Garage.
+
 ## 1.1.24 - 2022-02-10 
 ### Fixed:
 - Ship SoundIO library only for the specified runtime.
