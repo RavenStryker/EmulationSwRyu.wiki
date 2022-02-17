@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.33 - 2022-02-17 
+### Fixed:
+- Use a basic cubic interpolation for the audren upsampler.
+  - Improves audio in The Legend of Zelda: Skyward Sword HD.
+
 ## 1.1.32 - 2022-02-16 
 ### Fixed:
 - amadeus: Fix PCMFloat datasource command v1.
