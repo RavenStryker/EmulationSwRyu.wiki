@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.45 - 2022-02-17 
+### Fixed:
+- PPTC version increment.
+  - Fixes games getting stuck during boot, right after loading shaders.
+
 ## 1.1.44 - 2022-02-17 
 ### Added:
 - Enable CPU JIT cache invalidation.
