@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.38 - 2022-02-17
+### Added:
+- Added trace log level.
+  - Adds a "trace" log level in developer logs.
+
 ## 1.1.37 - 2022-02-17
 ### Changed:
 - Change ServiceNv map creation logs to the Debug level.
