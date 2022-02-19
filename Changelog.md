@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.46 - 2022-02-19 
+### :
+- Add dedicated ServerBase for FileSystem services.
+  - Improves menu performance in Super Smash Bros Ultimate.
+  - Reduces stuttering on some button advanced cutscenes in Xenoblade Chronicles: Definitive Edition.
+  - May improve other instances of stuttering in menus.
+
 ## 1.1.45 - 2022-02-17 
 ### Fixed:
 - PPTC version increment.
