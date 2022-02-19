@@ -6,7 +6,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - Add dedicated ServerBase for FileSystem services.
   - Improves menu performance in Super Smash Bros Ultimate.
   - Reduces stuttering on some button advanced cutscenes in Xenoblade Chronicles: Definitive Edition.
-  - May improve other instances of stuttering in menus.
+  - May improve other instances of stuttering while streaming assets or loading anything.
 
 ## 1.1.45 - 2022-02-17 
 ### Fixed:
