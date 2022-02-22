@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.48 - 2022-02-22 
 ### Fixed:
-- A32: Fix BLX and BXWritePC
+- ARMeilleure: Fix BLX and BXWritePC
   - Ensures PC is appropriately masked in BXWritePC and BLX (reg) uses BXWritePC.
 
 ## 1.1.47 - 2022-02-22 
