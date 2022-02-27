@@ -80,7 +80,7 @@ Fixed:
 ## 1.1.40 - 2022-02-17 
 ### Added:
 - Implement/Stub mnpp:app service and some hid calls.
-  - Allows SNES v3.0.0 games (NSO collection) to boot.
+  - Required by SNES v3.0.0 games (NSO collection), however, these are not playable yet.
   - Allows Nintendo Switch Sports Online Play Test to boot.
 
 ## 1.1.39 - 2022-02-17 
