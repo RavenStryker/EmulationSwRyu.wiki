@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.56 - 2022-03-04 
+### Added:
+- Preparation for initial Flatpack and FlatHub integration.
+  - Initial changes required to publish Ryujinx on FlatHub, a Linux app store which is also used by the Steam Deck.
+
 ## 1.1.55 - 2022-03-02 
 ### Added:
 - Implement -p or --profile command line argument.
