@@ -39,7 +39,7 @@ All updates to the Ryujinx official master build will be documented in this file
   - Fixes crashing in Star Ocean First Departure R.
 
 ## 1.1.51 - 2022-02-22 
-Fixed:
+### Fixed:
 - Perform unscaled 2d engine copy on CPU if source texture isn't in cache.
   - Reduces stuttering and fixes texture problems in A Hat in Time.
   - Improves stuttering in UE4 games that use texture streaming, such as Yoshi's Crafted World.
