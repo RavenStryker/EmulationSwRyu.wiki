@@ -5,7 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Only initialize shader outputs that are actually used on the next stage
   - Fixes models not rendering in PLA on AMD OpenGL (Windows)
-  - May improve performance Intel (Mesa) in select games e.g. PLA and Link's Awakening
+  - May improve performance in select games e.g. PLA and Link's Awakening for Intel iGPUs (Mesa)
 
 ## 1.1.60 - 2022-03-05 
 ### Fixed:
