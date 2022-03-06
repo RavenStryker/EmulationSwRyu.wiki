@@ -302,7 +302,7 @@ This will open the `AppData\Roaming\Ryujinx\mods\contents\<game ID>\` folder.
 
 Mods can also be placed in the `AppData\Roaming\Ryujinx\sdcard` folder if the mod has been packaged for real hardware (usually indicated with an "atmosphere" folder as the top directory). With _Ryujinx_ open, right-clicking on the game you wish to manage SD mods for and clicking _Open Atmosphere Mods Directory_ will open the `AppData\Roaming\Ryujinx\sdcard\atmosphere\contents\<game ID>` folder where the romfs/exefs folders are located.
 
-![image](https://user-images.githubusercontent.com/44103205/156943508-15be7080-3794-49a6-847a-e8fab8f93aa9.png)
+![image](https://user-images.githubusercontent.com/44103205/156943587-5242ccda-d74d-4d2f-8446-a1941beb4c2c.png)
 ![image](https://user-images.githubusercontent.com/44103205/156943543-ea49ec82-57b7-46eb-a12e-5daf64b1cad5.png)
 
 Managing Cheats
