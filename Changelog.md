@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.77 - 2022-03-19 
+### Fixed:
+- InstEmitMemoryEx: Barrier after write on ordered store.
+  - No changes expected in games.
+
 ## 1.1.76 - 2022-03-14
 ### Added:
 - ntc: Implement IEnsureNetworkClockAvailabilityService.
