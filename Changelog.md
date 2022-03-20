@@ -9,7 +9,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.79 - 2022-03-20 
 ### Fixed:
 - Fix OpenGL issues with RTSS overlays and OBS Game Capture
-  - RTSS and overlays that use it should no longer cause certain textures to load incorrectly (Mario Kart 8, Pokémon legends Arceus).
+  - RTSS and overlays that use it should no longer cause certain textures to load incorrectly (Mario Kart 8, Pokémon Legends Arceus).
   - OBS Game Capture should no longer crop the game output incorrectly, flicker randomly, or capture with incorrect gamma.
 
 ## 1.1.78 - 2022-03-20 
