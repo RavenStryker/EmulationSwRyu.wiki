@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.80 - 2022-03-20 
+### Fixed:
+- De-tile GOB when DMA copying from block linear to pitch kind memory regions.
+  - Fixes texture corruption on games that use OpenGL on the Switch, including Cartoon Network: Battle Crashers, Digimon Story Cyber Sleuth: Complete Edition, Ghoul Patrol (partially), Professor Layton's Mystery Journey, Snack World: The Dungeon Crawl, Zombies Ate My Neighbours (partially), among others.
+
 ## 1.1.79 - 2022-03-20 
 ### Fixed:
 - Fix OpenGL issues with RTSS overlays and OBS Game Capture
