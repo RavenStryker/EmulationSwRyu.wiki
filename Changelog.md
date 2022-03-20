@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.78 - 2022-03-20 
+### Fixed:
+- oslc: Fix condition in GetSaveDataBackupSetting.
+  - Fixes a regression introduced in 1.1.69 where Animal Crossing: New Horizons would not boot anymore without a save file. Note that the game still crashes most of the time without one.
+
 ## 1.1.77 - 2022-03-19 
 ### Fixed:
 - InstEmitMemoryEx: Barrier after write on ordered store.
