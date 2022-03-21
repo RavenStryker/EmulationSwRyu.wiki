@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.82 - 2022-03-21 
+### Fixed:
+- Memory.Tests: Make Multithreading test.
+  - Makes the intermittent test failure more explicit so it’s not confused with other errors. 
+
 ## 1.1.81 - 2022-03-20 
 ### Fixed:
 - Fixes a driver crash when starting some games introduced in 1.1.79
