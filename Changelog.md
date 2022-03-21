@@ -8,7 +8,8 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.81 - 2022-03-20 
 ### Fixed:
-- Fixes a driver crash when starting some games introduced in 1.1.79
+- Don't restore Viewport 0 if it hasn't been set yet.
+  - Fixes a driver crash when starting some games, introduced in 1.1.79.
   - Games that were black screening with a GPU syncpoint error should now boot correctly (Triangle Strategy, DBFZ etc.)
 
 ## 1.1.80 - 2022-03-20 
