@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.83 - 2022-03-22 
+### Fixed:
+- hle: Some cleanup.
+  - Cleaned up the HLE and VirtualFileSystem folders in the code. No changes expected in games.
+
 ## 1.1.82 - 2022-03-21 
 ### Fixed:
 - Memory.Tests: Make Multithreading test.
