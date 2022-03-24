@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.84 - 2022-03-23 
+### Fixed:
+- Support NVDEC H264 interlaced video decoding and VIC deinterlacing.
+  - Fixes videos in non-Japanese versions of Layton's Mystery Journey. The game now plays them instead of crashing.
+  - Fixes every video in Star Wars Episode I: Racer.
+
 ## 1.1.83 - 2022-03-22 
 ### Fixed:
 - hle: Some cleanup.
