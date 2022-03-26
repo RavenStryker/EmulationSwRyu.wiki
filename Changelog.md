@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.85 - 2022-03-26 
+### Changed:
+- infra: Put SDL2 headless release inside a GUI-less block in PR.
+  - Download links of PR builds without an user interface will now be hidden. This avoids people downloading them unknowingly.
+
 ## 1.1.84 - 2022-03-23 
 ### Fixed:
 - Support NVDEC H264 interlaced video decoding and VIC deinterlacing.
