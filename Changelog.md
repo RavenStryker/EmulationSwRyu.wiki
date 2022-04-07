@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.93 - 2022-04-07 
+### Fixed:
+- HID: Signal event on AcquireNpadStyleSetUpdateEventHandle.
+  - Fixes random controller disconnects on Flip Wars.
+
 ## 1.1.92 - 2022-04-07 
 ### Fixed:
 - LibHac: Update to 0.16.1.
