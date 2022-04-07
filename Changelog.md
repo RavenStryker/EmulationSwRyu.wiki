@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.92 - 2022-04-07 
+### Fixed:
+- LibHac: Update to 0.16.1.
+  - Don't fail when EnsureApplicationSaveData tries to create a temporary storage that already exists. Should allow NSO titles to boot again.
+  - Support reading XCI files that contain the initial data/key area.
+  - Add key sources for system version 14.0.0
+
 ## 1.1.91 - 2022-04-06 
 ### Added:
 - amadeus: Update to REV11.
