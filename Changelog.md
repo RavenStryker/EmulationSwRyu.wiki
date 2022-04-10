@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.102 - 2022-04-10
+### Fixed:
+- ForceDpiAware: X11 implementation.
+  - Makes Ryujinx DPI aware on X11 for Linux.
+
 ## 1.1.101 - 2022-04-10 
 ### Added:
 - New shader cache implementation.
