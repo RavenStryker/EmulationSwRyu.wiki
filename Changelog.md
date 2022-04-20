@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.105 - 2022-04-20
 ### Fixed:
 - Fix broken motion controls when using SDL2.
-  - Fixes motion controls on DS4, DS5, Joycons and Pro controllers used natively.
+  - Fixes motion controls on multiple games such as Mario Kart 8 Deluxe; The Legend Of Zelda: Breath of the Wild; Kirby And The Forgotten Land and many others when enabled using the default SDL2 option.
 
 ## 1.1.104 - 2022-04-15
 ### Added:
