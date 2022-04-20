@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.105 - 2022-04-20
+### Fixed:
+- Fix broken motion controls when using SDL2.
+  - Fixes motion controls on DS4, DS5, Joycons and Pro controllers used natively.
+
 ## 1.1.104 - 2022-04-15
 ### Added:
 - Implement HwOpus multistream functions.
