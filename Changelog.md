@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.106 - 2022-04-20 
+### Added:
+- T32: Implement load/store single (immediate).
+  - No changes expected in games.
+
 ## 1.1.105 - 2022-04-20
 ### Fixed:
 - Fix broken motion controls when using SDL2.
