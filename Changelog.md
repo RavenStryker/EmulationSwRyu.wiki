@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.107 - 2022-04-29
+### Fixed:
+- Fix various issues with texture sync.
+  - Fixes a regression in Xenoblade titles where visuals would randomly flash.
+  - May fix random bugs in Breath of the Wild such as "air swimming" or other texture streaming bugs.
+
 ## 1.1.106 - 2022-04-20 
 ### Added:
 - T32: Implement load/store single (immediate).
