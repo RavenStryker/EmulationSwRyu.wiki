@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.108 - 2022-05-01 
+### Fixed:
+- Restrict cases where vertex buffer size from index buffer type is used.
+  - Fixes a regression introduced in 1.1.95 that caused visual glitches on certain particle effects in Xenoblade 2 (visible for instance in Godfrey's awakening).
+
 ## 1.1.107 - 2022-04-29
 ### Fixed:
 - Fix various issues with texture sync.
