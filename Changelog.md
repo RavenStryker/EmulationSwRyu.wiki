@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.115 - 2022-05-04 
+### Added:
+- infra: Warn about support drop of old Windows versions.
+  - Shows a warning message to users on Windows 7, 8, 8.1 and older Windows 10 versions stating that Ryujinx support for these versions will be dropped starting June 1st, 2022.
+
 ## 1.1.114 - 2022-05-04 
 ### Fixed:
 - Remove AddProtection count > 0 assert.
