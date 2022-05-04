@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.114 - 2022-05-04 
+### Fixed:
+- Remove AddProtection count > 0 assert.
+  - Small code correction. This change only affects debug builds. 
+
 ## 1.1.113 - 2022-05-03 
 ### Changed:
 - Change github build workflow to not use hardcoded versioning
