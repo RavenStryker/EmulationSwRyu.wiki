@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.118 - 2022-05-05
+### Fixed:
+- Add alternative "GL" enum values for StencilOp.
+  - Fixes some broken graphics in the Citra RetroArch core, possibly fixes graphics in other homebrew applications.
+
 ## 1.1.117 - 2022-05-05 
 ### Added:
 - Enable JIT service LLE.
