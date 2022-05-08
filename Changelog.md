@@ -5,7 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Added:
 - hid: Various fixes and cleanup.
   - Implements and cleans up various hid functions and services. 
-  - Retroarch and likely other similar homebrew are now bootable.
+  - RetroArch and likely other similar homebrew are now bootable.
 
 ## 1.1.118 - 2022-05-05
 ### Fixed:
