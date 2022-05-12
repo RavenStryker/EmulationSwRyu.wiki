@@ -1,6 +1,14 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.120 - 2022-05-12
+### Fixed:
+- Implement Viewport Transform Disable.
+  - Fixes the interface in Dragon Quest Builders.
+  - Fixes the title screen in River City Girls Zero.
+  - Fixes a regression that caused broken menus in Zombies Ate My Neighbors and Ghoul Patrol.
+  - Fixes save slot thumbnails and screen copies in the NSO N64 emulator (Mario Kart 64 monitors), screen copies in the Citra RetroArch core, icons in RetroArch, possibly other similar bugs.
+
 ## 1.1.119 - 2022-05-07
 ### Added:
 - hid: Various fixes and cleanup.
