@@ -1,6 +1,26 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.129 - 2022-05-15 
+### Fixed:
+- Fixes the Avalonia updater.
+  - Updates the auto-updater code to include the Avalonia paths.
+
+
+## 1.1.128 - 2022-05-15 
+### Fixed:
+- Fix Amiibo image path.
+  - Fixes a regression that caused crashing when an Amiibo was scanned.
+
+## 1.1.127 - 2022-05-15 
+### Fixed:
+- gh-actions: Prefix Avalonia builds with test- and disable pre-release.
+  - Fixes the updater downloading the wrong Ryujinx build. 
+
+## 1.1.126 - 2022-05-15 
+### MISC:
+- Pre-release build.
+
 ## 1.1.125 - 2022-05-15 
 ### Added:
 - Add Avalonia builds to release.
