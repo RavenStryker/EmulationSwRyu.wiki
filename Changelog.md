@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.124 - 2022-05-15 
+### Fixed:
+- misc: Clean up of CS project after Avalonia merge.
+  - No expected changes in emulator functionality.
+
 ## 1.1.123 - 2022-05-15 
 ### Fixed:
 - sdl2: Update to Ryujinx.SDL2-CS 2.0.22.
