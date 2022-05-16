@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.130 - 2022-05-16
+### Fixed:
+- UI - Scale end framebuffer blit.
+  - Fixes rendering when desktop scaling is over 150%.
+
 ## 1.1.129 - 2022-05-15 
 ### Fixed:
 - Fixes the Avalonia updater.
