@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.131 - 2022-05-18
+### Fixed:
+- Fix audio renderer error message result code base.
+  - Changes how this specific error is displayed on the console. No changes to emulator functionality.
+
 ## 1.1.130 - 2022-05-16
 ### Fixed:
 - UI - Scale end framebuffer blit.
