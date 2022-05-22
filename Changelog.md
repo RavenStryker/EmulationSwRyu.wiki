@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.132 - 2022-05-21
+### Fixed:
+- Don't force DPI aware on Avalonia.
+  - Fixes an issue where per-monitor DPI was not working on the new UI. Does not affect the current UI.
+
 ## 1.1.131 - 2022-05-18
 ### Fixed:
 - Fix audio renderer error message result code base.
