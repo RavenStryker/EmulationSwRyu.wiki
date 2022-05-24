@@ -51,10 +51,10 @@ Empty by default. In this state, you will be able to connect to anyone else play
 LAN Mode
 ========
 
-LAN Mode, or LAN Play, allows you to connect with a Switch console on the same network as your PC running Ryujinx. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!  
+LAN Mode, or LAN Play, allows you to connect with a Switch console on the same network as your PC running Ryujinx, as long as the game supports it as well. See below for a list of games with a LAN mode. Be sure to select "Default" in the dropdown, unless you are aware of the need for a different option!  
 ![image](https://user-images.githubusercontent.com/62343878/106516185-eaf7a380-6493-11eb-9625-def43e8ad31a.png)  
 
-LAN Mode Games Cheat Sheet
+LAN Mode Games
 =======================================
 [ARMS](#arms)  
 [Bayonetta 2](#bayonetta-2)  
