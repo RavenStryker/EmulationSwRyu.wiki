@@ -26,7 +26,7 @@ Note: this feature does _**not**_ work with "Online Mode" which uses the Nintend
 - an active high-speed internet connection.
 - the Ryujinx application must be enabled for inbound traffic in your firewall if you are the game host. Windows Firewall, if enabled, will pop-up prompting you to allow access. Make sure to click the button to allow it!
 - UPNP enabled in your router/firewall for P2P mode (most routers already have this enabled). Otherwise the game can still work (albeit with higher latency) using the proxy host.
-- the same game version as those you are playing with e.g. Animal Crossing: New Horizons 1.4.2; mixing game versions will _**not**_ work!
+- the same game version as those you are playing with e.g. Animal Crossing: New Horizons 2.0.5; mixing game versions will _**not**_ work!
 
 ### Configuration Options:
 
