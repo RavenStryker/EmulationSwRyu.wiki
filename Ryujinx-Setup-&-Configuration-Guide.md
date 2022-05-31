@@ -78,7 +78,7 @@ In order to use *Ryujinx* your computer will need:
 Dependencies
 ============
 **Windows**
--   The emulator works without any additional software installation.
+-   The only requirement is to be running **Windows 10 RS4 (Redstone 4, version 1803) or newer**.
 
 **Linux**<br>
 copy the command into your terminal emulator of choice and execute it
