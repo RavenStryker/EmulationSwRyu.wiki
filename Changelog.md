@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.133 - 2022-05-31
+### Fixed:
+- Allow loading NSPs without a NCA inside.
+  - Homebrew applications that are packed as NSP files can now boot.
+
 ## 1.1.132 - 2022-05-21
 ### Fixed:
 - Don't force DPI aware on Avalonia.
