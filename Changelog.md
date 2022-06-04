@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.138 - 2022-06-04
+### Fixed:
+- Fix a potential GPFIFO submission race.
+  - No expected changes in games.
+
 ## 1.1.137 - 2022-06-02
 ### Fixed:
 - Fix 3D semaphore counter type 0 handling
