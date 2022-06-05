@@ -8,7 +8,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.137 - 2022-06-02
 ### Fixed:
-- Fix 3D semaphore counter type 0 handling
+- Fix 3D semaphore counter type 0 handling.
   - Fixes a bug where 0 would be released from counter instead of a semaphore payload.
   - The Elder Scrolls V: Skyrim now goes in-game.
 
