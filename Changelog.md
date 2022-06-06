@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.142 - 2022-06-06
+### Fixed:
+- Fix instanced indexed inline draws.
+  - Fixes remaining issues with 3D sections in Genkai Tokki Moero Crystal H. Also fixes performance drops in the game.
+
 ## 1.1.141 - 2022-06-05
 ### Fixed:
 - Remove freed memory range from tree on memory block disposal.
