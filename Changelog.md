@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.145 - 2022-06-11
 ### Fixed:
+- Less invasive fix for EventFd blocking operations.
+  - Return to single-thread approach for handling sockets.
+  - Fixes issues in some games (Pokemon Sword/Shield) where a Hipc response error would crash early into launching.
+
+## 1.1.145 - 2022-06-11
+### Fixed:
 - Allow concurrent BSD EventFd read/write.
   - Fixes a regression in Diablo II: Resurrected where the game would just hang on a black screen on boot.
 
