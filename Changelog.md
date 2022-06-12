@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.146 - 2022-06-11
+## 1.1.146 - 2022-06-12
 ### Fixed:
 - Less invasive fix for EventFd blocking operations.
   - Return to single-thread approach for handling sockets.
