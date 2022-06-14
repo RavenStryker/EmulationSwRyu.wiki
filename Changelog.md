@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.147 - 2022-06-14
+### Fixed:
+- Support Array/3D depth-stencil render target, and single layer clears.
+  - Fixes missing crowd in Mario Strikers: Battle League.
+
 ## 1.1.146 - 2022-06-12
 ### Fixed:
 - Less invasive fix for EventFd blocking operations.
