@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.149 - 2022-06-17
+### Changed:
+- Optimize Texture Binding and Shader Specialization Checks.
+  - Improves performance in Super Mario Odyssey, The Legend of Zelda: Breath of the Wild, Xenoblade Chronicles Definitive Edition, and possibly others.
+
 ## 1.1.148 - 2022-06-17
 ### Fixed:
 - Fix VIC out of bounds copy.
