@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.151 - 2022-06-20
+### Fixed:
+- Fix doubling of detected gamepads on program start.
+  - Controller duplicates will no longer appear on the Input Device dropdown.
+
 ## 1.1.150 - 2022-06-17
 ### Fixed:
 - Account for res scale changes when updating bindings.
