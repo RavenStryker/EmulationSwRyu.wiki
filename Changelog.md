@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.152 - 2022-06-22
+### Changed:
+- Rewrite kernel memory allocator.
+  - Cleans up the kernel memory allocator code. No changes expected in games.
+
 ## 1.1.151 - 2022-06-20
 ### Fixed:
 - Fix doubling of detected gamepads on program start.
