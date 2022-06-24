@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.157 - 2022-06-24
+### Fixed:
+- timezone: Fix regression caused by #3361.
+  - Fixes games that were crashing due to the change in 1.1.156. 
+
+[Unpublished]
 ## 1.1.156 - 2022-06-24
 ### Fixed:
 - time: Make TimeZoneRule blittable and avoid copies.
