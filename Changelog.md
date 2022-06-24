@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.156 - 2022-06-24
+### Fixed:
+- time: Make TimeZoneRule blittable and avoid copies.
+  - No known changes in games. 
+
 ## 1.1.155 - 2022-06-24
 ### Fixed:
 - Fix ThreadingLock deadlock on invalid access and ExitProcess.
