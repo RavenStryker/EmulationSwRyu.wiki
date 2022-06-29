@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.160 - 2022-06-29
+### Fixed:
+- ui: Fix timezone abbreviation since #3361.
+  - Fixes timezone abbreviation text in system settings. 
+
 ## 1.1.159 - 2022-06-25
 ### Added:
 - Add Simplified Chinese to Avalonia (V2).
