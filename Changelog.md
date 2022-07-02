@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.161 - 2022-07-02
+### Fixed:
+- Bindless elimination for constant sampler handle.
+  - Allows the Monster Hunter Rise: Sunbreak update to render (still requires further changes to get in-game). 
+
 ## 1.1.160 - 2022-06-29
 ### Fixed:
 - ui: Fix timezone abbreviation since #3361.
