@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.162 - 2022-07-03
+### Added:
+- ptm: Stub GetTemperature.
+  - Stubs GetTemperature service needed by the latest version of nx-hbmenu (Homebrew menu).
+
 ## 1.1.161 - 2022-07-02
 ### Fixed:
 - Bindless elimination for constant sampler handle.
