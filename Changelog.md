@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.163 - 2022-07-05
+### Added:
+- UI - Avalonia Part 2.
+  - Adds settings window and subsequent windows and controls to the upcoming Avalonia-based user interface. 
+
 ## 1.1.162 - 2022-07-03
 ### Added:
 - ptm: Stub GetTemperature.
