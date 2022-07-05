@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.164 - 2022-07-05
+### Fixed:
+- Add support for alpha to coverage dithering.
+  - Fixes missing dithering (semi-transparency) effect on objects close to the camera and at the edges of the draw distance in Pokémon Legends: Arceus. 
+
 ## 1.1.163 - 2022-07-05
 ### Added:
 - UI - Avalonia Part 2.
