@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.165 - 2022-07-06
+### Added:
+- Implement CPU FCVT Half <-> Double conversion variants.
+  - Required by Portal and Portal 2 (however they still require further changes to get in-game.) 
+
 ## 1.1.164 - 2022-07-05
 ### Fixed:
 - Add support for alpha to coverage dithering.
