@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.166 - 2022-07-06
+### Fixed:
+- Fix Vi managed and stray layers open/close/destroy.
+  - Portal and Portal 2 are now playable.
+
 ## 1.1.165 - 2022-07-06
 ### Added:
 - Implement CPU FCVT Half <-> Double conversion variants.
