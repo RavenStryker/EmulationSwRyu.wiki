@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.169 - 2022-07-08
+### Fixed:
+- Avalonia - Ensure mouse cursor is only hidden when mouse is in renderer.
+  - Fixes a bug in the upcoming Avalonia UI where the mouse cursor wouldn't be hidden properly. 
+
 ## 1.1.168 - 2022-07-08
 ### Changed:
 - Relicense Ryujinx.Audio under the terms of the MIT license
