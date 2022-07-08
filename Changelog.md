@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.171 - 2022-07-08
+### Added:
+- UI - Avalonia Part 3.
+  - Adds the remaining Avalonia windows. The UI is now at parity with the current GTK UI.
+
 ## 1.1.170 - 2022-07-08
 ### Fixed:
 - Avalonia - Use loaded config when assigning controller input.
