@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.170 - 2022-07-08
+### Fixed:
+- Avalonia - Use loaded config when assigning controller input.
+  - Fixes a crash in the upcoming Avalonia UI that occurs when mapping controller input while a config hasn't been saved for that controller.
+
 ## 1.1.169 - 2022-07-08
 ### Fixed:
 - Avalonia - Ensure mouse cursor is only hidden when mouse is in renderer.
