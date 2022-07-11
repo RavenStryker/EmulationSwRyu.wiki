@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.177 - 2022-07-11
+### Fixed:
+- Handle the case where byte size option values are sent to BSD.
+  - Fixes a crash in the Super Mario Odyssey online mod when connecting to the server. Note that the SMO online mod still may not work properly.
+  - Fixes a crash in Divinity Original Sin 2 when entering single-player story mode.
+
 ## 1.1.176 - 2022-07-11
 ### Fixed:
 - Avalonia - Add border to Flyouts.
