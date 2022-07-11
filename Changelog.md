@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.174 - 2022-07-11
+### Fixed:
+- Avalonia - Make tooltips more useful and descriptive, update Spanish localization.
+  - Expands several tooltips to better explain what their respective settings do, and updates the Spanish localization accordingly. 
+
 ## 1.1.173 - 2022-07-11
 ### Fixed:
 - Avalonia - Couple fixes and improvements.
