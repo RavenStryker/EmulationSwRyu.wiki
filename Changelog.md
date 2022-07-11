@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.176 - 2022-07-11
+### Fixed:
+- Avalonia - Add border to Flyouts.
+  - Adds a border to flyouts (menus, dropdowns, etc) to easily tell them from the background. 
+
 ## 1.1.175 - 2022-07-11
 ### Fixed:
 - Propagate Shader phi nodes with the same source value from all blocks.
