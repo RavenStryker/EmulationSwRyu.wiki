@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.178 - 2022-07-12
+### Changed:
+- Ava/MainWindow: Do not show Show Console menu item on non-Windows.
+  - Hides "Show Console" on Linux in the Avalonia UI. 
+
 ## 1.1.177 - 2022-07-11
 ### Fixed:
 - Handle the case where byte size option values are sent to BSD.
