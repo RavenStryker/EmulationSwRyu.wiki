@@ -14,7 +14,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.175 - 2022-07-11
 ### Fixed:
 - Propagate Shader phi nodes with the same source value from all blocks.
-  - Fixes flickering in Monster Hunter Rise: Sunbreak. 
+  - Fixes flickering in Monster Hunter Rise: Sunbreak (still requires further changes to get in-game). 
 
 ## 1.1.174 - 2022-07-11
 ### Fixed:
