@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.179 - 2022-07-14
+### Added:
+- BSD: Allow use of DontWait flag in Receive.
+  - No known changes in games. 
+
 ## 1.1.178 - 2022-07-12
 ### Changed:
 - Ava/MainWindow: Do not show Show Console menu item on non-Windows.
