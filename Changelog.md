@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.180 - 2022-07-14
+### Fixed:
+- Remove dependency for FFmpeg.AutoGen and Update FFmpeg to 5.0.1 for Windows.
+  - Fixes games crashing on Linux whenever an mpeg pre-rendered video would play. 
+
 ## 1.1.179 - 2022-07-14
 ### Added:
 - BSD: Allow use of DontWait flag in Receive.
