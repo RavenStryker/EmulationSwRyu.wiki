@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.182 - 2022-07-15
+### Fixed:
+- Avoid scaling 2d textures that could be used as “3d“.
+  - Fixes red-tinted textures when upscaling in Agatha Christie: Hercule Poirot - The First Cases, A Hat in Time, Cruis'n Blast, Demon Gaze Extra, Far: Changing Tides, Lost in Random, Pascal's Wager: Definitive Edition, Sherlock Holmes: Devil's Daughter, World's End Club, possibly more. 
+
 ## 1.1.181 - 2022-07-14
 ### Fixed:
 - Reduce some unnecessary allocations in DMA handler.
