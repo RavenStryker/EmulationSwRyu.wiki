@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.183 - 2022-07-23
+### Fixed:
+- Avoid adding shader buffer descriptors for constant buffers that are not used.
+  - May slightly improve performance in some games. 
+
 ## 1.1.182 - 2022-07-15
 ### Fixed:
 - Avoid scaling 2d textures that could be used as “3d“.
