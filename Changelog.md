@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.187 - 2022-07-24
+### Changed:
+- Avalonia - Use content dialog for user profile manager.
+  - Moves the user profile window and related windows to a single content dialog on the Avalonia GUI. 
+
 ## 1.1.186 - 2022-07-24
 ### Fixed:
 - fix: Ensure to load latest version of ffmpeg libraries first.
