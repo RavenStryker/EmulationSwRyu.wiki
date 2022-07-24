@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.189 - 2022-07-24
+### Added:
+- feat: add traditional chinese translate (Avalonia).
+  - Adds a traditional Chinese localization for the Avalonia UI. 
+
 ## 1.1.188 - 2022-07-24
 ### Fixed:
 - Avalonia - Make menuitems toggleable on textclick.
