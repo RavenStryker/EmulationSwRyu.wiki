@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.1.190 - 2022-07-24
+### Fixed:
+- Add support for conditional (with CC) shader Exit instructions.
+  - Fixes bloom in Tokyo Mirage Sessions. 
+
 ## 1.1.189 - 2022-07-24
 ### Added:
 - feat: add traditional chinese translate (Avalonia).
