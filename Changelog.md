@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.193 - 2022-07-25
+### Added:
+- Backport Avalonia menu/settings tooltips to GTK where possible.
+  - New tooltips from the Avalonia UI are now on the current UI as well.
+
+## 1.1.192 - 2022-07-25
+### Changed:
+- misc: Reformat Ryujinx.Audio with dotnet-format.
+
 ## 1.1.191 - 2022-07-24
 ### Added:
 - Resolution scaling hotkeys.
