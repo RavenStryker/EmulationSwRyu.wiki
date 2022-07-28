@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.194 - 2022-07-27
+### Added:
+- Add a sampler pool cache and improve texture pool cache.
+  - Improves performance on Super Zangyura.
+
 ## 1.1.193 - 2022-07-25
 ### Added:
 - Backport Avalonia menu/settings tooltips to GTK where possible.
