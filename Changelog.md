@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.198 - 2022-07-29
+### Fixed:
+- Minor Avalonia UI verbiage/case fixes Across languages.
+
 ## 1.1.197 - 2022-07-28
 ### Fixed:
 - Avalonia: Another Cleanup.
