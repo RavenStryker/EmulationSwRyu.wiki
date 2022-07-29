@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.199 - 2022-07-29
+### Fixed:
+- Move partial unmap handler to the native signal handler.
+  - Greatly improves performance and reduces stuttering on Windows 11.
+
 ## 1.1.198 - 2022-07-29
 ### Fixed:
 - Minor Avalonia UI verbiage/case fixes Across languages.
