@@ -11,7 +11,7 @@
 
 [LAN Mode](#lan-mode) 
  
-[LAN Mode Game List & Cheat Sheet](#lan-mode-games-cheat-sheet)  
+[LAN Mode Game List & Cheat Sheet](#lan-mode-games)  
 
 LDN
 ===
