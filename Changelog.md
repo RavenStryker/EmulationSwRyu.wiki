@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.201 - 2022-08-01
+### Fixed:
+- Fix a crash occurring when trying to launch a game with Vulkan on FlatHub releases.
+
 ## 1.1.200 - 2022-07-31
 ### Added:
 - Vulkan backend.
