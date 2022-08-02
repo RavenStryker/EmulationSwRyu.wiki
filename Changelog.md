@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.205 - 2022-08-02
+### Fixed:
+- Sfdnsres: Stub ResolverSetOptionRequest.
+  - Fixes a crash on boot in Ark: Survival Evolved when Guest Internet Access is enabled.
+  - Allows Danger Mouse to go in-game.
+
 ## 1.1.204 - 2022-08-02
 ### Fixed:
 - Fix resolution scale values not being updated.
