@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.203 - 2022-08-02
 ### Fixed:
 - Fix geometry shader passthrough fallback being used when feature is supported.
-  - Fixes a regression on Marvel Ultimate Alliance 3 on Maxwell and newer NVIDIA GPUs.
+  - Fixes a regression on Marvel Ultimate Alliance 3 on Maxwell and newer NVIDIA GPUs when using OpenGL.
 
 ## 1.1.202 - 2022-08-02
 ### Fixed:
