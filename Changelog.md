@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.204 - 2022-08-02
+### Fixed:
+- Fix resolution scale values not being updated.
+  - Fixes a regression that caused graphical glitches on Xenoblade games when using resolution scaling.
+
 ## 1.1.203 - 2022-08-02
 ### Fixed:
 - Fix geometry shader passthrough fallback being used when feature is supported.
