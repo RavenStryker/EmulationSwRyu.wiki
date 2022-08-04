@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.206 - 2022-08-03
+## 1.1.207 - 2022-08-04
 ### Added:
 - Implement HLE macros for render target clears.
   - Adds a HLE macro for render target clears (color and depth-stencil).
