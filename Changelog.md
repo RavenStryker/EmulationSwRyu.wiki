@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.208 - 2022-08-05
+### Fixed:
+- Implement Arm32 Sha256 and MRS Rd, CPSR instructions.
+  - Mario Kart 8 Deluxe with update 2.1.0 is now playable.
+
 ## 1.1.207 - 2022-08-04
 ### Added:
 - Implement HLE macros for render target clears.
