@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.210 - 2022-08-11
+### Added:
+- Add Japanese translation to Avalonia UI.
+
 ## 1.1.209 - 2022-08-08
 ### Fixed:
 - OpenGL: Fix clear of unbound color targets.
