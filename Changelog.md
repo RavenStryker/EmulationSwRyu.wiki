@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.212 - 2022-08-11
+### Fixed:
+- Fix blend with RGBX color formats.
+  - Fixes broken blending in La-Mulana.
+
+## 1.1.211 - 2022-08-11
+### Fixed:
+- Rename ToSpan to AsSpan.
+  - Small code cleanup.
+
 ## 1.1.210 - 2022-08-11
 ### Added:
 - Add Japanese translation to Avalonia UI.
