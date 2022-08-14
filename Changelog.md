@@ -2,7 +2,7 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.214 - 2022-08-14
-## Fixed:
+### Fixed:
 - Fix texture bindings using wrong sampler pool in some cases.
   - Fixes a regression that caused flickering in Animal Crossing: New Horizons, Atelier Ryza (only with Vsync disabled) and No More Heroes 3.
 
