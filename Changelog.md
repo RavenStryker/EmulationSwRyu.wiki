@@ -2,6 +2,12 @@
 All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.215 - 2022-08-14
+### Added:
+- am: Stub SetWirelessPriorityMode, SaveCurrentScreenshot and GetHdcpAuthenticationState.
+  - Fixes Xenoblade Chronicles 3 photo gallery crash.
+  - Fixes Hulu app crashing on startup.
+
+## 1.1.215 - 2022-08-14
 ### Fixed:
 - PreAllocator: Check if instruction supports a Vex prefix in IsVexSameOperandDestSrc1.
   - No changes expected in games.
