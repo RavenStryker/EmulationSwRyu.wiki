@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.215 - 2022-08-14
+## 1.1.216 - 2022-08-15
 ### Added:
 - am: Stub SetWirelessPriorityMode, SaveCurrentScreenshot and GetHdcpAuthenticationState.
   - Fixes Xenoblade Chronicles 3 photo gallery crash.
