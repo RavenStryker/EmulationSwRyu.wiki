@@ -1,11 +1,17 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.216 - 2022-08-15
+## 1.1.217 - 2022-08-15
 ### Added:
 - am: Stub SetWirelessPriorityMode, SaveCurrentScreenshot and GetHdcpAuthenticationState.
   - Fixes Xenoblade Chronicles 3 photo gallery crash.
   - Fixes Hulu app crashing on startup.
+
+## 1.1.216 - 2022-08-15
+### Fixed:
+- ControllerApplet: Override player counts when SingleMode is set
+  - Reduces controller applet spam in certain titles such as Splatoon 2, Xenoblade Chronicles 3 and other titles that don't like multiple connections.
+  - Any title that had significant controller applet log spam may be helped.
 
 ## 1.1.215 - 2022-08-14
 ### Fixed:
