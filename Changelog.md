@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.221 - 2022-08-17
+### Fixed:
+- Fix SpirV parse failure.
+  - Fixes the Mii editor applet on Vulkan.
+
 ## 1.1.220 - 2022-08-17
 ### Removed:
 - Removed extra semicolons.
