@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.222 - 2022-08-17
+### Fixed:
+- Skipped over the last "Count" key explicitly.
+  - Small code cleanup. No changes in games.
+
 ## 1.1.221 - 2022-08-17
 ### Fixed:
 - Fix SpirV parse failure.
