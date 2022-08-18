@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.223 - 2022-08-18
+### Removed:
+- Removed unused usings.
+  - Small code cleanup. No changes in games.
+
 ## 1.1.222 - 2022-08-17
 ### Fixed:
 - Skipped over the last "Count" key explicitly.
