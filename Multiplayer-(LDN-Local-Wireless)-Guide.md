@@ -56,7 +56,7 @@ How to play LDN
 ======
 While LDN is available on a vast amount of games, here are some of the most popular ones and how to access Ryujinx LDN on them.
  
-Before playing LDN multiplayer, go to Options > Settings > System and ensure "Enable Guest Internet Access" is off and "Enable Vsync" is on. Once the emulator enters local wireless, a Windows firewall warning will appear. Make sure to allow it to connect.
+Before playing LDN multiplayer, go to Options > Settings > System and ensure "Enable Guest Internet Access" is OFF and "Enable Vsync" is ON. Once the emulator enters local wireless, a Windows firewall warning will appear. Make sure to allow it to connect.
 
 If you're looking for people to play with, we have dedicated LDN channels in our [Discord server](https://discord.gg/ryujinx).
 
