@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.225 - 2022-08-19
+### Fixed:
+- Change 'Purge PPTC Cache' label & tooltip to reflect function behavior.
+  - It is now named "Queue PPTC Rebuild" as the option doesn't purge it completely.
+
+## 1.1.224 - 2022-08-19
+### Fixed:
+- A few minor documentation fixes.
+  - Small code cleanup. No changes in games.
+
 ## 1.1.223 - 2022-08-18
 ### Removed:
 - Removed unused usings.
