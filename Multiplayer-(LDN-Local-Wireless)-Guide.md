@@ -69,7 +69,7 @@ LAN Mode Games
 
 ARMS  
 ====
-Press Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
+Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
 
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
@@ -105,7 +105,7 @@ You must use game version 1.3.3 or newer. From the main screen select a game. Pr
 
 Pokémon Sword and Pokémon Shield
 ==================== 
-Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to  unlock multiplayer in order to use LAN Mode!  
+Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. NOTE: you must have gotten far enough in the game to unlock multiplayer in order to use LAN Mode!  
 
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
