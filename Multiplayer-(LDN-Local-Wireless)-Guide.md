@@ -166,7 +166,7 @@ LAN Mode Games
 [Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield)  
 [Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package)  
 [Splatoon 2](#splatoon-2)  
-[Titan Quest](#titan-quest)
+Titan Quest
 
 ARMS  
 ====
