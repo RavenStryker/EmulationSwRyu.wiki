@@ -232,6 +232,13 @@ At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".
 
 ![image](https://user-images.githubusercontent.com/62343878/106521866-1e3e3080-649c-11eb-9f79-6cbb3e9b4245.png)
 
+Saints Row IV LAN Mode
+==========  
+On the main menu, select "Co-op Campaign" then "LAN Play".
+
+![image](https://user-images.githubusercontent.com/79612681/185718836-15a7f140-10a9-42ad-8c5f-01af9a0168f8.png)
+
+
 Splatoon 2 LAN Mode
 ==========  
 Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
