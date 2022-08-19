@@ -9,6 +9,8 @@
 
 [LDN/Local Wireless](#ldn)
 
+[LDN Games & How to Play](#how-to-play-ldn)
+
 [LAN Mode](#lan-mode) 
  
 [LAN Mode Game List & Cheat Sheet](#lan-mode-games)  
