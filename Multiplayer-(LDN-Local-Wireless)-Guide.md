@@ -225,4 +225,7 @@ Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seco
 
 Titan Quest LAN Mode
 ===========  
-Select "Local Play" in the main menu.
+Select "Multiplayer - Local" in the main menu.
+
+![image](https://user-images.githubusercontent.com/79612681/185712303-0ec50a9d-7673-453a-870c-a92c94838db2.png)
+
