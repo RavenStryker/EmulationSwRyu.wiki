@@ -166,7 +166,7 @@ LAN Mode Games
 [Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield-lan-mode)  
 [Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package-lan-mode)  
 [Splatoon 2](#splatoon-2-lan-mode)  
-Titan Quest
+[Titan Quest](#titan-quest-lan-mode)
 
 ARMS LAN Mode
 ====
@@ -223,4 +223,6 @@ Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seco
 
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
-
+Titan Quest LAN Mode
+===========  
+Select "Local Play" in the main menu.
