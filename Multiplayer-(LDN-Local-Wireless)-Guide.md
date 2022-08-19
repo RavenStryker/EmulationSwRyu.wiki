@@ -157,67 +157,67 @@ Enable Guest Internet Access allows you to connect with a Switch console on the 
 
 LAN Mode Games
 =======================================
-[ARMS](#arms)  
-[Bayonetta 2](#bayonetta-2)  
-[Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020)    
-[Mario Kart 8 Deluxe](#mario-kart-8-deluxe)  
-[Mario Tennis Aces](#mario-tennis-aces)  
-[Pokkén Tournament DX](#pokkén-tournament-dx)  
-[Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield)  
-[Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package)  
-[Splatoon 2](#splatoon-2)  
+[ARMS](#arms-lan-mode)  
+[Bayonetta 2](#bayonetta-2-lan-mode)  
+[Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020-lan-mode)    
+[Mario Kart 8 Deluxe](#mario-kart-8-deluxe-lan-mode)  
+[Mario Tennis Aces](#mario-tennis-aces-lan-mode)  
+[Pokkén Tournament DX](#pokkén-tournament-dx-lan-mode)  
+[Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield-lan-mode)  
+[Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package-lan-mode)  
+[Splatoon 2](#splatoon-2-lan-mode)  
 Titan Quest
 
-ARMS  
+ARMS LAN Mode
 ====
 Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
 
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
-Bayonetta 2  
+Bayonetta 2 LAN Mode
 ===========  
 Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.  
 
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
-Mario and Sonic at the Olympic Games Tokyo 2020
+Mario and Sonic at the Olympic Games Tokyo 2020 LAN Mode
 ===========================================  
 Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Local Play" option will change to "LAN Play".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106519747-01ecc480-6499-11eb-83b4-5b7487e00baf.png)
 
-Mario Kart 8 Deluxe
+Mario Kart 8 Deluxe LAN Mode
 ===================
 Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Wireless Play" option will change to "LAN Play".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106518403-1203a480-6497-11eb-8f9d-99063198d6ed.png)
 
-Mario Tennis Aces
+Mario Tennis Aces LAN Mode
 =================
 Select Free Play from the Main Menu. Press `Left Analog stick button (hold down)` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
-Pokkén Tournament DX  
+Pokkén Tournament DX LAN Mode 
 ====================  
 You must use game version 1.3.3. From the main screen select a game. Press `B` + `X` + `Dpad-Down` and press `L` + `R`. A new screen asking if you want to enter Event Mode will appear.  
 
 ![image](https://user-images.githubusercontent.com/62343878/106525027-9870b400-64a0-11eb-9625-d65a5383b3ae.png)
 
-Pokémon Sword and Pokémon Shield
+Pokémon Sword and Pokémon Shield LAN Mode
 ==================== 
 *Note: LAN Mode in these games became inconsistent* due to a game update. If you're unable to connect, there is probably no solution.
 Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. You must have gotten far enough in the game to unlock multiplayer in order to use LAN Mode!  
 
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
-SAINTS ROW THE THIRD THE FULL PACKAGE
+SAINTS ROW THE THIRD THE FULL PACKAGE LAN Mode
 =====================================  
 At the main menu, select "CO-OP CAMPAIGN" and then Select "LAN GAME".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106521866-1e3e3080-649c-11eb-9f79-6cbb3e9b4245.png)
 
-Splatoon 2
+Splatoon 2 LAN Mode
 ==========  
 Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
 
