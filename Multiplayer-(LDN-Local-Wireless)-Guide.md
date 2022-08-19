@@ -159,7 +159,7 @@ LAN Mode Games
 =======================================
 [ARMS](#arms-lan-mode)  
 [Bayonetta 2](#bayonetta-2-lan-mode)  
-[Duke Nukem 3D: 20th Anniversary World Tour](duke-nukem-3d-20th-anniversary-world-tour-lan-mode)
+[Duke Nukem 3D: 20th Anniversary World Tour](duke-nukem-3d-20th-anniversary-world-tour-lan-mode)                                        
 [Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020-lan-mode)    
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe-lan-mode)  
 [Mario Tennis Aces](#mario-tennis-aces-lan-mode)  
