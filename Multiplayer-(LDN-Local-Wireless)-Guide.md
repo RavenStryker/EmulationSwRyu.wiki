@@ -19,6 +19,7 @@ LDN
 ===
 
 This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game, but connects you with other Ryujinx players anywhere in the world with internet access. 
+
 For versions of Animal Crossing: New Horizons older than **1.4.2**, if you previously downloaded the Patreon save file and still have the default player name and town name, you will need to change them in order to use the multiplayer connection. Click [here](https://github.com/Ryujinx/Ryujinx/wiki/How-to-Change-Your-Player-Name-and-Town-Name-with-Animal-Crossing:-New-Horizons-Renamer) for an easy guide!
 
 Note: this feature does _**not**_ work with "Online Mode", which uses the Nintendo Switch Online service. 
@@ -82,13 +83,16 @@ On the main menu, select "Wireless Play" and then "1p". "2p" is only for playing
 Mario Party Superstars
 ==========  
 **This game requires version 1.0.0 of the game to work on LDN.** It's also prone to disconnecting if no shader cache has been built, though less so than Mario Kart 8.
+
 On the main menu, select "Local Play". 
 
 ![image](https://user-images.githubusercontent.com/79612681/185641629-db09227e-eb93-4a42-9f42-88e9d2a084fc.png)
 
 Mario Strikers: Battle League
 ==========  
-**This game requires [a mod to bypass the intro crash](https://cdn.discordapp.com/attachments/835681932703563826/984843621272547328/cutscene_skip.7z).** Right click the game > Open mods directory, and extract on the folder.
+**This game requires [a mod to bypass the intro crash](https://cdn.discordapp.com/attachments/835681932703563826/984843621272547328/cutscene_skip.7z).**
+Right click the game > Open mods directory, and extract on the folder.
+
 On the main menu, select "Quick battle", then select "Local wireless".
 
 ![image](https://user-images.githubusercontent.com/79612681/185654446-373d3035-a454-49e2-813e-55bb859ac5a9.png)
@@ -109,6 +113,7 @@ Speak to Senri the Mailman and select "Play Locally".
 Pokkén Tournament DX
 ==========  
 **Use Vulkan for this game.**
+
 On the main menu, select "Wireless Battle".
 
 ![image](https://user-images.githubusercontent.com/79612681/185653219-32739384-e82f-4e0d-8f1e-981fa2b9b8f7.png)
@@ -129,6 +134,7 @@ Press Y to bring up the comms menu and pick an option.
 Pokémon Legends: Arceus
 ==========  
 **This game will not boot if "Expand DRAM to 6GB" is enabled.**
+
 In the village, next to the Galaxy building, talk to Simona, select "I want to trade Pokémon", and then "Someone nearby".
 
 ![image](https://user-images.githubusercontent.com/79612681/185646569-3af4e17c-309e-4ba2-aa14-23367712307b.png)
