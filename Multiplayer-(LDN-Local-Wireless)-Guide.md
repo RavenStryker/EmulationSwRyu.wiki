@@ -1,6 +1,6 @@
 # Multiplayer: Local Play/Local Wireless Guide
 
-## Ryujinx offers multiplayer support over the internet via LDN/Local Wireless emulation in a special preview build. Furthermore, Ryujinx now features LAN Mode connectivity with Switch consoles on games with LAN functionality!
+## Ryujinx offers multiplayer support over the internet via LDN/Local Wireless emulation in a special preview build. Furthermore, all versions of Ryujinx now feature LAN Mode connectivity with Switch consoles on games with LAN functionality!
 ## Download LDN 2.5 here!
 ### Windows: https://www.patreon.com/file?h=70757628&i=11545800
 ### Linux: https://www.patreon.com/file?h=70757628&i=11545814
