@@ -159,6 +159,7 @@ LAN Mode Games
 =======================================
 [ARMS](#arms-lan-mode)  
 [Bayonetta 2](#bayonetta-2-lan-mode)  
+[Duke Nukem 3D: 20th Anniversary World Tour](duke-nukem-3d-20th-anniversary-world-tour-lan-mode)
 [Mario & Sonic at the Olympic Games Tokyo 2020](#mario-and-sonic-at-the-olympic-games-tokyo-2020-lan-mode)    
 [Mario Kart 8 Deluxe](#mario-kart-8-deluxe-lan-mode)  
 [Mario Tennis Aces](#mario-tennis-aces-lan-mode)  
@@ -179,6 +180,13 @@ Bayonetta 2 LAN Mode
 Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.  
 
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
+
+Duke Nukem 3D: 20th Anniversary World Tour LAN Mode
+===========  
+On the main menu, choose "Multiplayer" then select "LAN Play".
+
+![image](https://user-images.githubusercontent.com/79612681/185713561-da196c78-de81-41ff-842a-a6f3de053d10.png)
+
 
 Mario and Sonic at the Olympic Games Tokyo 2020 LAN Mode
 ===========================================  
