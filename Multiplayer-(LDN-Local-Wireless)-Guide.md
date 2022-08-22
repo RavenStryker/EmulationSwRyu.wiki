@@ -157,7 +157,7 @@ On the main menu, press ZR (or press right twice) and select "Local Wireless".
 LAN Mode
 ========
 
-`Enable Guest Internet Access` allows you to connect with a Switch console on the same network as your PC running Ryujinx, as long as the game supports LAN as well. This feature is available on mainline Ryujinx as well. See below for a list of games with a LAN mode.
+`Enable Guest Internet Access` allows you to connect with a Switch console on the same network as your PC running Ryujinx, as long as the game supports LAN as well. This feature is available on mainline Ryujinx too. See below for a list of games with a LAN mode.
 
 ![LAN mode](https://user-images.githubusercontent.com/79612681/185664722-02acf437-bdac-4f4e-ac14-38bdf30902eb.png)
 
