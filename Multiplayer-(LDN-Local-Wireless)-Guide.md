@@ -222,7 +222,8 @@ You must use game version 1.3.3. From the main screen select a game. Press `B` +
 
 Pokémon Sword and Pokémon Shield LAN Mode
 ==================== 
-*Note: LAN Mode in these games became inconsistent* due to a game update. If you're unable to connect, there is probably no solution.
+Note: **LAN Mode in these games became inconsistent** due to a game update. If you're unable to connect, there is probably no solution.
+
 Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. You must have gotten far enough in the game to unlock multiplayer in order to use LAN Mode!  
 
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
