@@ -173,7 +173,7 @@ LAN Mode Games
 [Pokkén Tournament DX](#pokkén-tournament-dx-lan-mode)  
 [Pokémon Sword and Pokémon Shield](#pokémon-sword-and-pokémon-shield-lan-mode)  
 [Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package-lan-mode)  
-[Saints Row IV](#saints-row-iv-lan-mode)
+[Saints Row IV](#saints-row-iv-lan-mode)  
 [Splatoon 2](#splatoon-2-lan-mode)  
 [Titan Quest](#titan-quest-lan-mode)
 
