@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.228 - 2022-08-24
+### Fixed:
+- Update PPTC dialog text to match label and tooltip.
+  - The warning box now properly states that it's queuing a PPTC rebuild and not deleting it.
+
 ## 1.1.227 - 2022-08-21
 ### Fixed:
 - Check if game directories have been updated before refreshing GUI.
