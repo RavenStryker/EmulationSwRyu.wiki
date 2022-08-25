@@ -1,6 +1,17 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.230 - 2022-08-25
+### Added:
+- ARMeilleure: Hardware accelerate SHA256.
+  - No known changes in games.
+
+## 1.1.229 - 2022-08-25
+### Added:
+- Implement some 32-bit Thumb instructions.
+  - Implements LDM/STM, LDAEX/STLEX, LDR/STR (with register offset shifted by immediate) and LDRD/STRD instructions.
+  - No known changes in games.
+
 ## 1.1.228 - 2022-08-24
 ### Fixed:
 - Update PPTC dialog text to match label and tooltip.
