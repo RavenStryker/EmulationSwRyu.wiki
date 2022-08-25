@@ -6,6 +6,11 @@ All updates to the Ryujinx official master build will be documented in this file
 - ARMeilleure: Hardware accelerate SHA256.
   - No known changes in games.
 
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.229 - 2022-08-25
 ### Added:
 - Implement some 32-bit Thumb instructions.
@@ -1229,11 +1234,6 @@ NOTE: existing saves created on any version after 1.0.7000 are most likely actua
 **WARNING**: This version requires a manual update by redownloading it from <https://ryujinx.org/download> as a result of AppVeyor takedown of the project.
 ### Changed:
 - Release system was switched to GitHub Release as a result of AppVeyor takedown of the project.
-
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.0.7181 - 2022-01-21
 ### Fixed:
