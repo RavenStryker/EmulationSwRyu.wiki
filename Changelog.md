@@ -1,15 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.232 - 2022-08-25
+## 1.1.233 - 2022-08-26
 ### Fixed:
-- pctl: Implement EndFreeCommunication.
-  - Fixes a parental controls service crash in Among Us, Colors Live, Game Builder Garage and Splatoon 3: Splatfest World Premiere.
-
+- Fast path for Inline-to-Memory texture data transfers.
+  - Fixes texture corruption on games that use OpenGL on the Switch, such as Blossom Tales II, Digimon Story Cyber Sleuth, Layton's Mystery Journey, River City Girls Zero, Super Perils of Baking, and more.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.232 - 2022-08-25
+### Fixed:
+- pctl: Implement EndFreeCommunication.
+  - Fixes a parental controls service crash in Among Us, Colors Live, Game Builder Garage and Splatoon 3: Splatfest World Premiere.
 
 ## 1.1.231 - 2022-08-25
 ### Fixed:
