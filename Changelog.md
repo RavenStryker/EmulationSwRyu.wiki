@@ -6,6 +6,10 @@ All updates to the Ryujinx official master build will be documented in this file
 - Optimize kernel memory block lookup and consolidate RBTree implementations.
   - No known changes, though it might positively affect UE4 games.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.239 - 2022-08-26
 ### Fixed:
 - Avalonia - Update Turkish Translation.
@@ -40,10 +44,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Fast path for Inline-to-Memory texture data transfers.
   - Fixes texture corruption on games that use OpenGL on the Switch, such as Blossom Tales II, Digimon Story Cyber Sleuth, Layton's Mystery Journey, River City Girls Zero, Super Perils of Baking, and more.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.232 - 2022-08-25
 ### Fixed:
