@@ -1,14 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.240 - 2022-08-26
+## 1.1.241 - 2022-08-27
 ### Fixed:
-- Optimize kernel memory block lookup and consolidate RBTree implementations.
-  - No known changes, though it might positively affect UE4 games.
+- Avalonia - Update Japanese translation.
+  - Brings the Japanese locale up to date for the Avalonia UI.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.240 - 2022-08-26
+### Fixed:
+- Optimize kernel memory block lookup and consolidate RBTree implementations.
+  - No known changes, though it might positively affect UE4 games.
 
 ## 1.1.239 - 2022-08-26
 ### Fixed:
