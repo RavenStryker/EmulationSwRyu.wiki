@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.244 - 2022-08-31
+### Added:
+- account: Implement LoadNetworkServiceLicenseKindAsync.
+  - Required for Pokémon Legends: Arceus v1.1.1 to run with Guest Internet Access enabled. The game does not yet boot with this option on, as it requires another change as well.
+
 ## 1.1.243 - 2022-08-28
 ### Fixed:
 - Bsd: Fix ArgumentOutOfRangeException in SetSocketOption.
