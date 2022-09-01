@@ -6,6 +6,10 @@ All updates to the Ryujinx official master build will be documented in this file
 - bsd: Fix Poll(0) returning ETIMEDOUT instead of SUCCESS.
   - No expected changes in games.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.245 - 2022-09-01
 ### Fixed:
 - sfdsnres: fix endianess issue for port serialisation.
@@ -20,10 +24,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Bsd: Fix ArgumentOutOfRangeException in SetSocketOption.
   - Allows Minecraft to boot with "enable guest internet access" DISABLED. Enabling will still cause a crash.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.242 - 2022-08-28
 ### Changed:
