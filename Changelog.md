@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.248 - 2022-09-01
 ### Fixed:
 - Bsd: Fix NullReferenceException in BsdSockAddr.FromIPEndPoint().
-  - Fixes a deadlock with Guest Internet Access enabled in Victor Vran Overkill Edition.
+  - Fixes a crash with Guest Internet Access enabled in Victor Vran Overkill Edition.
 
 ## 1.1.247 - 2022-09-01
 ### Fixed:
