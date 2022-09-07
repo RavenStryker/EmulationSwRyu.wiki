@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.250 - 2022-09-07
+### Fixed:
+- bsd: improve socket poll.
+  - No expected changes in games.
+
 ## 1.1.249 - 2022-09-07
 ### Added:
 - bsd: implement SendMMsg and RecvMMsg.
