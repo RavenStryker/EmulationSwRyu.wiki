@@ -1,6 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.253 - 2022-09-08
+### Fixed:
+- Clean up rejit queue.
+  - Code cleanup. No expected changes in games. 
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
+## 1.1.252 - 2022-09-08
+### Fixed:
+- Implemented in IR the managed methods of the Saturating region of the SoftFallback class (the SatQ ones).
+  - Greatly improves performance of pre-rendered cutscenes in Astral Chain, Crash Team Racing Nitro-Fueled, Mario + Rabbids: Kingdom Battle, Tony Hawk's Pro Skater 1 + 2, and possibly other games. 
+
 ## 1.1.251 - 2022-09-07
 ### Fixed:
 - Transform shader LDC into constant buffer access if offset is constant.
@@ -26,10 +40,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - Change vsync signal to happen at 60hz, regardless of swap interval.
   - Fixes voice lines becoming delayed during cutscenes in Tokyo Mirage Sessions #FE Encore.
   - Might fix some game speed issues in The Legend of Zelda: Link's Awakening and Breath of the Wild.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.246 - 2022-09-01
 ### Fixed:
