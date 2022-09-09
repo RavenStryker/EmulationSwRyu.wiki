@@ -225,7 +225,7 @@ Select Free Play from the Main Menu. Hold down `Left Analog stick button` and pr
 
 Pokkén Tournament DX LAN Mode 
 ====================  
-You must use game version 1.3.3. From the main screen select a game. Press `B` + `X` + `Dpad-Down` and press `L` + `R`. A new screen asking if you want to enter Event Mode will appear.  
+You must use game version **1.3.3**. From the main screen select a game. Press `B` + `X` + `Dpad-Down` and press `L` + `R`. A new screen asking if you want to enter Event Mode will appear.  
 
 ![image](https://user-images.githubusercontent.com/62343878/106525027-9870b400-64a0-11eb-9625-d65a5383b3ae.png)
 
