@@ -152,7 +152,8 @@ Splatoon 3
 Press X to bring up the menu, go to The Shoal and talk to the receptionist.
 
 ![image](https://user-images.githubusercontent.com/79612681/189258596-e3968ff9-78d4-4753-857f-5207a60bb049.png)
-![image](https://user-images.githubusercontent.com/79612681/189258682-629ee4f9-2587-436e-88da-79be526cadda.png)
+![image](https://user-images.githubusercontent.com/79612681/189258828-d30e4a5d-d9dc-4d88-83ec-febcd83c0c2e.png)
+
 
 
 Super Smash Bros. Ultimate
