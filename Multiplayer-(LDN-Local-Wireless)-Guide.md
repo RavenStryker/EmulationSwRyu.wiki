@@ -100,7 +100,7 @@ On the main menu, select "Quick battle", then select "Local wireless".
 
 Monster Hunter Generations Ultimate
 ==========  
-Press Y, make sure "Hunter Search" is on. 
+Press `Y`, make sure "Hunter Search" is on. 
 
 ![image](https://user-images.githubusercontent.com/79612681/185648696-dce23485-2168-4e61-8ad0-ed32e0933ff9.png)
 
@@ -128,7 +128,7 @@ In a Pokémon Center, head upstairs and talk to the lady in the middle if you wa
 
 Pokémon Sword and Shield
 ==========  
-Press Y to bring up the comms menu and pick an option.
+Press `Y` to bring up the comms menu and pick an option.
 
 ![image](https://user-images.githubusercontent.com/79612681/185661668-36aa1bd7-1304-436f-9ebd-bf05ae05eaf1.png)
 
@@ -149,7 +149,7 @@ On the main plaza, go into the building on the right.
 
 Splatoon 3
 ==========  
-Press X to bring up the menu, go to The Shoal and talk to the receptionist.
+Press `X` to bring up the menu, go to The Shoal and talk to the receptionist.
 
 ![image](https://user-images.githubusercontent.com/79612681/189258596-e3968ff9-78d4-4753-857f-5207a60bb049.png)
 ![image](https://user-images.githubusercontent.com/79612681/189258828-d30e4a5d-d9dc-4d88-83ec-febcd83c0c2e.png)
@@ -158,7 +158,7 @@ Press X to bring up the menu, go to The Shoal and talk to the receptionist.
 
 Super Smash Bros. Ultimate
 ==========  
-On the main menu, press ZR (or press right twice) and select "Local Wireless".
+On the main menu, press `ZR` (or press `right` twice) and select "Local Wireless".
 
 ![image](https://user-images.githubusercontent.com/79612681/185651167-62bbcd51-d34b-4a31-b391-4a531a790e8b.png)
 
@@ -219,7 +219,7 @@ Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Wirel
 
 Mario Tennis Aces LAN Mode
 =================
-Select Free Play from the Main Menu. Press `Left Analog stick button (hold down)` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
+Select Free Play from the Main Menu. Hold down `Left Analog stick button` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
@@ -233,7 +233,7 @@ Pokémon Sword and Pokémon Shield LAN Mode
 ==================== 
 Note: **LAN Mode in these games became inconsistent** due to a game update. If you're unable to connect, there is probably no solution.
 
-Press `L` + `R` + `Left Analog` in the options menu. The following screen/prompt will pop up. You must have gotten far enough in the game to unlock multiplayer in order to use LAN Mode!  
+Press `L` + `R` + `Left Analog stick button` in the options menu. The following screen/prompt will pop up. You must have gotten far enough in the game to unlock multiplayer in order to use LAN Mode!  
 
 ![image](https://user-images.githubusercontent.com/62343878/106521445-7c1e4880-649b-11eb-91b5-4cb25b343fa6.png)
 
@@ -257,7 +257,7 @@ Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seco
 
 Splatoon 3 LAN Mode
 ==========  
-Press X to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` at The Shoal and you'll see this prompt.
+Press X to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` for 5 seconds at The Shoal and you'll see this prompt. LAN mode will be enabled afterwards.
 
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
