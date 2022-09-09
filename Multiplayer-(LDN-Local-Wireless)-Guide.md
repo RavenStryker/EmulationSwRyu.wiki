@@ -253,13 +253,13 @@ Splatoon 2 LAN Mode
 ==========  
 Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
 
-![image](https://user-images.githubusercontent.com/79612681/189263164-951f31d9-5416-4fd1-9037-6cac9dc10e7b.png)
+![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
 Splatoon 3 LAN Mode
 ==========  
 Press `X` to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` for 5 seconds at The Shoal and you'll see the prompt in the image below. LAN mode will be enabled afterwards.
 
-![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
+![image](https://user-images.githubusercontent.com/79612681/189263164-951f31d9-5416-4fd1-9037-6cac9dc10e7b.png)
 
 Titan Quest LAN Mode
 ===========  
