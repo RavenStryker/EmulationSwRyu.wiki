@@ -257,7 +257,7 @@ Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seco
 
 Splatoon 3 LAN Mode
 ==========  
-Press X to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` for 5 seconds at The Shoal and you'll see this prompt. LAN mode will be enabled afterwards.
+Press `X` to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` for 5 seconds at The Shoal and you'll see this prompt. LAN mode will be enabled afterwards.
 
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
