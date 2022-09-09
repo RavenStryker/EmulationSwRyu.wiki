@@ -147,6 +147,14 @@ On the main plaza, go into the building on the right.
 ![image](https://user-images.githubusercontent.com/79612681/185651879-55f45130-040c-4c37-8630-a549ae93812f.png)
 ![image](https://user-images.githubusercontent.com/79612681/185651986-d9776dcd-ca51-4b67-b9de-c57bb91b717f.png)
 
+Splatoon 3
+==========  
+Press X to bring up the menu, go to The Shoal and talk to the receptionist.
+
+![image](https://user-images.githubusercontent.com/79612681/189258596-e3968ff9-78d4-4753-857f-5207a60bb049.png)
+![image](https://user-images.githubusercontent.com/79612681/189258682-629ee4f9-2587-436e-88da-79be526cadda.png)
+
+
 Super Smash Bros. Ultimate
 ==========  
 On the main menu, press ZR (or press right twice) and select "Local Wireless".
