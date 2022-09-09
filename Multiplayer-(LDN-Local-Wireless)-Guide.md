@@ -184,6 +184,7 @@ LAN Mode Games
 [Saints Row: the Third - The Full Package](#saints-row-the-third-the-full-package-lan-mode)  
 [Saints Row IV](#saints-row-iv-lan-mode)  
 [Splatoon 2](#splatoon-2-lan-mode)  
+[Splatoon 3](#splatoon-3-lan-mode)    
 [Titan Quest](#titan-quest-lan-mode)
 
 ARMS LAN Mode
@@ -203,7 +204,6 @@ Duke Nukem 3D: 20th Anniversary World Tour LAN Mode
 On the main menu, choose "Multiplayer" then select "LAN Play".
 
 ![image](https://user-images.githubusercontent.com/79612681/185713561-da196c78-de81-41ff-842a-a6f3de053d10.png)
-
 
 Mario and Sonic at the Olympic Games Tokyo 2020 LAN Mode
 ===========================================  
@@ -249,10 +249,15 @@ On the main menu, select "Co-op Campaign" then "LAN Play".
 
 ![image](https://user-images.githubusercontent.com/79612681/185718836-15a7f140-10a9-42ad-8c5f-01af9a0168f8.png)
 
-
 Splatoon 2 LAN Mode
 ==========  
 Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
+
+![image](https://user-images.githubusercontent.com/79612681/189263164-951f31d9-5416-4fd1-9037-6cac9dc10e7b.png)
+
+Splatoon 3 LAN Mode
+==========  
+Press X to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` at The Shoal and you'll see this prompt.
 
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
