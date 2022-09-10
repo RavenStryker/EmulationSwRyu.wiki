@@ -1,14 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.256 - 2022-09-09
-### Added:
-- Add ADD (zx imm12), NOP, MOV (rs), LDA, TBB, TBH, MOV (zx imm16) and CLZ thumb instructions.
-  - Allows Vita2HOS to launch again.
+## 1.1.257 - 2022-09-09
+### Fixed:
+- Allocate work buffer for audio renderer instead of using guest supplied memory.
+  - Fixes an access violation crash on Urban Trial Tricky that started happening on 1.1.100.
+  - Fixes a crash on boot on Mutant Year Zero: Road to Eden.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.256 - 2022-09-09
+### Added:
+- Add ADD (zx imm12), NOP, MOV (rs), LDA, TBB, TBH, MOV (zx imm16) and CLZ thumb instructions.
+  - Allows Vita2HOS to launch again.
 
 ## 1.1.255 - 2022-09-09
 ### Fixed:
