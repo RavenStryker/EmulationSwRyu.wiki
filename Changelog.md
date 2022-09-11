@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.263 - 2022-09-11
+### Fixed:
+- Implement VRINT (vector) Arm32 NEON instructions.
+  - Ni no Kuni Wrath of the White Witch now goes in-game, though it requires a save file.
+
 ## 1.1.262 - 2022-09-10
 ### Fixed:
 - T32: Add Vfp instructions.
