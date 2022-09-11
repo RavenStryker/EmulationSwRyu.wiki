@@ -6,14 +6,14 @@ All updates to the Ryujinx official master build will be documented in this file
 - T32: Add Vfp instructions.
   - Allows the triangle homebrew to work on Vita2HOS.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.261 - 2022-09-10
 ### Fixed:
 - Implement Thumb (32-bit) memory (ordered), multiply, extension and bitfield instructions.
   - Allows Vita2HOS to go a bit further when launching applications.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.260 - 2022-09-10
 ### Fixed:
