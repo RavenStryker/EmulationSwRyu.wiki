@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.262 - 2022-09-10
+### Fixed:
+- T32: Add Vfp instructions.
+  - Allows the triangle homebrew to work on Vita2HOS.
+
 ## 1.1.261 - 2022-09-10
 ### Fixed:
 - Implement Thumb (32-bit) memory (ordered), multiply, extension and bitfield instructions.
