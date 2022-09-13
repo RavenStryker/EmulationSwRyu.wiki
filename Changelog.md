@@ -1,6 +1,25 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.267 - 2022-09-13
+### Fixed:
+- Fix bindless 1D textures having a buffer type on the shader.
+  - Fixes black screen on Prinny: Can I Really Be the Hero? and Prinny 2: Dawn of Operation Panties, Dood!
+
+## 1.1.266 - 2022-09-13
+### Fixed:
+- Fix increment on Arm32 NEON VLDn/VSTn instructions with regs > 1.
+  - No More Heroes and No More Heroes 2: Desperate Struggle now go in-game.
+  - Fixes several missing visual effects in Pikmin 3 Deluxe.
+  - Fixes bad voice audio quality in Ni no Kuni Wrath of the White Witch and bad sound quality in Double Dragon Neon and Sky Gamblers: Storm Raiders.
+  - Fixes a crash in Valkyria Chronicles when attempting to view the "Encounter at Bruhl" episode.
+
+## 1.1.265 - 2022-09-13
+### Fixed:
+- Fix R4G4B4A4 format on Vulkan.
+  - Fixes text rendering in Ni no Kuni Wrath of the White Witch and Ys VIII: Lacrimosa of Dana.
+  - Fixes menu icons in Super Kirby Clash and Vroom in the Night Sky.
+
 ## 1.1.264 - 2022-09-11
 ### Fixed:
 - Scale SamplesPassed counter by RT scale on report.
