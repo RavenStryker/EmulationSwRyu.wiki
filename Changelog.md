@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.268 - 2022-09-13
+### Added:
+- Implement PLD and SUB (imm16) on T32, plus UADD8, SADD8, USUB8 and SSUB8 on both A32 and T32.
+  - Allows more applications to boot through Vita2HOS.
+  - May increase compatibility with other 32-bit titles and homebrew.
+
 ## 1.1.267 - 2022-09-13
 ### Fixed:
 - Fix bindless 1D textures having a buffer type on the shader.
