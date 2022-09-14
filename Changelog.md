@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.271 - 2022-09-14
+### Fixed:
+- Periodically Flush Commands for Vulkan.
+  - Improves performance on Pokémon Sword/Shield and The Legend of Zelda: Breath of the Wild when using Vulkan.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.270 - 2022-09-14
 ### Fixed:
 - Fix partial unmap reprotection on Windows.
@@ -51,10 +60,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - T32: Add Vfp instructions.
   - Allows the triangle homebrew to work on Vita2HOS.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.261 - 2022-09-10
 ### Fixed:
