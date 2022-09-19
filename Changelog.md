@@ -6,6 +6,10 @@ All updates to the Ryujinx official master build will be documented in this file
 - OpenGL: Fix blit from non-multisample to multisample texture.
   - Fixes a rendering regression in Fate/EXTELLA.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.276 - 2022-09-19
 ### Fixed:
 - Avalonia - Misc changes to UX.
@@ -42,10 +46,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Periodically Flush Commands for Vulkan.
   - Improves performance on Pokémon Sword/Shield and The Legend of Zelda: Breath of the Wild when using Vulkan.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.270 - 2022-09-14
 ### Fixed:
