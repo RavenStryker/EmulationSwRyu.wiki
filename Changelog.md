@@ -1,14 +1,26 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.277 - 2022-09-19
+## 1.1.279 - 2022-09-20
 ### Fixed:
-- OpenGL: Fix blit from non-multisample to multisample texture.
-  - Fixes a rendering regression in Fate/EXTELLA.
+- Fpsr and Fpcr freed.
+  - May reduce stuttering in Tony Hawk's Pro Skater 1 + 2.
+  - May further improve pre-rendered video playback.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.278 - 2022-09-20
+### Fixed:
+- Convert Quads to Triangles in Vulkan.
+  - Improves Vulkan performance in Fast RMX on Intel GPUs.
+  - May improve Vulkan performance in The Legend of Zelda: Skyward Sword HD and all 3 Xenoblade games on Intel GPUs. Might improve Vulkan performance in all of the above games on AMD GPUs. Nvidia Vulkan appears to be unaffected.
+
+## 1.1.277 - 2022-09-19
+### Fixed:
+- OpenGL: Fix blit from non-multisample to multisample texture.
+  - Fixes a rendering regression in Fate/EXTELLA.
 
 ## 1.1.276 - 2022-09-19
 ### Fixed:
