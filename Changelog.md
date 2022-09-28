@@ -1,15 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.280 - 2022-09-28
+### Fixed:
+- Fix ListOpenContextStoredUsers and stub LoadOpenContext.
+  - Fixes a crash when launching the games in Prinny Presents NIS Classics Volume 3: La Pucelle: Ragnarok / Rhapsody: A Musical Adventure. The games are now playable.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.279 - 2022-09-20
 ### Fixed:
 - Fpsr and Fpcr freed.
   - May reduce stuttering in Tony Hawk's Pro Skater 1 + 2.
   - May further improve pre-rendered video playback.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.278 - 2022-09-20
 ### Fixed:
