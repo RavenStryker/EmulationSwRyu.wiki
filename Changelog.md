@@ -1,14 +1,24 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.280 - 2022-09-28
+## 1.1.282 - 2022-09-29
 ### Fixed:
-- Fix ListOpenContextStoredUsers and stub LoadOpenContext.
-  - Fixes a crash when launching the games in Prinny Presents NIS Classics Volume 3: La Pucelle: Ragnarok / Rhapsody: A Musical Adventure. The games are now playable.
+- Fix SSL GetCertificates with certificate ID set to All.
+  - Fixes a crash on launch in Life is Strange Remastered. The game is now playable.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.281 - 2022-09-29
+### Fixed:
+- Vulkan: Zero blend state when disabled or write mask is 0.
+  - May reduce stuttering and slightly improve performance on Intel and AMD graphics cards.
+
+## 1.1.280 - 2022-09-28
+### Fixed:
+- Fix ListOpenContextStoredUsers and stub LoadOpenContext.
+  - Fixes a crash when launching the games in Prinny Presents NIS Classics Volume 3: La Pucelle: Ragnarok / Rhapsody: A Musical Adventure. The games are now playable.
 
 ## 1.1.279 - 2022-09-20
 ### Fixed:
