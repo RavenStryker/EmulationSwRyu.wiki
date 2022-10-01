@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.283 - 2022-10-01
+### Fixed:
+- Fix incorrect tessellation inputs/outputs.
+  - Fixes missing graphics in The Legend of Heroes: Trails from Zero.
+  - Corrects ground rendering in The Witcher 3: Wild Hunt when using Vulkan.
+
 ## 1.1.282 - 2022-09-29
 ### Fixed:
 - Fix SSL GetCertificates with certificate ID set to All.
