@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.284 - 2022-10-02
+### Added:
+- fatal: Implement Service.
+  - No changes in games.
+
 ## 1.1.283 - 2022-10-01
 ### Fixed:
 - Fix incorrect tessellation inputs/outputs.
