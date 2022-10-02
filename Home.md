@@ -27,8 +27,7 @@
     </a>
     <br>
     <br>
-    <img src="![shellfullsize](https://user-images.githubusercontent.com/79612681/193476850-69fa4c12-cd84-4643-84bb-93a4cec0d259.png)
-">
+    <img src="(https://user-images.githubusercontent.com/79612681/193476850-69fa4c12-cd84-4643-84bb-93a4cec0d259.png)">
 </p>
 
 <h5 align="center">
