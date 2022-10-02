@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.288 - 2022-10-02
+### Fixed:
+- Allow Surface Flinger frame enqueue after process has exited.
+  - Fixes an exception that could occur in some rare cases while ending emulation.
+
 ## 1.1.287 - 2022-10-02
 ### Added:
 - Volume Hotkeys.
