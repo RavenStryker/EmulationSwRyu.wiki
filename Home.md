@@ -27,7 +27,8 @@
     </a>
     <br>
     <br>
-    <img src="https://raw.githubusercontent.com/Ryujinx/Ryujinx-Website/master/static/public/shell_fullsize.png">
+    <img src="![shellfullsize](https://user-images.githubusercontent.com/79612681/193476850-69fa4c12-cd84-4643-84bb-93a4cec0d259.png)
+">
 </p>
 
 <h5 align="center">
