@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.287 - 2022-10-02
+### Added:
+- Volume Hotkeys.
+  - Adds hotkeys to increase and decrease the volume by steps of 5%.
+  - Default is currently unbound. This can be mapped in Avalonia or via the config json file.
+
 ## 1.1.286 - 2022-10-02
 ### Added:
 - ARMeilleure: Add gfni acceleration.
