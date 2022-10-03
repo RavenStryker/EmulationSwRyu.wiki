@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.291 - 2022-10-03
+### Fixed:
+- Vulkan: Fix buffer texture storage not being updated on buffer handle reuse.
+  - Fixes an issue where models would randomly swap back to an old animation frame in UE4 games.
+
 ## 1.1.290 - 2022-10-03
 ### Fixed:
 - Avalonia - Fixes updater.
