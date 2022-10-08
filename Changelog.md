@@ -1,10 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.297 - 2022-10-08
+### Fixed:
+- GPU: Pass SpanOrArray for Texture SetData to avoid copy.
+  - Improves performance slightly in NieR Automata: The End of Yorha Edition and UE4 games.
+
 ## 1.1.296 - 2022-10-08
 ### Fixed:
 - Vulkan: Fix some issues with CacheByRange.
-  - Fixes the dark tint in eBaseball Powerful Pro Yakyuu 2022 and potentially other games that are darker than expected.
+  - Fixes broken or missing geometry in eBaseball Powerful Pro Yakyuu 2022 and potentially other games that had similar issues with quads.
 
 ## 1.1.295 - 2022-10-05
 ### Fixed:
