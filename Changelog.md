@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.296 - 2022-10-08
+### Fixed:
+- Vulkan: Fix some issues with CacheByRange.
+  - Fixes the dark tint in eBaseball Powerful Pro Yakyuu 2022 and potentially other games that are darker than expected.
+
 ## 1.1.295 - 2022-10-05
 ### Fixed:
 - Change NvMap ID allocation to match nvservices.
