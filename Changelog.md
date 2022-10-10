@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.299 - 2022-10-10
+### Fixed:
+- Vulkan: Fix sampler custom border color.
+  - Fixes shadows in Xenoblade Chronicles 2 cutscenes when using Vulkan.
+
 ## 1.1.298 - 2022-10-09
 ### Fixed:
 - Fix disposed textures being updated on TextureBindingsManager.
