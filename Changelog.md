@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.306 - 2022-10-17
+### Fixed:
+- Implement OpenDataStorageWithProgramIndex partially.
+  - Immortals Fenyx Rising now boots, though it doesn't reach gameplay.
+  - Bit.Trip Runner, Bit.Trip Void, MLB The Show 22 and RollerCoaster Tycoon 3 now go in-game. 
+
 ## 1.1.305 - 2022-10-16
 ### Fixed:
 - TamperMachine: Fix input mask check.
