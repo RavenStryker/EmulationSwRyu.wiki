@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.320 - 2022-10-19
+### Fixed:
+- Avalonia: update it_IT.json.
+  - Updates the Italian localization for the Avalonia UI.
+
 ## 1.1.319 - 2022-10-18
 ### Fixed:
 - Do not clear the rejit queue when overlaps count is equal to 0.
