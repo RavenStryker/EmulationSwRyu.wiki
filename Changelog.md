@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.321 - 2022-10-21
+### Fixed:
+- Vulkan: Fix vertex position Z conversion with geometry shader passthrough.
+  - Fixes black screen in Game Builder Garage on Vulkan.
+
 ## 1.1.320 - 2022-10-19
 ### Fixed:
 - Avalonia: update it_IT.json.
