@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.323 - 2022-10-22
+### Fixed:
+- nuget: bump SPB from 0.0.4-build24 to 0.0.4-build27.
+
 ## 1.1.322 - 2022-10-21
 ### Fixed:
 - CI: Update workflows.
