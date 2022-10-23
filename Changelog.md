@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.324 - 2022-10-23
+### Fixed:
+- Avalonia: Use overlay dialog for controller applet.
+  - Fixes an issue where the controller applet was not showing properly in the Avalonia UI.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.323 - 2022-10-22
 ### Fixed:
 - nuget: bump SPB from 0.0.4-build24 to 0.0.4-build27.
@@ -24,10 +33,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Do not clear the rejit queue when overlaps count is equal to 0.
   - No known changes in games.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.318 - 2022-10-18
 ### Added:
