@@ -1,14 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.326 - 2022-10-23
-### Added:
-- Ryujinx.Tests.Unicorn: Implement IDisposable.
-  - Disposes of Unicorn (CPU emulator used to test validity of ARMeilleure instructions) tests when done. No changes to emulator functionality.
+## 1.1.327 - 2022-10-25
+### Fixed:
+- Vulkan: Use dynamic state for blend constants.
+  - Reduces memory usage and slightly speeds up Vulkan pipeline compilation in Mario Kart 8 Deluxe.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.326 - 2022-10-23
+### Added:
+- Ryujinx.Tests.Unicorn: Implement IDisposable.
+  - Disposes of Unicorn (CPU emulator used to test validity of ARMeilleure instructions) tests when done. No changes to emulator functionality.
 
 ## 1.1.325 - 2022-10-23
 ### Fixed:
