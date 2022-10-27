@@ -1,16 +1,21 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.330 - 2022-10-27
+### Fixed:
+- AppletAE: Stub SetRecordVolumeMuted.
+  - Fixes a crash in Bayonetta 3 when entering gameplay in the first mission.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.329 - 2022-10-27
 ### Fixed:
 - hid/irs: Stub StopImageProcessorAsync.
   - Stubs the StopImageProcessorAsync service.
   - Prevents a crash in Game Builder Garage when exiting a game using the IR motion camera.
   - Allows Nintendo Labo Toy-Con 03: Vehicle Kit to progress past the "Make" menu.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.328 - 2022-10-26
 ### Fixed:
