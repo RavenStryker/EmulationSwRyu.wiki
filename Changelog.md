@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.335 - 2022-10-29
+### Fixed:
+- GPU: Use a bitmap to track buffer modified flags.
+  - Improves performance significantly (up to 500%) on Bayonetta 3, Mario + Rabidds Kingdom Battle, Mario + Rabbids Sparks of Hope, Monster Hunter Rise, Super Mario 3D All-Stars (Sunshine and Galaxy), Zombie Army 4: Dead War and possibly other games. 
+
 ## 1.1.334 - 2022-10-29
 ### Fixed:
 - CI: Fix windows builds missing SourceRevisionId.
