@@ -1,14 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.330 - 2022-10-27
-### Fixed:
-- AppletAE: Stub SetRecordVolumeMuted.
-  - Fixes a crash in Bayonetta 3 when entering gameplay in the first mission.
+## 1.1.331 - 2022-10-29
+### Added:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.15.0 to 6.25.0
+  - Updates the JWT Token .NET dependency to version 6.25.0.
+  - No expected changes.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.330 - 2022-10-27
+### Fixed:
+- AppletAE: Stub SetRecordVolumeMuted.
+  - Fixes a crash in Bayonetta 3 when entering gameplay in the first mission.
 
 ## 1.1.329 - 2022-10-27
 ### Fixed:
