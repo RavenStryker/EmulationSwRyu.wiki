@@ -1,14 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.333 - 2022-10-29
+## 1.1.334 - 2022-10-29
 ### Fixed:
-- Vulkan: Replace VK_EXT_debug_report usage with VK_EXT_debug_utils.
-  - No expected changes. 
+- CI: Fix windows builds missing SourceRevisionId.
+  - Windows PR builds will now have version IDs again. 
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.333 - 2022-10-29
+### Fixed:
+- Vulkan: Replace VK_EXT_debug_report usage with VK_EXT_debug_utils.
+  - No expected changes. 
 
 ## 1.1.332 - 2022-10-29
 ### Fixed:
