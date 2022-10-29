@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.333 - 2022-10-29
+### Fixed:
+- Vulkan: Replace VK_EXT_debug_report usage with VK_EXT_debug_utils.
+  - No expected changes. 
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.332 - 2022-10-29
 ### Fixed:
 - SPIR-V: Fix tessellation control shader output types.
@@ -11,10 +20,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - nuget: bump System.IdentityModel.Tokens.Jwt from 6.15.0 to 6.25.0
   - Updates the JWT Token .NET dependency to version 6.25.0.
   - No expected changes.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.330 - 2022-10-27
 ### Fixed:
