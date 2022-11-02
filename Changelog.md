@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.336 - 2022-11-02
+### Fixed:
+- fix: Support FFmpeg 5.1.x for decoding.
+  - FFmpeg 5.1+ now plays pre-rendered videos properly on Linux.
+
 ## 1.1.335 - 2022-10-29
 ### Fixed:
 - GPU: Use a bitmap to track buffer modified flags.
