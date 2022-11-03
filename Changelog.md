@@ -1,15 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.338 - 2022-11-03
+### Fixed:
+- Ensure all pending draws are done before compute dispatch.
+  - Nights of Azure 2: Bride of the New Moon now works on Vulkan.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.337 - 2022-11-02
 ### Fixed:
 - Vulkan: Implement multisample <-> non-multisample copies and depth-stencil resolve.
   - Fate/Extella: The Umbral Star now works on Vulkan on Nvidia and Intel GPUs. 
   - Sonic Colors: Ultimate now works on Vulkan on Intel GPUs.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.336 - 2022-11-02
 ### Fixed:
