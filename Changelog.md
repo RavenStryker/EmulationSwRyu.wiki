@@ -5,7 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Changed:
 - infra: Migrate to .NET 7
   - Update project to .NET 7 and enable TieredPGO.
-  - Possible performance improvements up to 10fps in .NET runtime limited scenarios.
+  - Possible performance improvements up to 15% in .NET runtime limited scenarios.
 
 ## 1.1.338 - 2022-11-03
 ### Fixed:
