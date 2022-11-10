@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.340 - 2022-11-10
+### Fixed:
+- Minor improvement to Vulkan pipeline state and bindings management.
+  - No known changes in games.
+
 ## 1.1.339 - 2022-11-09
 ### Changed:
 - infra: Migrate to .NET 7
