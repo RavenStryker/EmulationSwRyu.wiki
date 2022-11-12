@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.342 - 2022-11-12
+### Fixed:
+- Use vector transform feedback outputs if possible.
+  - Fixes grass rendering on Xenoblade Chronicles Definitive Edition on Vulkan on Intel GPUs. 
+  - May fix similar issues on Pokkén Tournament or the Xenoblade games on AMD and/or Intel GPUs.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.341 - 2022-11-11
 ### Fixed:
 - Fix VertexId and InstanceId on Vulkan.
@@ -22,10 +32,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Ensure all pending draws are done before compute dispatch.
   - Nights of Azure 2: Bride of the New Moon now works on Vulkan.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.337 - 2022-11-02
 ### Fixed:
