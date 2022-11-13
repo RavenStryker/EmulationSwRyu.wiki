@@ -11,8 +11,8 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.342 - 2022-11-12
 ### Fixed:
 - Use vector transform feedback outputs if possible.
-  - Fixes grass rendering on Xenoblade Chronicles Definitive Edition on Vulkan on Intel GPUs. 
-  - May fix similar issues on Pokkén Tournament or the Xenoblade games on AMD and/or Intel GPUs.
+  - Fixes grass rendering in Xenoblade Chronicles Definitive Edition on Vulkan on Intel GPUs. 
+  - May fix similar issues in Pokkén Tournament or the Xenoblade games on AMD and/or Intel GPUs.
 
 <details open>
 <summary>Older releases</summary>
