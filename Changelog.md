@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.344 - 2022-11-15
+### Fixed:
+- GTK: It's REE-YOU-JINX.
+  - Corrects the pronunciation guide in the GTK UI's "about" page.
+
 ## 1.1.343 - 2022-11-12
 ### Fixed:
 - UI: Allow overriding graphics backend + Move command line parser into a new class.
