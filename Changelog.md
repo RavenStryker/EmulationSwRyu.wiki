@@ -1,20 +1,25 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.347 - 2022-11-16
+### Fixed:
+- Make use of Random.Shared.
+  - Small code optimization. No known changes in games.
+
 ## 1.1.346 - 2022-11-16
 ### Fixed:
 - Use new LINQ Order() methods.
   - Small code optimization. No known changes in games.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.345 - 2022-11-16
 ### Added:
 - Implement HLE macro for DrawElementsIndirect.
   - Adds an "Enable Macro HLE" option to graphics settings, enabled by default. 
   - When enabled, improves performance on Monster Hunter Rise, NieR Automata: The End of YoRHa Edition, Nintendo Switch Sports (not yet playable) and possibly other games.
+
+<details open>
+<summary>Older releases</summary>
+<br>
 
 ## 1.1.344 - 2022-11-15
 ### Fixed:
