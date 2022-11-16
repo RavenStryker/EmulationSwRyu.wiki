@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.350 - 2022-11-16
+### Fixed:
+- Prevent raw Unicode control codes from showing on software keyboard applet.
+  - Fixes some formatting errors on the software keyboard applet.
+
 ## 1.1.349 - 2022-11-16
 ### Fixed:
 - Update units of memory from decimal to binary prefixes.
