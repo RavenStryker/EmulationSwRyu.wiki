@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.353 - 2022-11-17
+### Fixed:
+- Capitalization to be consistent.
+  - Small grammar changes.
+
 ## 1.1.352 - 2022-11-17
 ### Fixed:
 - Allow to start Ryujinx in Wayland environment.
