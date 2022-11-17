@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.354 - 2022-11-17
+### Fixed:
+- ci: Clean up Actions leftovers.
+  - Fixes Avalonia build versions for pull requests.
+  - Ensures that the "--self-contained" doesn't warn at build.
+
 ## 1.1.353 - 2022-11-17
 ### Fixed:
 - Capitalization to be consistent.
