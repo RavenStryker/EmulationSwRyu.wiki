@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.351 - 2022-11-16
 ### Fixed:
 - Fix Fedora support.
-  - Fixes Fedora Linux not having a symlink for libX11.so.
+  - Fixes Fedora Linux not having a symlink for libX11.so by attempting to import it by version.
 
 ## 1.1.350 - 2022-11-16
 ### Fixed:
