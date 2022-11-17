@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.352 - 2022-11-17
+### Fixed:
+- Allow to start Ryujinx in Wayland environment.
+  - Allows Ryujinx to start in Wayland environment, ignoring code to retrieve monitor dimensions.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.351 - 2022-11-16
 ### Fixed:
 - Fix Fedora support.
@@ -36,10 +45,6 @@ All updates to the Ryujinx official master build will be documented in this file
 - Implement HLE macro for DrawElementsIndirect.
   - Adds an "Enable Macro HLE" option to graphics settings, enabled by default. 
   - When enabled, improves performance on Monster Hunter Rise, NieR Automata: The End of YoRHa Edition, Nintendo Switch Sports (not yet playable) and possibly other games.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.344 - 2022-11-15
 ### Fixed:
