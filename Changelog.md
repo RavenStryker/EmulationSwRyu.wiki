@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.357 - 2022-11-17
+### Fixed:
+- Allow _volatile to be set from MultiRegionHandle checks again.
+  - Fixes performance regressions from 1.1.335 that affected Pokémon Sword/Shield, Yu-Gi-Oh! Rush Duel: Dawn of the Battle Royale and possibly other games.
+
 ## 1.1.356 - 2022-11-17
 ### Fixed:
 - SPIR-V: Fix unscaling helper not being able to find Array textures.
