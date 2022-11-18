@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.362 - 2022-11-18
+### Fixed:
+- GPU: Fix thread safety of ReregisterRanges.
+  - Fixes some crashes in Pokémon Scarlet/Violet. 
+  - May fix similar issues in Pokémon Sword/Shield and possibly other games.
+
 ## 1.1.361 - 2022-11-18
 ### Fixed:
 - Prune ForceDirty and CheckModified caches on unmap.
