@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.358 - 2022-11-17
+### Added:
+- Use ReadOnlySpan<byte> compiler optimization in more places.
+  - Small code optimization. No known changes in games.
+
 ## 1.1.357 - 2022-11-17
 ### Fixed:
 - Allow _volatile to be set from MultiRegionHandle checks again.
