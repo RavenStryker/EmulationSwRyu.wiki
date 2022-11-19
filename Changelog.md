@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.365 - 2022-11-19
+### Fixed:
+- Fix shader cache on Vulkan when geometry shaders are inserted.
+  - Fixes a crash when loading the shader cache on Vulkan on GPUs affected by 1.1.364 in Pokémon Scarlet/Violet. 
+
 ## 1.1.364 - 2022-11-18
 ### Fixed:
 - Move gl_Layer from vertex to geometry if GPU does not support it on vertex.
