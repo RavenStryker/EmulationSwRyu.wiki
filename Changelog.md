@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.368 - 2022-11-20
+### Fixed:
+- Use upstream unicorn for Ryujinx.Tests.Unicorn.
+  - CPU tests can now be executed on Linux. No changes in games.
+
 ## 1.1.367 - 2022-11-20
 ### Fixed:
 - Reword the description of the 6GB expand DRAM hack to be less tantalizing.
