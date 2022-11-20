@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.367 - 2022-11-20
+### Fixed:
+- Reword the description of the 6GB expand DRAM hack to be less tantalizing.
+  - "Expand DRAM Size to 6GiB" is now named "Use alternative memory layout (Developers)". 
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.366 - 2022-11-19
 ### Fixed:
 - Unsubscribe MemoryUnmappedHandler even when GPU channel is destroyed.
@@ -77,10 +86,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Allow to start Ryujinx in Wayland environment.
   - Allows Ryujinx to start in Wayland environment, ignoring code to retrieve monitor dimensions.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.351 - 2022-11-16
 ### Fixed:
