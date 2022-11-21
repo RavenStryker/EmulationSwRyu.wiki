@@ -45,7 +45,10 @@ We recommend creating a user profile and choosing your username in **Options > M
 You will have to transfer your saves if you had any on the default profile. To access them, switch to the old profile then right click your game and click on `Open User Save Directory`.
 
 _**Mode:**_  
-Set to _Ryujinx Ldn_ by default.
+Set to _Ryujinx Ldn_ by default. There are 3 modes:
+- Disabled - Multiplayer functionality is disabled. If you're planning on using this, that's a sign you should just use our [latest regular build](https://ryujinx.org/download) instead.
+- Ryujinx LDN - This enables standard connectivity with Ryujinx users over the internet ONLY.
+- ldn_mitm - Enables connectivity with a CFW (hacked) Nintendo Switch AND other Ryujinx users on the same network.
 
 _**Disable P2P Network Hosting:**_  
 Unchecked by default. If you are experiencing connectivity issues and cannot get P2P to work, you may check the box labeled "Disable P2P Network Hosting (may increase latency)" to instead use the Ryujinx proxy host server.
