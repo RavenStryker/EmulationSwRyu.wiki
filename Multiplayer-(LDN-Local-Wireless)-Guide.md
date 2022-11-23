@@ -135,7 +135,7 @@ Press X to bring up the menu, select "Poké Portal" and choose the preferred opt
 
 ![image](https://user-images.githubusercontent.com/79612681/203631868-3a7edde9-c089-4118-846a-7d2da179fde7.png)
 ![image](https://user-images.githubusercontent.com/79612681/203632109-0dc6544e-dadb-46ce-8a54-36c8f10f674a.png)
-"Surprise Trade", "Battle Stadium" and "Mystery Gift" **will not work** due to requiring Nintendo Switch Online connections.
+"Surprise Trade", "Battle Stadium" and "Mystery Gift" **will not work** due to requiring Nintendo Switch Online connections. This also applies to Poké Portal News.
 
 
 Pokémon Sword and Shield
