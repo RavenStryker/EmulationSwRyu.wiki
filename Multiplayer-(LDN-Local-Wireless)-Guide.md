@@ -131,7 +131,7 @@ In a Pokémon Center, head upstairs and talk to the lady in the middle if you wa
 
 Pokémon Scarlet and Violet
 ==========  
-Press X to bring up the menu, select "Poké Portal" (option available after the first Pokémon Center) and choose the preferred option. 
+Press X to bring up the menu, select "Poké Portal" (available after the first Pokémon Center) and choose the preferred option. 
 
 ![image](https://user-images.githubusercontent.com/79612681/203631868-3a7edde9-c089-4118-846a-7d2da179fde7.png)
 ![image](https://user-images.githubusercontent.com/79612681/203632109-0dc6544e-dadb-46ce-8a54-36c8f10f674a.png)
