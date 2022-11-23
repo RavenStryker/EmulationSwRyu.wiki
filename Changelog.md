@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.371 - 2022-11-23
+### Fixed:
+- Stub IFriendService: 1 (Cancel).
+  - Allows SnowRunner to proceed past the title screen.
+
 ## 1.1.370 - 2022-11-23
 ### Fixed:
 - Avalonia - Fix controller insertion crash.
