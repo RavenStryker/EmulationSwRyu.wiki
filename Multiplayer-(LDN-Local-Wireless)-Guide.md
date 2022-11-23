@@ -22,8 +22,6 @@ LDN
 
 This feature emulates the "Local Play" or "Local Wireless" multiplayer mode in a particular game, but connects you with other Ryujinx players anywhere in the world with internet access. 
 
-For versions of Animal Crossing: New Horizons older than **1.4.2**, if you previously downloaded the Patreon save file and still have the default player name and town name, you will need to change them in order to use the multiplayer connection. Click [here](https://github.com/Ryujinx/Ryujinx/wiki/How-to-Change-Your-Player-Name-and-Town-Name-with-Animal-Crossing:-New-Horizons-Renamer) for an easy guide!
-
 Note: this feature does _**not**_ work with "Online Mode", which uses the Nintendo Switch Online service. 
 
 ### Requirements:
