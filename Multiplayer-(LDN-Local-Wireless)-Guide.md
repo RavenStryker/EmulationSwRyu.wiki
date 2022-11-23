@@ -131,7 +131,7 @@ In a Pokémon Center, head upstairs and talk to the lady in the middle if you wa
 
 Pokémon Scarlet and Violet
 ==========  
-Press X to bring up the menu, select "Poké Portal" (available after the first Pokémon Center) and choose the preferred option. 
+Press `X` to bring up the menu, select "Poké Portal" (available after the first Pokémon Center) and choose the preferred option. 
 
 ![image](https://user-images.githubusercontent.com/79612681/203631868-3a7edde9-c089-4118-846a-7d2da179fde7.png)
 ![image](https://user-images.githubusercontent.com/79612681/203632109-0dc6544e-dadb-46ce-8a54-36c8f10f674a.png)
@@ -201,13 +201,13 @@ LAN Mode Games
 
 ARMS LAN Mode
 ====
-Press `Left Analog stick button (hold down)` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
+Hold `Left Analog stick button` and press `L` + `R` on the main menu screen. The "Local" option will change to "LAN Play".  
 
 ![2021-02-01 14_14_47-Ryujinx 1 0 0-ldn2 1 - ARMS v5 4 0 (01009B500007C000) (64-bit)](https://user-images.githubusercontent.com/62343878/106519052-f3ea7400-6497-11eb-84e1-fd2f086c8e33.png)
 
 Bayonetta 2 LAN Mode
 ===========  
-Enter tag climax and highlight local play. Press `Left Analog stick button (hold down)` and press `L` + `R`.  
+Enter tag climax and highlight local play. Hold `Left Analog stick button` and press `L` + `R`.  
 
 ![image](https://user-images.githubusercontent.com/62343878/106519536-ac181c80-6498-11eb-87bc-260d9da6be75.png)
 
@@ -231,7 +231,7 @@ Press `L` + `R` + `Left Analog Stick Button` on the main menu screen. The "Wirel
 
 Mario Tennis Aces LAN Mode
 =================
-Select Free Play from the Main Menu. Hold down `Left Analog stick button` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
+Select Free Play from the Main Menu. Hold `Left Analog stick button` and press `L` + `R`. The "Local Play" option will change to "LAN Play".  
 
 ![image](https://user-images.githubusercontent.com/62343878/106520124-84758400-6499-11eb-8790-7001fc63eee5.png)
 
@@ -263,13 +263,13 @@ On the main menu, select "Co-op Campaign" then "LAN Play".
 
 Splatoon 2 LAN Mode
 ==========  
-Press `L` + `R` + `Left Analog` at the local play option. Hold down for 4-5 seconds until the LAN mode is activated. You will see the following prompt:  
+Hold `L` + `R` + `Left Analog Stick Button` at the local play option for 4-5 seconds until LAN mode is activated. You will see the following prompt:  
 
 ![image](https://user-images.githubusercontent.com/62343878/106522652-44180500-649d-11eb-994c-081e851b08ff.png)
 
 Splatoon 3 LAN Mode
 ==========  
-Press `X` to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Analog` for 5 seconds at The Shoal and you'll see the prompt in the image below. LAN mode will be enabled afterwards.
+Press `X` to bring up the menu, go to The Shoal, enable Guest Internet Access (enabling it before booting the game will cause it to get stuck trying to connect to online). Hold `ZL` + `ZR` + `Left Stick Button` for 5 seconds at The Shoal and you'll see the prompt in the image below. LAN mode will be enabled afterwards.
 
 ![image](https://user-images.githubusercontent.com/79612681/189263164-951f31d9-5416-4fd1-9037-6cac9dc10e7b.png)
 
