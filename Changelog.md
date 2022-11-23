@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.370 - 2022-11-23
+### Fixed:
+- Avalonia - Fix controller insertion crash.
+  - Fixes a crash that occurred when connecting a new controller while the settings window was open on Avalonia.
+
 ## 1.1.369 - 2022-11-21
 ### Fixed:
 - Do not update shader state for DrawTextures.
