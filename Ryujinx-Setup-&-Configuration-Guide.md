@@ -4,7 +4,7 @@ properly dumped recent game cartridge as an untrimmed XCI file to
 install a firmware directly to Ryujinx. It is also possible to install
 firmware from a folder or ZIP file. You may also follow this [firmware dumping guide using Goldleaf](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(hbmenu-&-Goldleaf)).  
 
-If you haven't already downloaded *Ryujinx*, get the latest version
+If you haven't already downloaded Ryujinx, get the latest version
 from: <https://ryujinx.org/download>.  
 Ryujinx checks for updates automatically at startup. You can disable this feature if you wish in Options > Settings . You may also check for updates manually by navigating to Help > Check for Updates.
 
