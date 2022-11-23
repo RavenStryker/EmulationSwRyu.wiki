@@ -129,6 +129,15 @@ In a Pokémon Center, head upstairs and talk to the lady in the middle if you wa
 ![image](https://user-images.githubusercontent.com/79612681/185644561-76326b69-af4a-4b1b-a65d-bb6c94dab504.png)
 ![image](https://user-images.githubusercontent.com/79612681/185644623-7ebbc375-333b-4ea8-8198-5ee6416f9ec7.png)
 
+Pokémon Scarlet and Violet
+==========  
+Press X to bring up the menu, select "Poké Portal" and choose the preferred option. 
+
+![image](https://user-images.githubusercontent.com/79612681/203631868-3a7edde9-c089-4118-846a-7d2da179fde7.png)
+![image](https://user-images.githubusercontent.com/79612681/203632109-0dc6544e-dadb-46ce-8a54-36c8f10f674a.png)
+"Surprise Trade", "Battle Stadium" and "Mystery Gift" **will not work** due to requiring Nintendo Switch Online connections.
+
+
 Pokémon Sword and Shield
 ==========  
 Press `Y` to bring up the comms menu and pick an option.
