@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.373 - 2022-11-23
+### Fixed:
+- ava: Fix JsonSerializer warnings.
+  - Fixes some warnings in the Avalonia project. No changes to emulator functionality.
+
 ## 1.1.372 - 2022-11-23
 ### Fixed:
 - Update to LibHac 0.17.0.
