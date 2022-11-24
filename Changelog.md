@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.383 - 2022-11-24
+### Fixed:
+- chore: Update Ryujinx.SDL2-CS to 2.24.2.
+  - May improve controller compatibility or sound issues in some games.
+
 ## 1.1.382 - 2022-11-24
 ### Fixed:
 - GPU: Don't trigger uploads for redundant buffer updates.
