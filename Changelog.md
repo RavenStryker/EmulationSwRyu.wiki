@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.384 - 2022-11-24
+### Fixed:
+- nuget: bump SharpZipLib from 1.3.3 to 1.4.1.
+  - Updates the SharpZipLib package version. No changes to emulator functionality.
+
 ## 1.1.383 - 2022-11-24
 ### Fixed:
 - chore: Update Ryujinx.SDL2-CS to 2.24.2.
