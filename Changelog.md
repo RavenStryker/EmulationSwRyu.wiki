@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.389 - 2022-11-25
+### Fixed:
+- Avalonia: Fix invisible Vulkan window on Linux.
+  - Fixes the Avalonia rendering window being invisible when using Vulkan on Linux.
+
 ## 1.1.388 - 2022-11-25
 ### Fixed:
 - ava: Refactor Title Update Manager window.
