@@ -10,6 +10,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - chore: Update Ryujinx.SDL2-CS to 2.24.2.
   - May improve controller compatibility or sound issues in some games.
+    - Controllers may need to be rebind after update.
 
 ## 1.1.382 - 2022-11-24
 ### Fixed:
