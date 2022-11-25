@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.388 - 2022-11-25
+### Fixed:
+- ava: Refactor Title Update Manager window.
+  - The Title Update Manager on Avalonia is now redone to be consistent with the changes in 1.1.385.
+  - Fixes an issue where trying to scroll with a mouse wheel would expand the window instead, this time for real.
+
 ## 1.1.387 - 2022-11-25
 ### Fixed:
 - Fix CB0 alignment with addresses used for 8/16-bit LDG/STG.
