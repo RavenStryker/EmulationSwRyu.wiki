@@ -146,8 +146,6 @@ Press `Y` to bring up the comms menu and pick an option.
 
 Pokémon Legends: Arceus
 ==========  
-**This game will not boot if "Expand DRAM to 6GB" is enabled.**
-
 In the village, next to the Galaxy building, talk to Simona, select "I want to trade Pokémon", and then "Someone nearby".
 
 ![image](https://user-images.githubusercontent.com/79612681/185646569-3af4e17c-309e-4ba2-aa14-23367712307b.png)
