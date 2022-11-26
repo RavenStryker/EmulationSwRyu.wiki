@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.390 - 2022-11-26
+### Fixed:
+- Avalonia: Fix OpenGL crashing on Linux.
+  - Fixes a regression from 1.1.389 that caused Avalonia to crash on Linux when using OpenGL.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.389 - 2022-11-25
 ### Fixed:
 - Avalonia: Fix invisible Vulkan window on Linux.
@@ -30,10 +39,6 @@ All updates to the Ryujinx official master build will be documented in this file
   - The game list will now wait 1 second after a keyword is typed to search for a game. Previously it would refresh on each keystroke, taking too long to load on big lists.
   - Updates are now selected automatically when added to the Title Update Manager.
   - After deleting a game directory in settings, the next one will be automatically selected.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.384 - 2022-11-24
 ### Fixed:
