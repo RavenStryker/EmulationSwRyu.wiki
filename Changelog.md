@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.392 - 2022-11-27
+### Fixed:
+- bsd: Fix eventfd broken logic.
+  - Required for Pokémon Legends Arceus 1.1.1 to boot with Guest Internet Access enabled, though more changes are necessary for this.
+
 ## 1.1.391 - 2022-11-27
 ### Fixed:
 - HLE: fix small issue in IPsmSession.
