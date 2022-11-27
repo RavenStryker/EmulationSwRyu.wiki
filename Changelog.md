@@ -1,14 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.390 - 2022-11-26
+## 1.1.391 - 2022-11-27
 ### Fixed:
-- Avalonia: Fix OpenGL crashing on Linux.
-  - Fixes a regression from 1.1.389 that caused Avalonia to crash on Linux when using OpenGL.
+- HLE: fix small issue in IPsmSession.
+  - Fixes small logic error in the Psm service. No known changes in games.
 
 <details open>
 <summary>Older releases</summary>
 <br>
+
+## 1.1.390 - 2022-11-26
+### Fixed:
+- Avalonia: Fix OpenGL crashing on Linux.
+  - Fixes a regression from 1.1.389 that caused Avalonia to crash on Linux when using OpenGL.
 
 ## 1.1.389 - 2022-11-25
 ### Fixed:
