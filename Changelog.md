@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.395 - 2022-11-28
 ### Fixed:
 - GPU: Always draw polygon topology as triangle fan.
-  - Fixes the stats chart in Pokémon Scarlet/Violet on Vulkan and on certain OpenGL drivers that don't support GL_POLYGON in compatibility mode.
+  - Fixes the stats chart in Pokémon Legends Arceus and Pokémon Scarlet/Violet on Vulkan and on certain OpenGL drivers that don't support GL_POLYGON in compatibility mode.
 
 ## 1.1.394 - 2022-11-28
 ### Fixed:
