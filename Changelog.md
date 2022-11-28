@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.393 - 2022-11-27
+### Fixed:
+- sfdnsres: Fix deserializer of AddrInfoSerialized when addresses are empty.
+  - Allows the Homebrew App Store to boot.
+
 ## 1.1.392 - 2022-11-27
 ### Fixed:
 - bsd: Fix eventfd broken logic.
