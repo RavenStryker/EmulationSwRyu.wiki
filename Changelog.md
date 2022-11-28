@@ -5,6 +5,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - amadeus: Fixes and initial 15.0.0 support.
   - Fixes crashes in Ninja Gaiden Sigma 2, Ninja Gaiden 3: Razor's Edge and Paper Mario: The Origami King.
+  - Fixes broken audio in Crash Team Racing Nitro-Fueled.
   - Fix Delay effect wrong variable usage for matrix transform on Stereo, Quadraphonic and Surround codepaths.
   - Update Delay effect Surround matrix to support REV11 optimization.
   - Change voice drop logic to use 32 bits integer to be closer to real firmware. Might fix voice drop issues on some games.
