@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.396 - 2022-11-29
+### Fixed:
+- Avalonia: Update FluientAvalonia
+  - Make dialogs work on Linux with Avalonia making it usable on it again.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.395 - 2022-11-28
 ### Fixed:
 - GPU: Always draw polygon topology as triangle fan.
@@ -16,10 +25,6 @@ All updates to the Ryujinx official master build will be documented in this file
   - Change voice drop logic to use 32 bits integer to be closer to real firmware. Might fix voice drop issues on some games.
   - Add voice drop parameter support that was introduced in 15.0.0.
   - Accurately stub ExecuteAudioRendererRendering.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.393 - 2022-11-27
 ### Fixed:
