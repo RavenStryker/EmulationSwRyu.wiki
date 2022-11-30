@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.403 - 2022-11-30
+### Fixed:
+- Avalonia: Clean up leftover RenderTimer & Fix minimum and initial window size.
+  - Black bars will no longer show on the default window size on Avalonia.
+  - Framerate on the Avalonia UI is no longer limited (does not affect games). 
+
 ## 1.1.402 - 2022-11-30
 ### Fixed:
 - nuget: bump DiscordRichPresence from 1.0.175 to 1.1.3.18.
