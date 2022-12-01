@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.408 - 2022-12-01
+### Fixed:
+- nuget: bump SixLabors.ImageSharp from 1.0.4 to 2.1.3.
+  - Updates SixLabors.ImageSharp dependencies. No changes to emulator functionality.
+
 ## 1.1.407 - 2022-12-01
 ### Fixed:
 - chore: Update Silk.NET to 2.16.0.
