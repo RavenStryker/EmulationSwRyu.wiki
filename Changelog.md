@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.404 - 2022-12-01
+### Fixed:
+- infra: Add distribution files for macOS.
+  - Upstreams macOS packing and distribution files.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.403 - 2022-11-30
 ### Fixed:
 - Avalonia: Clean up leftover RenderTimer & Fix minimum and initial window size.
@@ -21,10 +30,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Ensure that vertex attribute buffer index is valid on GPU.
   - Fixes some crashes on Vulkan on Intel and AMD graphics cards. It's currently unknown which games are affected.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.399 - 2022-11-29
 ### Fixed:
