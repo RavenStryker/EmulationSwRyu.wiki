@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.415 - 2022-12-02
 ### Fixed:
 - Fix using in Ava.
-  - Fixes an oversight in the Avalonia code.
+  - Fixes an oversight in the Avalonia code that caused 1.1.414 not to compile.
 
 ## 1.1.414 - 2022-12-02
 ### Fixed:
