@@ -1,7 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.408 - 2022-12-01
+## 1.1.409 - 2022-12-01
+### Fixed:
+- Revert "nuget: bump SixLabors.ImageSharp from 1.0.4 to 2.1.3 (#3976)".
+  - Reverts the previous change.
+
+## 1.1.408 - 2022-12-01 ⚠️ This build has been removed.
 ### Fixed:
 - nuget: bump SixLabors.ImageSharp from 1.0.4 to 2.1.3.
   - Updates SixLabors.ImageSharp dependencies. No changes to emulator functionality.
