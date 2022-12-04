@@ -14,12 +14,12 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.419 - 2022-12-04
 ### Fixed:
 - GPU: Use lazy checks for specialization state.
-  - Improves performance slightly in Super Mario Odyssey.
+  - Improves performance slightly in Super Mario Odyssey and possibly other games.
 
 ## 1.1.418 - 2022-12-04
 ### Fixed:
 - GPU: Swap bindings array instead of copying.
-  - Improves performance slightly in Super Mario Odyssey.
+  - Improves performance slightly in Super Mario Odyssey and possibly other games.
 
 ## 1.1.417 - 2022-12-03
 ### Fixed:
