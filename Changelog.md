@@ -1,10 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.423 - 2022-12-04
+### Added:
+- Add InfoType.MesosphereCurrentProcess.
+  - Allows exefs replacement mods and homebrew to easily get their own process handle for use with certain SVCs, such as MapProcessMemory.
+
 ## 1.1.422 - 2022-12-04
 ### Fixed:
 - ui: Disallow checking for updates while emulation active.
-  - The autoupdater will no longer appear while a game is running.
+  - Disables "check for updates" option while a game is running.
 
 ## 1.1.421 - 2022-12-04
 ### Fixed:
