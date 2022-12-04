@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.422 - 2022-12-04
+### Fixed:
+- ui: Disallow checking for updates while emulation active.
+  - The autoupdater will no longer appear while a game is running.
+
 ## 1.1.421 - 2022-12-04
 ### Fixed:
 - Allow SNorm buffer texture formats on Vulkan.
