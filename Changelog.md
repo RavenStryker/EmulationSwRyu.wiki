@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.437 - 2022-12-06
+### Fixed:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.25.0 to 6.25.1.
+  - Updates System.IdentityModel.Tokens.Jwt. No changes to emulator functionality.
+
 ## 1.1.436 - 2022-12-06
 ### Fixed:
 - ava: Cleanup Input classes.
