@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.440 - 2022-12-06
+### Fixed:
+- Shader: Add fallback for LDG from "ube" buffer ranges.
+  - Fixes grass particles in the wind in The Legend of Zelda: Breath of the Wild. May fix similar issues in other games.
+
 ## 1.1.439 - 2022-12-06
 ### Fixed:
 - UI: Add Metal surface creation for MoltenVK.
