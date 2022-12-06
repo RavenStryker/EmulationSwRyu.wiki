@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.439 - 2022-12-06
+### Fixed:
+- UI: Add Metal surface creation for MoltenVK.
+  - Required for basic graphics rendering on macOS.
+
 ## 1.1.438 - 2022-12-06
 ### Fixed:
 - nuget: bump XamlNameReferenceGenerator from 1.4.2 to 1.5.1.
