@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.436 - 2022-12-06
+### Fixed:
+- ava: Cleanup Input classes.
+  - Code cleanup. No changes to emulator functionality.
+
 ## 1.1.435 - 2022-12-06
 ### Added:
 - amadeus: Add missing compressor effect from REV11.
