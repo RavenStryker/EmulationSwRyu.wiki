@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.433 - 2022-12-05
+### Fixed:
+- Change default Vsync toggle hotkey to F1 instead of Tab.
+  - The default "toggle Vsync" (uncap/cap framerate) hotkey is now F1 and not Tab. Should help with users accidentally turning it off when alt-tabbing.
+
 ## 1.1.432 - 2022-12-05
 ### Fixed:
 - nuget: bump Microsoft.CodeAnalysis.CSharp from 4.2.0 to 4.4.0.
