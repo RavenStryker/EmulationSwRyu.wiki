@@ -1,7 +1,7 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.435 - 2022-12-05
+## 1.1.435 - 2022-12-06
 ### Added:
 - amadeus: Add missing compressor effect from REV11.
   - No games are known to use this effect for now.
