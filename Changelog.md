@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.434 - 2022-12-05
+### Fixed:
+- Fix storage buffer access when match fails.
+  - Fixes a regression from 1.1.430 that caused scanlines on save file icons and occasional black textures in Xenoblade Chronicles Definitive Edition.
+
 ## 1.1.433 - 2022-12-05
 ### Fixed:
 - Change default Vsync toggle hotkey to F1 instead of Tab.
