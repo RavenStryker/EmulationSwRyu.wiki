@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.432 - 2022-12-05
+### Fixed:
+- nuget: bump Microsoft.CodeAnalysis.CSharp from 4.2.0 to 4.4.0.
+  - Updates Microsoft.CodeAnalysis.CSharp. No changes to emulator functionality.
+
 ## 1.1.431 - 2022-12-05
 ### Fixed:
 - Fix Sorting Regression.
