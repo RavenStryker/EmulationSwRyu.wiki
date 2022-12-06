@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.431 - 2022-12-05
+### Fixed:
+- Fix Sorting Regression.
+  - Fixes a regression introduced in 1.1.428 that caused the games list to disappear.
+
 ## 1.1.430 - 2022-12-05
 ### Fixed:
 - Fix shaders with global memory access from unknown locations.
