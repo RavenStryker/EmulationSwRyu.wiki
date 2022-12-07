@@ -6,6 +6,7 @@
 ### Windows (Avalonia UI): https://www.patreon.com/file?h=74910544&i=12353058
 ### Linux: https://www.patreon.com/file?h=74910544&i=12353055
 ### Linux (Avalonia UI): https://www.patreon.com/file?h=74910544&i=12353062
+### macOS (Avalonia UI): https://github.com/Ryujinx/release-channel-macos/releases/download/1.1.0-macos1/Ryujinx-1.1.0-macos1-macos_universal.app.tar.gz
 
 ## Table of Contents
 
