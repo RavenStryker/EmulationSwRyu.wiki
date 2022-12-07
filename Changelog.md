@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.443 - 2022-12-07
+### Fixed:
+- hle: Do not add disabled AoC item to the list.
+  - Fixes an issue that caused Mario Kart 8 Deluxe to not work properly when older DLC was disabled but not removed on the DLC list.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.442 - 2022-12-06
 ### Fixed:
 - macOS: Fix Struct Layout Packing.
@@ -97,10 +106,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - nuget: bump Microsoft.NET.Test.Sdk from 16.8.0 to 17.4.0.
   - Updates Microsoft.NET.Test.Sdk. No changes to emulator functionality.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.423 - 2022-12-04
 ### Added:
