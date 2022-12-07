@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.448 - 2022-12-07
+### Fixed:
+- acc: Stub CheckNetworkServiceAvailabilityAsync.
+  - Allows Hulu to boot.
+
+## 1.1.447 - 2022-12-07
+### Fixed:
+- nuget: bump DynamicData from 7.12.8 to 7.12.11.
+  - Updates DynamicData. No changes to emulator functionality.
+
 ## 1.1.446 - 2022-12-07
 ### Fixed:
 - nuget: bump NUnit from 3.12.0 to 3.13.3.
