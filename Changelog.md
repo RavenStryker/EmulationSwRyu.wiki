@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.445 - 2022-12-07
+### Added:
+- Add Ryujinx license to builds.
+  - Adds Ryujinx license information file to emulator builds.
+
 ## 1.1.444 - 2022-12-07
 ### Fixed:
 - nuget: bump System.Drawing.Common from 6.0.0 to 7.0.0.
