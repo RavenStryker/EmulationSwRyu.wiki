@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.444 - 2022-12-07
+### Fixed:
+- nuget: bump System.Drawing.Common from 6.0.0 to 7.0.0.
+  - Updates System.Drawing.Common. No changes to emulator functionality.
+
 ## 1.1.443 - 2022-12-07
 ### Fixed:
 - hle: Do not add disabled AoC item to the list.
