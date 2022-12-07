@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.441 - 2022-12-06
+### Fixed:
+- gtk: Fixes warnings about obsolete components.
+  - Removes some warnings from the GTK UI.
+
 ## 1.1.440 - 2022-12-06
 ### Fixed:
 - Shader: Add fallback for LDG from "ube" buffer ranges.
