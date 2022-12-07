@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.442 - 2022-12-06
+### Fixed:
+- macOS: Fix Struct Layout Packing.
+  - Fix struct layout packing so more tests can run on macOS.
+
 ## 1.1.441 - 2022-12-06
 ### Fixed:
 - gtk: Fixes warnings about obsolete components.
