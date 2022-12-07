@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.446 - 2022-12-07
+### Fixed:
+- nuget: bump NUnit from 3.12.0 to 3.13.3.
+  - Updates NUnit. No changes to emulator functionality.
+
 ## 1.1.445 - 2022-12-07
 ### Added:
 - Add Ryujinx license to builds.
