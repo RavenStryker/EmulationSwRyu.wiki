@@ -138,7 +138,6 @@ Press `X` to bring up the menu, select "Poké Portal" (available after the first
 ![image](https://user-images.githubusercontent.com/79612681/203632109-0dc6544e-dadb-46ce-8a54-36c8f10f674a.png)
 "Surprise Trade", "Battle Stadium" and "Mystery Gift" **will not work** due to requiring Nintendo Switch Online connections. This also applies to Poké Portal News.
 
-
 Pokémon Sword and Shield
 ==========  
 Press `Y` to bring up the comms menu and pick an option.
@@ -165,6 +164,12 @@ Press `X` to bring up the menu, go to The Shoal and talk to the receptionist.
 ![image](https://user-images.githubusercontent.com/79612681/189258596-e3968ff9-78d4-4753-857f-5207a60bb049.png)
 ![image](https://user-images.githubusercontent.com/79612681/189258828-d30e4a5d-d9dc-4d88-83ec-febcd83c0c2e.png)
 
+Super Mario 3D World
+==========  
+Press `R` on the overworld map and select "Local Wireless Play".
+
+![image](https://user-images.githubusercontent.com/79612681/206545452-920d90ac-fa52-440f-838d-dc8846becd5b.png)
+![image](https://user-images.githubusercontent.com/79612681/206545125-0e6d3264-77f8-4b00-84ae-9def333519c8.png)
 
 
 Super Smash Bros. Ultimate
