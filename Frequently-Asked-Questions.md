@@ -10,6 +10,10 @@ If you don't have a Switch you can only run homebrew applications.
   We do not support piracy. It is forbidden to request copyrighted content (Firmware/Games/Keys/Shaders) here or on the Ryujinx Discord.<br>
 You can download games here: <a href="https://www.nintendo.com/store/games/nintendo-switch-games/" target="_blank">Nintendo eShop</a> and dump them.
 
+  <summary><h3>💾 How can I dump games?</h3></summary>
+  A hacked Nintendo Switch is needed to dump games, which you can learn how to do here: <a href="https://nh-server.github.io/switch-guide/" target="_blank">NH-Server Switch Guide</a>.<br>
+Once you have hacked your Switch, you can dump your games to get an XCI or NSP file with this homebrew: <a href="https://github.com/DarkMatterCore/nxdumptool/releases" target="_blank">NxDumpTool</a>.
+
   <summary><h3>🕹 Does Ryujinx support <i>X game</i>?</h3></summary>
   Some games are untested or the tests are out of date; you can find compatibility reports here: <a href="https://github.com/Ryujinx/Ryujinx-Games-List/issues" target="_blank">Ryujinx-Games-List</a><br>
 If you wish to contribute you can open a new issue if the game has never been added, or you can add a comment on the game's issue for it to be merged into the top post.
@@ -51,10 +55,6 @@ Then we can make sure you aren't conflicting with another dev's plans, and so we
 Once you've done that, make sure that any external application that could affect the rendering is disabled.<br>
 This includes things like "GShade".<br>
 Additionally, be sure your GPU driver settings are set to defaults for Ryujinx.
-
-  <summary><h3>💾 How can I dump games?</h3></summary>
-  A hacked Nintendo Switch is needed to dump games, which you can learn how to do here: <a href="https://nh-server.github.io/switch-guide/" target="_blank">NH-Server Switch Guide</a>.<br>
-Once you have hacked your Switch, you can dump your games to get an XCI or NSP file with this homebrew: <a href="https://github.com/DarkMatterCore/nxdumptool/releases" target="_blank">NxDumpTool</a>.
 
   <summary><h3>📦 Can I extract data from a game using Ryujinx?</h3></summary>
   Once you have set a games folder and your Switch keys properly, just right click on a game to extract the chosen section to a folder.
