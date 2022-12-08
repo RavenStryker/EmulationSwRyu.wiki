@@ -1,6 +1,6 @@
 ## I want a good distro with max performance too, which one should I go with?
 
-`Arch Linux` definitely. If you are experienced install it via the wiki/terminal way, if not, don’t worry you can use a Live CD with an installer like https://sourceforge.net/projects/blue-arch-installer/
+`Arch Linux` definitely. If you are experienced, install it via the wiki/terminal; if not, don’t worry, you can use a Live CD with an installer like https://sourceforge.net/projects/blue-arch-installer/
 
 ## Which desktop environment should I choose?
 
