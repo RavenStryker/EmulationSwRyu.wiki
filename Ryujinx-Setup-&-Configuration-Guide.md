@@ -2,7 +2,7 @@ This article assumes you have already [hacked your Nintendo Switch](https://nh-s
 (prod.keys) and firmware file(s). This guide illustrates using a
 properly dumped recent game cartridge as an untrimmed XCI file to
 install a firmware directly to Ryujinx. It is also possible to install
-firmware from a folder or ZIP file. You may also follow this [firmware dumping guide using Goldleaf](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(hbmenu-&-Goldleaf)).  
+firmware from a folder or ZIP file. You may also follow this [firmware dumping guide](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(hbmenu-&-Goldleaf)).  
 
 If you haven't already downloaded Ryujinx, get the latest version
 from: <https://ryujinx.org/download>.  
