@@ -1,6 +1,17 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.1.453 - 2022-12-09
+### Fixed:
+- ava: Restyle the Status Bar.
+  - Some tweaks to the Avalonia status bar where performed (fonts and margin adjustments)
+  - Game selector height was increased.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.452 - 2022-12-09
 ### Fixed:
 - nuget: bump CommandLineParser from 2.8.0 to 2.9.1.
@@ -12,10 +23,6 @@ All updates to the Ryujinx official master build will be documented in this file
   - Fixes text rendering in Just Dance 2023, The Stanley Parable: Ultra Deluxe, and possibly other games.
   - Fixes transparency issues in Two Point Campus.
   - Fixes layering issues in OlliOlli World. 
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.450 - 2022-12-08
 ### Fixed:
