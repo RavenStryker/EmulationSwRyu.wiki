@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.455 - 2022-12-09
+### Fixed:
+- Add concurrency restriction on release workflows.
+  - Allows merging multiple pull requests without needing to wait for them to build. 
+
 ## 1.1.454 - 2022-12-09
 ### Fixed:
 - misc: Update Ryujinx.Graphics.Nvdec.Dependencies to 5.0.1-build12
