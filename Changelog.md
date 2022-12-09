@@ -1,16 +1,20 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.454 - 2022-12-09
+### Fixed:
+- misc: Update Ryujinx.Graphics.Nvdec.Dependencies to 5.0.1-build12
+  - Updates ffmpeg dependencies to support Linux x64 and macOS.
+
+<details open>
+<summary>Older releases</summary>
+<br>
 
 ## 1.1.453 - 2022-12-09
 ### Fixed:
 - ava: Restyle the Status Bar.
   - Some tweaks to the Avalonia status bar where performed (fonts and margin adjustments)
   - Game selector height was increased.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.452 - 2022-12-09
 ### Fixed:
