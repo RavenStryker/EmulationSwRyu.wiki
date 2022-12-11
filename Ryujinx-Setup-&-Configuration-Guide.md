@@ -124,7 +124,7 @@ Initial Setup - Placement of prod.keys
     *Open Ryujinx* *Folder*.\
     ![image](https://user-images.githubusercontent.com/62343878/86277744-7b83a380-bb94-11ea-96c3-83acfbd9b534.png)
 
-5.  Navigate down into the system subfolder and copy your prod.keys file
+5.  Navigate down into the system subfolder and paste your prod.keys file
     here. The file/folder structure should look like this (JohnDoe
     substituted for your username):\
     ![image](https://user-images.githubusercontent.com/62343878/86277827-9d7d2600-bb94-11ea-9900-b5351364fd14.png)
