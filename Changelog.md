@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.461 - 2022-12-10
+### Fixed:
+- audio: Rewrite SoundIo bindings.
+  - Code cleanup. No changes to emulator functionality.
+
 ## 1.1.460 - 2022-12-10
 ### Fixed:
 - Fix Lambda Explicit Type Specification Warnings.
