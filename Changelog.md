@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+
+## 1.1.468 - 2022-12-12
+### Added:
+- Bsd: Add support for dns_mitm.
+  - Allows for simple DNS redirection, which is used by some mods.
+
 ## 1.1.467 - 2022-12-12
 ### Fixed:
 - misc: Update to Ryujinx.Graphics.Nvdec.Dependencies 5.0.1-build13.
