@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.470 - 2022-12-14
+### Fixed:
+- Remove Half Conversion.
+  - Code improvement. No known changes in games.
+
 ## 1.1.469 - 2022-12-14
 ### Fixed:
 - Vulkan: enable VK_EXT_custom_border_color features.
