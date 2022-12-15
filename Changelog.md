@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.469 - 2022-12-14
+### Fixed:
+- Vulkan: enable VK_EXT_custom_border_color features.
+  - Only create a custom border color if the feature is supported and enabled.
+  - Fixes Vulkan crashes in Super Smash Bros. Ultimate, Xenoblade Chronicles 2 and other titles when using RADV on Linux.
 
 ## 1.1.468 - 2022-12-12
 ### Added:
