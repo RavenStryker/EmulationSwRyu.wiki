@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.475 - 2022-12-16
+### Fixed:
+- Implement another non-indexed draw method on GPU.
+  - Fixes rendering in Ikaruga.
+
 ## 1.1.474 - 2022-12-16
 ### Fixed:
 - GPU: Fix layered attachment write.
