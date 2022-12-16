@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.474 - 2022-12-16
+### Fixed:
+- GPU: Fix layered attachment write.
+  - Fixes a regression introduced in 1.1.418 that broke the crowd rendering in Mario Strikers: Battle League.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.473 - 2022-12-15
 ### Fixed:
 - Avalonia: Fix invisible swkbd applet on Linux.
@@ -104,10 +113,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - misc: Update Ryujinx.Graphics.Nvdec.Dependencies to 5.0.1-build12
   - Updates ffmpeg dependencies to support Linux x64 and macOS.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.453 - 2022-12-09
 ### Fixed:
