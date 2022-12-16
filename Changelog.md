@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.473 - 2022-12-15
+### Fixed:
+- Avalonia: Fix invisible swkbd applet on Linux.
+  - The software keyboard applet is now visible again on Avalonia on Linux systems.
+
 ## 1.1.472 - 2022-12-15
 ### Fixed:
 - Replace DllImport usage with LibraryImport.
