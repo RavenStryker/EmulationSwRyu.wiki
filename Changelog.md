@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.477 - 2022-12-18
+### Fixed:
+- hle: Fix wrong conversion in UserPresence.ToString.
+  - Fixes the bell sound when entering Time Trials in Mario Kart 8 Deluxe.
+
 ## 1.1.476 - 2022-12-16
 ### Fixed:
 - nuget: bump Microsoft.NET.Test.Sdk from 17.4.0 to 17.4.1.
