@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.484 - 2022-12-21
+### Fixed:
+- hle: Handle GPU profiler and debugger device path correctly.
+  - Fixes log warnings in Doukoku Soshite (慟哭そして…).
+
+## 1.1.483 - 2022-12-21
+### Fixed:
+- Fix DrawArrays vertex buffer size.
+  - Fixes vertex explosions in Sphinx and the Cursed Mummy on OpenGL.
+
 ## 1.1.482 - 2022-12-20
 ### Fixed:
 - ARMeilleure: Hash _data pointer instead of value for Operand.
