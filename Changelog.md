@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.492 - 2022-12-26
+### Fixed:
+- GPU: Add fallback when 16-bit formats are not supported.
+  - On the next macOS release, fixes "ErrorFormatNotSupported" crashes in Ni no Kuni Wrath of the White Witch, Super Kirby Clash, Vroom in the Night Sky and Ys VIII: Lacrimosa of Dana. Only affects Intel Macs.
+
 ## 1.1.491 - 2022-12-26
 ### Fixed:
 - Added Generic Math to BitUtils.
