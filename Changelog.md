@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.499 - 2022-12-29
+### Fixed:
+- Filter hidden game files from the Game List.
+  - On the next macOS release, removes "._" files from the games list.
+
 ## 1.1.498 - 2022-12-29
 ### Fixed:
 - Use vector outputs for texture operations.
