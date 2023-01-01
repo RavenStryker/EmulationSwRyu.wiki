@@ -1,7 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
-## 1.1.501 - 2022-01-01
+## 1.1.502 - 2023-01-01
+### Fixed:
+- chore: Update tests dependencies.
+  - No changes to emulator functionality.
+
+## 1.1.501 - 2023-01-01
 ### Fixed:
 - Fix typo in left joycon SL binding.
   - Left SL button was incorrectly labeled as Right SL button.
