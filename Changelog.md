@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.501 - 2022-01-01
+### Fixed:
+- Fix typo in left joycon SL binding.
+  - Left SL button was incorrectly labeled as Right SL button.
+
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.500 - 2022-12-29
 ### Fixed:
 - Filter hidden game files from the Game List.
@@ -30,10 +39,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.495 - 2022-12-29
 ### Fixed:
 - Fix for not receiving any SDL events on Linux using Headless build.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.494 - 2022-12-28
 ### Fixed:
