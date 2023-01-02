@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.503 - 2023-01-02
+### Fixed:
+- misc: Use official names for NVDEC registers.
+  - No changes to emulator functionality.
+
 ## 1.1.502 - 2023-01-01
 ### Fixed:
 - chore: Update tests dependencies.
