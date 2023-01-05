@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.511 - 2023-01-04
+### Fixed:
+- Misc: Remove duplicated entries and clean locale csproj.
+  - Small code cleanup. No changes in games.
+
 ## 1.1.508-1.1.510 - 2023-01-04
 ### Fixed:
 - Readd Ryujinx.Ui.LocaleGenerator removed in 1.1.506.
