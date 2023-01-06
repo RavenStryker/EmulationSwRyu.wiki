@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.512 - 2023-01-06
+### Fixed:
+- chore: Update Ryujinx.SDL2-CS to 2.26.1.
+  - May improve compatibility with certain controllers.
+
 ## 1.1.511 - 2023-01-04
 ### Fixed:
 - Misc: Remove duplicated entries and clean locale csproj.
