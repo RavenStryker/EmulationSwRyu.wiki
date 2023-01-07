@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.515 - 2023-01-06
+### Fixed:
+- Ava GUI: AboutWindow Refactor.
+  - Redesigns the "About" window on the Avalonia UI.
+
 ## 1.1.514 - 2023-01-06
 ### Fixed:
 - [hipc] Fix 'Unexpected result code Success returned' in Reply().
@@ -9,7 +14,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.513 - 2023-01-06
 ### Fixed:
 - Ava GUI: SettingsWindow Refactor.
-  - Redesigns the settings window on the Avalonia UI.
+  - Refactors the settings window code on the Avalonia UI. No actual changes to the window itself.
 
 ## 1.1.512 - 2023-01-06
 ### Fixed:
