@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.514 - 2023-01-06
+### Fixed:
+- [hipc] Fix 'Unexpected result code Success returned' in Reply().
+  - Fixes a crash when minimizing Ryujinx.Headless.SDL2.
+
 ## 1.1.513 - 2023-01-06
 ### Fixed:
 - Ava GUI: SettingsWindow Refactor.
