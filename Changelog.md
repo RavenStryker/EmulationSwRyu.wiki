@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.522 - 2023-01-08
+### Fixed:
+- Ava GUI: Fix long selection bar broken in #4178 (1.1.520).
+
 ## 1.1.521 - 2023-01-08
 ### Fixed:
 - HIPC: Fix reply possibly also receiving one request.
