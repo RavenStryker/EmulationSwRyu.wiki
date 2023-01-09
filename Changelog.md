@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.526 - 2023-01-09
+### Fixed:
+- headless: Change window icon size to 48x48.
+
 ## 1.1.525 - 2023-01-08
 ### Added:
 - [Headless] Add missing arguments & Fix typos.
