@@ -1,6 +1,13 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.525 - 2023-01-08
+### Added:
+- [Headless] Add missing arguments & Fix typos.
+  - Adds "--macro-hle", "--hide-cursor", "--profile" and "--root-data-dir" to headless build arguments.
+  - Inverts several command line options i.e. EnableInternetAccess is now DisableInternetAccess for the non-default option.
+  - Adds a window icon.
+
 ## 1.1.524 - 2023-01-08
 ### Fixed:
 - ava: Fixes regressions from refactoring. 
