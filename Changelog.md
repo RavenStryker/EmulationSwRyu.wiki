@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.541 - 2023-01-11
+### Fixed:
+- Ava UI: Fixes PerformanceCheck condition.
+  - Fixes "Graphics shader dump path" warning prompt not disabling the setting when the user clicked "Yes" to disable it.
+
 ## 1.1.540 - 2023-01-11
 ### Fixed:
 - Ava GUI: User Profile Manager + Other Fixes.
