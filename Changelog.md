@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.538 - 2023-01-10
+### Fixed:
+- Remove textures from cache on unmap if not mapped and modified. 
+  - Fixes abnormally high VRAM usage in Eiyuden Chronicle: Rising and Witch's Garden.
+
 ## 1.1.537 - 2023-01-10
 ### Fixed:
 - ava: Generate Locale menu automatically.
