@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.539 - 2023-01-10
+### Fixed:
+- Ava: Fixes Update count in heading.
+  - Number of available updates in the title update manager has been corrected.
+
 ## 1.1.538 - 2023-01-10
 ### Fixed:
 - Remove textures from cache on unmap if not mapped and modified. 
