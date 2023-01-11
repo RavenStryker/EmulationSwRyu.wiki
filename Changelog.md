@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.540 - 2023-01-11
+### Fixed:
+- Ava GUI: User Profile Manager + Other Fixes.
+  - Redesigns the user profiles manager on Avalonia and cleans up its code.
+
 ## 1.1.539 - 2023-01-10
 ### Fixed:
 - Ava: Fixes Update count in heading.
