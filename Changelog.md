@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.537 - 2023-01-10
+### Fixed:
+- ava: Generate Locale menu automatically.
+  - Generates Avalonia UI language selection menu automatically in order to make adding new languages easier. 
+
 ## 1.1.536 - 2023-01-10
 ### Added:
 - Implement JIT ARM64 backend.
