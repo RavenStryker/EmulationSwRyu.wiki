@@ -1,6 +1,19 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.547 - 2023-01-12
+### Fixed:
+- Ava UI: Various Fixes.
+  - Fixes an error from 1.1.540 that could occur when switching profiles and clicking "Manage saves".
+  - Save manager file sizes will be displayed in KB and GB when needed.
+  - Other minor adjustments.
+
+## 1.1.546 - 2023-01-12
+### Fixed:
+- Ava UI: Settings Adjustments.
+  - Fixes log settings ordering.
+  - Other minor adjustments.
+
 ## 1.1.545 - 2023-01-12
 ### Added:
 - PTC: Check process architecture.
