@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.548 - 2023-01-12
+### Fixed:
+- Ava UI: Reorder settings of Resolution Scaler.
+  - "Custom" is now at the bottom of the list.
+
 ## 1.1.547 - 2023-01-12
 ### Fixed:
 - Ava UI: Various Fixes.
