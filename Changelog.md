@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.557 - 2023-01-14
+### Fixed:
+- Ava UI: Fixes "Hide Cursor on Idle" for Windows.
+  - Fixes an issue with the cursor not being hidden properly on the Avalonia UI.
+
 ## 1.1.556 - 2023-01-14
 ### Fixed:
 - Change GetPageSize to use Environment.SystemPageSize.
