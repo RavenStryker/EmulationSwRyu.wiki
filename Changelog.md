@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.561 - 2023-01-15
+### Fixed:
+- Specify image view usage flags on Vulkan.
+  - Fixes black screen on Nvidia in games using multisample sRGB textures, such as Pinball FX3 and Sphinx and the Cursed Mummy.
+
 ## 1.1.560 - 2023-01-15
 ### Fixed:
 - Implement missing service calls in pm.
