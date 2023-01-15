@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.559 - 2023-01-15
+### Fixed:
+- Ava UI: TitleUpdateWindow Refactor.
+  - Redesigns the Avalonia title update manager and cleans up its code.
+
 ## 1.1.558 - 2023-01-15
 ### Fixed:
 - Audren: Implement polyphase upsampler.
