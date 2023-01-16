@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.565 - 2023-01-15
+### Fixed:
+- Ava: Fix Linux Vulkan renderer regression.
+  - Fixes a regression from 1.1.563 that caused Vulkan to crash on Linux when using Avalonia.
+
 ## 1.1.564 - 2023-01-15
 ### Fixed:
 - UI: Fixes GTK sorting regression of #4294.
