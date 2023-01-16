@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.562 - 2023-01-15
 ### Fixed:
 - UI: Fix applications times.
-  - Makes playtimes easier to read.
+  - Makes play times easier to read.
 
 ## 1.1.561 - 2023-01-15
 ### Fixed:
