@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.563 - 2023-01-15
+### Fixed:
+- Ava UI: Renderer refactoring.
+  - Refactor and cleanup everything related with Renderer hosting. Should not affect rendering behaviour.
+
 ## 1.1.562 - 2023-01-15
 ### Fixed:
 - UI: Fix applications times.
