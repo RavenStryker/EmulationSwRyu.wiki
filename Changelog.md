@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.564 - 2023-01-15
+### Fixed:
+- UI: Fixes GTK sorting regression of #4294.
+  - Fixes a regression from 1.1.562 that caused crashing on the GTK UI.
+
 ## 1.1.563 - 2023-01-15
 ### Fixed:
 - Ava UI: Renderer refactoring.
