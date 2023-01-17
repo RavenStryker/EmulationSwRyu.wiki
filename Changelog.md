@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.567 - 2023-01-16
+### Fixed:
+- Ava UI: Readd some infos to the GameList.
+  - Adds missing title ID and file extension information to the games list on the Avalonia UI.
+
+## 1.1.566 - 2023-01-16
+### Fixed:
+- Add short duration texture cache.
+  - Improves performance in Fire Emblem: Three Houses and Hyrule Warriors: Age of Calamity.
+
 ## 1.1.565 - 2023-01-15
 ### Fixed:
 - Ava: Fix Linux Vulkan renderer regression.
