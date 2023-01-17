@@ -20,7 +20,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.566 - 2023-01-16
 ### Fixed:
 - Add short duration texture cache.
-  - Improves performance in Fire Emblem: Three Houses and Hyrule Warriors: Age of Calamity.
+  - Improves performance in Fire Emblem: Three Houses and Hyrule Warriors: Age of Calamity, and possibly other Warriors/Musou games.
 
 ## 1.1.565 - 2023-01-15
 ### Fixed:
