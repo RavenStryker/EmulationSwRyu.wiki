@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.568 - 2023-01-16
+### Fixed:
+- Implement support for page sizes > 4KB.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+  - Games can now run without Rosetta on Apple Silicon using a master macOS build.
+
 ## 1.1.567 - 2023-01-16
 ### Fixed:
 - Ava UI: Readd some infos to the GameList.
