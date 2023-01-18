@@ -719,6 +719,9 @@ The command prompt window will become the console window when Ryujinx launches.
 
    ![image](https://user-images.githubusercontent.com/62343878/91670585-315b6780-eadc-11ea-8534-244a46eb1536.png)
 
+Note: On MacOS, the command would be as follows, without the quotes:
+"/Applications/Ryujinx.app/Contents/MacOS/Ryujinx -r /path/to/custom/ryujinx/folder"
+
 You can now use this shortcut any time you want to launch Ryujinx in portable mode!
 
 Launch in Fullscreen
