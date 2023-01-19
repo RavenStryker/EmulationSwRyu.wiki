@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.574 - 2023-01-18
+### Fixed:
+- Vulkan: Explicitly enable precise occlusion queries.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+  - Fixes ink collision in Splatoon 2 and Splatoon 3 on MoltenVK.
+
 ## 1.1.573 - 2023-01-18
 ### Fixed:
 - NativeSignalHandler: Fix write flag.
