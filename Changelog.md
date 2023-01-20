@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.576 - 2023-01-20
+### Fixed:
+- Ava UI: Fixes and cleanup Updater.
+  - Denying an emulator update after startup will no longer disable the option to check for updates on Avalonia.
+
 ## 1.1.575 - 2023-01-19
 ### Fixed:
 - Vulkan: Destroy old swapchain on swapchain recreation.
