@@ -1,6 +1,16 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.578 - 2023-01-20
+### Added:
+- Ava UI: Add Control+Cmd+F HotKey for Mac OS.
+  - Adds additional hotkey to toggle full screen by pressing ^+⌘+F on macOS.
+
+## 1.1.577 - 2023-01-20
+### Added:
+- Implement PCM24 output.
+  - Allows audio devices that do not support PCM16, PCM32 or float output to have PCM24 and PCM8 as possible output options.
+
 ## 1.1.576 - 2023-01-20
 ### Fixed:
 - Ava UI: Fixes and cleanup Updater.
