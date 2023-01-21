@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.583 - 2023-01-21
 ### Fixed:
-- Implement CSET and CSEPT shader instructions.
+- Implement CSET and CSETP shader instructions.
   - Fixes low detail texture bug in Persona 4 Golden.
 
 ## 1.1.582 - 2023-01-21
