@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.582 - 2023-01-21
+### Fixed:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.25.1 to 6.26.0.
+  - Updates System.IdentityModel.Tokens.Jwt. No changes to emulator functionality.
+
 ## 1.1.581 - 2023-01-20
 ### Added:
 - Ava UI: Add Notifications and Cleanup.
