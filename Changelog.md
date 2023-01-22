@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.589 - 2023-01-22
+### Fixed:
+- AvaloniaKeyboardDriver: Swallow TextInput events to avoid bell on macOS.
+  - Prevents macOS from spamming the bell sound when playing with a keyboard.  
+
 ## 1.1.588 - 2023-01-21
 ### Fixed:
 - Allow setting texture data from 1x to fix some textures resetting randomly.
