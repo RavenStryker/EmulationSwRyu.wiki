@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.588 - 2023-01-21
+### Fixed:
+- Allow setting texture data from 1x to fix some textures resetting randomly.
+  - Fixes resolution scaling in Cruis'n Blast, Deltarune, Fire Emblem Engage, Monopoly Madness, My Hero One's Justice 2, Pokémon Brilliant Diamond/Shining Pearl, Pokémon Mystery Dungeon: Rescue Team DX, Rune Factory 5, The Stanley Parable: Ultra Deluxe and possibly other games. 
+
 ## 1.1.587 - 2023-01-21
 ### Fixed:
 - Ava UI: Various Fixes. 
