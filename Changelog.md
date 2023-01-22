@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.592 - 2023-01-22
+### Added:
+- Add option to register file types.
+  - Under tools > manage file types, added options to associate or disassociate Nintendo Switch file extensions with Ryujinx, so that when an nsp or xci file is double-clicked, it opens that game on Ryujinx. Note that this feature doesn't currently work.
+
 ## 1.1.591 - 2023-01-22
 ### Fixed:
 - Handle parsing of corrupt Config.json and prevent crash on launch.
