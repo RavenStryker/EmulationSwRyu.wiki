@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.591 - 2023-01-22
+### Fixed:
+- Handle parsing of corrupt Config.json and prevent crash on launch.
+  - Fixes a crash on boot that could occur if the config.json file was corrupted or invalid.
+
 ## 1.1.590 - 2023-01-22
 ### Fixed:
 - Arm64: Simplify TryEncodeBitMask and use for constants.
