@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.593 - 2023-01-23
+### Fixed:
+- SPIR-V: Change BitfieldExtract and BitfieldInsert for SPIRV-Cross.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+
 ## 1.1.592 - 2023-01-22
 ### Added:
 - Add option to register file types.
