@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.597 - 2023-01-29
+### Added:
+- Initial Apple Hypervisor based CPU emulation.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+  - Allows games to run ARM code natively on Apple Silicon using the Apple Hypervisor framework. Greatly improves performance on Apple Silicon. 
+
 ## 1.1.596 - 2023-01-26
 ### Fixed:
 - Relax Vulkan requirements.
