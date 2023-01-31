@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.598 - 2023-01-30
+### Fixed:
+- nuget: bump SharpZipLib from 1.4.1 to 1.4.2.
+  - Updates the SharpZipLib package version. No changes to emulator functionality.
+
 ## 1.1.597 - 2023-01-29
 ### Added:
 - Initial Apple Hypervisor based CPU emulation.
