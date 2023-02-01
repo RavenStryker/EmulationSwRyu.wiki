@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.599 - 2023-02-01
+### Fixed:
+- Implement Account LoadOpenContext.
+  - Fixes some multi-game collections that would crash after launching one of the games, such as Prinny Presents NIS Classics Volume 1: Phantom Brave: The Hermuda Triangle Remastered / Soul Nomad & the World Eaters.
+
 ## 1.1.598 - 2023-01-30
 ### Fixed:
 - nuget: bump SharpZipLib from 1.4.1 to 1.4.2.
