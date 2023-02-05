@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.600 - 2023-02-05
+### Fixed:
+- Insert bitcast for assignment of fragment integer outputs on GLSL.
+  - Fixes a regression from 1.1.549 that broke rendering on OpenGL in several games, including Kirby and the Forgotten Land and Luigi's Mansion 3.
+
 ## 1.1.599 - 2023-02-01
 ### Fixed:
 - Implement Account LoadOpenContext.
