@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.614 - 2023-02-08
+### Fixed:
+- Fix SPIR-V when all inputs/outputs are indexed.
+  - Fixes a crash in Metroid Prime Remastered on Vulkan.
+
 ## 1.1.613 - 2023-02-08
 ### Fixed:
 - ObjectiveC Helper Class.
