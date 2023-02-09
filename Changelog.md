@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.612 - 2023-02-08
+### Added:
+- Log shader compile errors with Warning level.
+  - Shows OpenGL shader compilation errors as Warning log messages in the logging console. No changes in games.
+
 ## 1.1.611 - 2023-02-08
 ### Fixed:
 - Replace unicorn bindings with Nuget package.
