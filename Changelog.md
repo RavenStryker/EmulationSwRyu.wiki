@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.610 - 2023-02-08
+### Fixed:
+- Vulkan: Flush command buffers for queries less aggressively.
+  - Improves Vulkan performance in Xenoblade Chronicles 2.
+
 ## 1.1.609 - 2023-02-08
 ### Fixed:
 - nuget: bump System.IdentityModel.Tokens.Jwt from 6.26.0 to 6.26.1.
