@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.613 - 2023-02-08
+### Fixed:
+- ObjectiveC Helper Class.
+  - Avalonia code cleanup. No changes to the UI functionality itself.
+
 ## 1.1.612 - 2023-02-08
 ### Added:
 - Log shader compile errors with Warning level.
