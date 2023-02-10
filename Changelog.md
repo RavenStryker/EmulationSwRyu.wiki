@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.615 - 2023-02-10
+### Fixed:
+- Allow partially mapped textures with unmapped start.
+  - Fixes broken lighting and fog in Metroid Prime Remastered.
+
 ## 1.1.614 - 2023-02-08
 ### Fixed:
 - Fix SPIR-V when all inputs/outputs are indexed.
