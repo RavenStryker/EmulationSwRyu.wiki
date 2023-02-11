@@ -1,12 +1,12 @@
 # Multiplayer: Local Play/Local Wireless Guide
 
 ## Ryujinx offers multiplayer support over the internet via LDN/Local Wireless emulation in a special preview build. As of LDN 3.0, Ryujinx now supports LDN connectivity with CFW Nintendo Switch consoles via ldn_mitm. Furthermore, all versions of Ryujinx now feature LAN Mode connectivity with Switch consoles on games with LAN functionality!
-## Download LDN 3.0.2 here!
-### Windows: https://www.patreon.com/file?h=74910544&i=13077873
-### Windows (Avalonia UI): https://www.patreon.com/file?h=74910544&i=13077870
-### Linux: https://www.patreon.com/file?h=74910544&i=13077867
-### Linux (Avalonia UI): https://www.patreon.com/file?h=74910544&i=13077874
-### macOS (3.0.1, Avalonia UI): https://github.com/Ryujinx/release-channel-macos/releases/download/1.1.0-macos1/Ryujinx-1.1.0-macos1-macos_universal.app.tar.gz
+## Download LDN 3.0.1 here!
+### Windows: https://www.patreon.com/file?h=74910544&i=13082935
+### Windows (Avalonia UI): https://www.patreon.com/file?h=74910544&i=13082932
+### Linux: https://www.patreon.com/file?h=74910544&i=13082930
+### Linux (Avalonia UI): https://www.patreon.com/file?h=74910544&i=13082931
+### macOS (Avalonia UI): https://github.com/Ryujinx/release-channel-macos/releases/download/1.1.0-macos1/Ryujinx-1.1.0-macos1-macos_universal.app.tar.gz
 
 ## Table of Contents
 
