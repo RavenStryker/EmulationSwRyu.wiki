@@ -1,4 +1,4 @@
-This article assumes you have already [hacked your Nintendo Switch](https://nh-server.github.io/switch-guide/) and [dumped your Nintendo Switch keys](https://nh-server.github.io/switch-guide/user_guide/sysnand/making_essential_backups/)
+This article assumes you have already [hacked your Nintendo Switch](https://nh-server.github.io/switch-guide/) and [dumped your Nintendo Switch keys](https://github.com/Ryujinx/Ryujinx/wiki/Keys)
 (prod.keys) and firmware file(s). This guide illustrates using a
 properly dumped recent game cartridge as an untrimmed XCI file to
 install a firmware directly to Ryujinx. It is also possible to install
