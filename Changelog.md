@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.617 - 2023-02-12
+### Fixed:
+- Fix partial updates for textures.
+  - Fixes random texture corruption in Tony Hawk's Pro Skater 1 + 2 and possibly other games.
+
 ## 1.1.616 - 2023-02-10
 ### Fixed:
 - Better filtering of invalid NPadIds when games request unknown supported players.
