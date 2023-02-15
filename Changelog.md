@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.621 - 2023-02-15
+### Fixed:
+- Vulkan: Respect VK_KHR_portability_subset vertex stride alignment.
+  - No known changes in games.
+
 ## 1.1.620 - 2023-02-15
 ### Fixed:
 - Vulkan: Clean up MemoryAllocator.
