@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.624 - 2023-02-16
+### Fixed:
+- Clear CPU side data on GPU buffer clears.
+  - Fixes the black screen in Mario + Rabbids Sparks of Hope.
+
 ## 1.1.623 - 2023-02-16
 ### Fixed:
 - Validate dimensions before creating texture.
