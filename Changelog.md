@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.625 - 2023-02-17
+### Fixed:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.26.1 to 6.27.0.
+  - Updates the System.IdentityModel.Tokens.Jwt dependency. No changes in games.
+
 ## 1.1.624 - 2023-02-16
 ### Fixed:
 - Clear CPU side data on GPU buffer clears.
