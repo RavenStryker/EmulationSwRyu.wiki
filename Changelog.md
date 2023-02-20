@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.626 - 2023-02-19
 ### Added:
 - Add support for advanced blend (part 1/2).
-  - Fixes transparency issues in Mario Party Superstars on Nvidia GPUs.
+  - Fixes transparency issues in Mario Party Superstars and ScreamPark selection screen in Luigi's Mansion 3 on Nvidia GPUs.
 
 ## 1.1.625 - 2023-02-17
 ### Fixed:
