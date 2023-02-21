@@ -1,6 +1,17 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.632 - 2023-02-21
+### Fixed:
+- Add copy dependency for some incompatible texture formats.
+  - Fixes vertical stripes in Mario + Rabbids Sparks of Hope.
+
+## 1.1.631 - 2023-02-21
+### Fixed:
+- misc: changes base application directory behaviour.
+  - Allows changing base application directory behaviour at build time via FORCE_EXTERNAL_BASE_DIR. Required by nixpkgs and flathub.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+
 ## 1.1.630 - 2023-02-21
 ### Fixed:
 - Move Ryujinx Folder from ~/.config to ~/Library/Application Support on macOS.
