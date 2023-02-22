@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.633 - 2023-02-22
+### Fixed:
+- Ava: Fix Linux updater crashing when tarStream is null.
+  - Fixes a regression that caused the Avalonia autoupdater to crash on Linux.
+
 ## 1.1.632 - 2023-02-21
 ### Fixed:
 - Add copy dependency for some incompatible texture formats.
