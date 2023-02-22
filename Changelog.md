@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.636 - 2023-02-22
+### Fixed:
+- Ava: Fix Title Update Manager not selecting the right update.
+  - Fixes an issue on Avalonia that would disable game updates after opening the update manager and not re-selecting an update.
+
 ## 1.1.635 - 2023-02-22
 ### Fixed:
 - nuget: bump Microsoft.NET.Test.Sdk from 17.4.1 to 17.5.0.
