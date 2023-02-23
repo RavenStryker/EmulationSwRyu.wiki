@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.637 - 2023-02-23
+### Fixed:
+- Account for multisample when calculating render target size hint.
+  - Fixes a regression from 1.1.605 that caused graphical and/or upscaling issues in Bubble Bobble, Fate/EXTELLA: The Umbral Star, Pokémon Mystery Dungeon: Rescue Team DX and Rune Factory 5.
+
 ## 1.1.636 - 2023-02-22
 ### Fixed:
 - Ava: Fix Title Update Manager not selecting the right update.
