@@ -655,7 +655,7 @@ Disabling this setting is strongly discouraged. However, if you absolutely must 
 2. Navigate to the Graphics tab and disable shader cache by unchecking the box marked "Enable Shader Cache"
 
 
-In some rare cases, a shader cache might become corrupted and crash when compiling shaders on boot. To solve this you'll have to purge the shader cache for a particular game:
+In some rare cases, a shader cache might become corrupted and crash when compiling shaders on boot. To solve this you'll have to purge the shader cache for that particular game:
 1. Right click on a game in the game list and navigate to Cache Management > Purge Shader Cache.
 
    ![image](https://user-images.githubusercontent.com/62343878/98551756-e76ccb80-225a-11eb-83b8-ce99b712e7d6.png)
