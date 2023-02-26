@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.644 - 2023-02-26
+### Fixed:
+- Vulkan: Support list topology primitive restart.
+  - Fixes broken sand in The Legend of Zelda: Skyward Sword HD on Vulkan. (Will not affect MoltenVK as it does not support this extension.) 
+
 ## 1.1.643 - 2023-02-25
 ### Changed:
 - Logging: Redirect StdErr into logging system.
