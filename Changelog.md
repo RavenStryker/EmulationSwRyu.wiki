@@ -1,6 +1,15 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.649 - 2023-03-04
+### Fixed:
+- Minor code formatting.
+
+## 1.1.648 - 2023-03-04
+### Fixed:
+- nuget: bump UnicornEngine.Unicorn from 2.0.2-rc1-a913199 to 2.0.2-rc1-f7c841d.
+  - Updates the UnicornEngine.Unicorn dependency. No changes in games.
+
 ## 1.1.647 - 2023-03-01
 ### Fixed:
 - Update LibHac to 0.18.0.
