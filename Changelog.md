@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.650 - 2023-03-04
+### Fixed:
+- nuget: bump Microsoft.CodeAnalysis.CSharp from 4.4.0 to 4.5.0.
+  - Updates the Microsoft.CodeAnalysis.CSharp dependency. No changes in games.
+
 ## 1.1.649 - 2023-03-04
 ### Fixed:
 - Minor code formatting.
