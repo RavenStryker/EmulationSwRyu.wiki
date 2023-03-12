@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.658 - 2023-03-11
+### Fixed:
+- misc: Some dependencies cleanup.
+  - Removes unused dependencies.
+
 ## 1.1.657 - 2023-03-11
 ### Fixed:
 - Misc performance tweaks.
