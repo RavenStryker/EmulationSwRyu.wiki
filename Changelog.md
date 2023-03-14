@@ -11,7 +11,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Update range for remapped sparse textures instead of recreating them.
   - Significantly reduces stuttering when going through doors in Metroid Prime Remastered.
-  - Greatly reduces FIFO% in NieR Automata: The End of YoRHa Edition when travelling between areas (does not improve performance).
+  - Greatly reduces FIFO% in NieR Automata: The End of YoRHa Edition when travelling between areas.
   - May improve texture streaming stutters in other games.
 
 <details open>
