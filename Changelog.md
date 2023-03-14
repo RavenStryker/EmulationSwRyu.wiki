@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.663 - 2023-03-14
+### Fixed:
+- Ava UI: DownloadableContentManager Refactor.
+  - Refactors the Avalonia DLC manager and makes it consistent with the title update manager.
+
 ## 1.1.662 - 2023-03-12
 ### Fixed:
 - GPU: Scale counter results before addition.
