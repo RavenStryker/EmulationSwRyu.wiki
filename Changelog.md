@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.668 - 2023-03-17
+### Fixed:
+- Reducing memory allocations.
+  - Speeds up boot times by a few seconds on Metroid Prime Remastered and likely other games.
+
 ## 1.1.667 - 2023-03-17
 ### Fixed:
 - Update syscall capabilites to include SVCs from FW 15.0.0.
