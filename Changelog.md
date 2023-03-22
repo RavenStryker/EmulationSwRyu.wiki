@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.676 - 2023-03-22
+### Added:
+- CI: add a version tag to correlate release versions with commits.
+  - Main releases on GitHub will now have tags that link to their respective commits.
+
 ## 1.1.675 - 2023-03-21
 ### Fixed:
 - Revert "Use source generated json serializers in order to improve code trimming" #4576.
