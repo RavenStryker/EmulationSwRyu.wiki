@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.677 - 2023-03-22
+### Fixed:
+- ARMeilleure: Check for XSAVE cpuid flag for AVX{2,512}.
+  - Fixes an issue introduced in 1.1.673 where the emulator would crash if running on an extremely old CPU.
+
 ## 1.1.676 - 2023-03-22
 ### Added:
 - CI: add a version tag to correlate release versions with commits.
