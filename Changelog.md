@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.678 - 2023-03-24
+### Fixed:
+- Fix handle leak on IShopServiceAccessServerInterface.CreateServerInterface.
+  - Fixes a crash in SD Shin Kamen Rider Rumble.
+
 ## 1.1.677 - 2023-03-22
 ### Fixed:
 - ARMeilleure: Check for XSAVE cpuid flag for AVX{2,512}.
