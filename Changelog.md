@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.680 - 2023-03-24
+### Fixed:
+- Batch inline index buffer update.
+  - Fixes low Nvidia Vulkan performance in Genkai Tokki Moero Crystal H, La-Mulana and possibly other games that use the OpenGL API on the Switch.
+  - Improves OpenGL performance in the same games for other GPU vendors.
+
 ## 1.1.679 - 2023-03-24
 ### Fixed:
 - Update short cache textures if modified.
