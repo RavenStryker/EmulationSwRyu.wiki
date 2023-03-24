@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.679 - 2023-03-24
+### Fixed:
+- Update short cache textures if modified.
+  - Fixes a regression from 1.1.566 that broke rendering in Sonic Colors: Ultimate.
+
 ## 1.1.678 - 2023-03-24
 ### Fixed:
 - Fix handle leak on IShopServiceAccessServerInterface.CreateServerInterface.
