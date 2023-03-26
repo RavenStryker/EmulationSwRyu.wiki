@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.682 - 2023-03-26
+### Fixed:
+- Vulkan: Insert barriers before clears.
+  - Fixes black square artifacts ("puzzle pieces") on Vulkan, on Nvidia RTX 3000-4000 GPUs running driver version 522.25 or newer, in Mario Kart 8 Deluxe, Xenoblade Chronicles: Definitive Edition, Xenoblade 2 and Xenoblade 3.
+
 ## 1.1.681 - 2023-03-24
 ### Fixed:
 - sdl2: Update to Ryujinx.SDL2-CS 2.26.3.
