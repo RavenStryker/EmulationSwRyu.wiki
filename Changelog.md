@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.687 - 2023-03-28
+### Fixed:
+- Slight code refactoring.
+
 ## 1.1.686 - 2023-03-27
 ### Fixed:
 - audout: Fix a possible crash with SDL2 when the SDL2 audio backend is dummy.
