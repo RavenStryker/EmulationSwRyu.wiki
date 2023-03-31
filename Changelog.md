@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.689 - 2023-03-31
+### Fixed:
+- Refactoring of ApplicationLoader.
+  - Cleans up ApplicationLoader code and contributes towards multi-process support in the future (for example, EdiZon running alongside a game).
+
 ## 1.1.688 - 2023-03-30
 ### Fixed:
 - Fix Linux hang on shutdown.
