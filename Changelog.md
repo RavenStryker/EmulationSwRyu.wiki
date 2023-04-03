@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.693 - 2023-04-03
+### Fixed:
+- Source generated json serializers.
+  - Fixes some trimming warnings and condenses configuration code.
+*Note: this change may reset your configuration file.
+
 ## 1.1.692 - 2023-04-01
 ### Fixed:
 - nuget: bump DynamicData from 7.12.11 to 7.13.1.
