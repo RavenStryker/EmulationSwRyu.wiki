@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.694 - 2023-04-03
+### Fixed:
+- Fix missing string enum converters for the config.
+  - Fixes issues caused by the previous change, including configurations resetting and hotkey settings not updating on Avalonia.
+
 ## 1.1.693 - 2023-04-03
 ### Fixed:
 - Source generated json serializers.
