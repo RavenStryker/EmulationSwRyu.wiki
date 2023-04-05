@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.697 - 2023-04-04
+### Fixed:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.27.0 to 6.28.1
+  - Updates .NET System.IdentityModel.Tokens.Jwt Dependency. No changes in games.
+
 ## 1.1.696 - 2023-04-04
 ### Fixed:
 - Use index fragment shader output when dual source blend is enabled.
