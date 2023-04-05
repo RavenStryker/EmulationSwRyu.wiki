@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.695 - 2023-04-04
+### Fixed:
+- HLE: Set ProcessResult name from NACP.
+  - Fixes a regression from 1.1.689 that caused application names to not display properly on Discord statuses, Avalonia loading screens and logs.
+
 ## 1.1.694 - 2023-04-03
 ### Fixed:
 - Fix missing string enum converters for the config.
