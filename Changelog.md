@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.696 - 2023-04-04
+### Fixed:
+- Use index fragment shader output when dual source blend is enabled.
+  - Fixes a MoltenVK crash in Metroid Prime Remastered and possibly other games.
+  - Contributes towards upstreaming the currently closed-source macOS build.
+
 ## 1.1.695 - 2023-04-04
 ### Fixed:
 - HLE: Set ProcessResult name from NACP.
