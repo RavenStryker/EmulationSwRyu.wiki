@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.701 - 2023-04-10
+### Fixed:
+- ARMeilleure: Respect FZ/RM flags for all floating point operations.
+  - Fixes random crashes when Lynels are in the vicinity and inside the Yah Rin shrine when using the scales in The Legend of Zelda: Breath of the Wild.
+
 ## 1.1.700 - 2023-04-09
 ### Fixed:
 - Implement remaining Arm64 HINT instructions as NOP.
