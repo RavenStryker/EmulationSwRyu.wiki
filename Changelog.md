@@ -1,6 +1,10 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.709 - 2023-04-14
+### Changed:
+- Rename Hipc to Cmif where appropriate.
+
 ## 1.1.708 - 2023-04-12
 ### Fixed:
 - Avalonia - Move swkbd message null check into constructor.
