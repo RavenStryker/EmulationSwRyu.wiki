@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.710 - 2023-04-15
+### Fixed:
+- Added check for eventual symlink when displaying game files.
+  - Fixes an issue where Ryujinx wouldn't follow file size on symbolic links.
+
 ## 1.1.709 - 2023-04-14
 ### Changed:
 - Rename Hipc to Cmif where appropriate.
