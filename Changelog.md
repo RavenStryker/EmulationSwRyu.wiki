@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.717 - 2023-04-16
+### Added:
+- [GUI] Add network interface dropdown.
+  - Adds a setting to allow choosing the network interface used for LAN games (and LDN in the future). This feature is already present on LDN builds.
+
 ## 1.1.716 - 2023-04-16
 ### Fixed:
 - Headless: Fix a crash in Ryujinx.Headless.SDL2 when loading an app.
