@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.711 - 2023-04-15
+### Added:
+- Ability to hide file types in Game List.
+  - You can now choose which file types will appear on the games list under Options > Show File Types.
+
 ## 1.1.710 - 2023-04-15
 ### Fixed:
 - Added check for eventual symlink when displaying game files.
