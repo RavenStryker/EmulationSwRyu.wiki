@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.718 - 2023-04-16
+### Fixed:
+- Change SMAA filter texture clear method.
+  - Fixes a crash on Intel GPUs and macOS when using SMAA.
+
 ## 1.1.717 - 2023-04-16
 ### Added:
 - [GUI] Add network interface dropdown.
