@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.716 - 2023-04-16
+### Fixed:
+- Headless: Fix a crash in Ryujinx.Headless.SDL2 when loading an app.
+  - Fixes a crash caused by the recent application loader changes, should also log the PTC progress now.
+
 ## 1.1.715 - 2023-04-16
 ### Fixed:
 - chore: Update Silk.NET to 2.17.1.
