@@ -1,6 +1,26 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.715 - 2023-04-16
+### Fixed:
+- chore: Update Silk.NET to 2.17.1.
+  - Updates the Silk.NET dependency. No changes in games.
+
+## 1.1.714 - 2023-04-16
+### Fixed:
+- Ensure the updater doesn't delete hidden or system files.
+  - Prevents the autoupdater from deleting system files in the Ryujinx folder, such as desktop.ini.
+
+## 1.1.713 - 2023-04-16
+### Fixed:
+- nuget: bump DynamicData from 7.13.1 to 7.13.5.
+  - Updates the DynamicData dependency. No changes in games.
+
+## 1.1.712 - 2023-04-16
+### Fixed:
+- Ava: Fix nca extraction window never closing & minor cleanup.
+  - Fixes an issue on Avalonia where the nca extraction window would not close after finishing.
+
 ## 1.1.711 - 2023-04-15
 ### Added:
 - Ability to hide file types in Game List.
