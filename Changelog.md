@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.721 - 2023-04-17
+### Fixed:
+- Support copy between multisample and non-multisample depth textures.
+  - Fixes some missing graphics in Fate/EXTELLA: The Umbral Star.
+
 ## 1.1.720 - 2023-04-16
 ### Changed:
 - Revert "chore: Update Silk.NET to 2.17.1".
