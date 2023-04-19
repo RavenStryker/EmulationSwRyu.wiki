@@ -184,7 +184,7 @@ No. It requires a DirectX renderer, which Ryujinx does not have at the moment. T
 ### **__• When is [feature] coming?__**
 We don’t like giving ETAs, as all of our developers work on Ryujinx in their free time, and you can never know when something will be entirely ready in open source projects in general.
 
-If you would like to help speed up the process, we currently have a Patreon goal that, when reached, will help gdkchan, the main developer and project lead, to become a full-time developer.
+If you would like to help speed up the process, we currently have a [Patreon](https://www.patreon.com/ryujinx/membership) goal that, when reached, will help gdkchan, the main developer and project lead, to become a full-time developer.
 
 ### **__• Has [feature] been implemented/[bug] been fixed yet?__**
 You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https://github.com/Ryujinx/Ryujinx/wiki/Changelog
