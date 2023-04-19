@@ -98,7 +98,7 @@ If you have an Nvidia graphics card, make sure your drivers and Ryujinx are up t
 
 If you have an AMD or Intel graphics card, you should always use the Vulkan backend. You may also dual boot Linux if you're still experiencing issues, as Mesa drivers are usually less buggy than AMD/Intel Windows drivers.
 
-You may also be seeing shader compilation stuttering, in which case, the more you play, the less of a problem it’ll be.
+You may also be seeing shader compilation stuttering (see the below answer), in which case, the more you play, the less of a problem it’ll be.
 
 If your game is still slow, you might need to get a better PC or wait for emulator optimizations.
 
