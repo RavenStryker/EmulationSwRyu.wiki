@@ -431,7 +431,8 @@ Shutdown Steam or disable the gamepad configurations you may have active on Stea
 ### • Any kind of issue using DualShock 4, DualShock 5 gamepads:
 Do not use Betterjoy or DS4Windows, they work with Ryujinx natively and external software may cause issues.
 
-### • Instant communication error trying to play LDN: make sure Ryujinx is allowed on your firewall. If it still occurs, disable P2P in multiplayer settings.
+### • Instant communication error trying to play LDN: 
+Make sure Ryujinx is allowed on your firewall. If it still occurs, disable P2P in multiplayer settings.
 
 ### • ldn_mitm won't connect/Ryujinx and Switch won’t see each other:
 Both Ryujinx and the CFW Switch must be on the same network, timezone setting and game version. Check that Ryujinx is not being blocked by the firewall or a third party antivirus, that you’ve actually selected ldn_mitm in Ryujinx’s multiplayer settings and that no passphrase is being used. Try several times as well, since it doesn’t always work on the first attempt.
