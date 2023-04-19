@@ -533,7 +533,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 ### Astral Chain
 - Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/Frequently-Asked-Questions/#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
-Game is not the right speed: right click on the games list > `Cache Management` > `Queue PPTC Rebuild`.
+- Game is not the right speed: right click on the games list > `Cache Management` > `Queue PPTC Rebuild`.
 
 ### Bayonetta 3
 - Stuck in training mode/loading screen in chapter 1: dump your game from your Switch console again, your file is corrupted.
@@ -608,7 +608,7 @@ Game is not the right speed: right click on the games list > `Cache Management` 
 
 - Pokémon and characters are invisible: AMD driver version 23.2.2 made the models invisible. Downgrade your drivers to version 23.2.1 or older. If you still have this issue after downgrading, you may have a GPU that requires you to downgrade even further; version 22.11.2 should work in this case.
 
-- If you have invisible models on a different GPU or driver version, then it’s probably too old and doesn’t support the necessary features to render models in this game. Check if you can update your graphics drivers (not to 23.2.2 or newer in AMD's case though).
+  - If you have invisible models on a different GPU or driver version, then it’s probably too old and doesn’t support the necessary features to render models in this game. Check if you can update your graphics drivers (not to 23.2.2 or newer in AMD's case though).
 
 ### Pokémon Let's Go Pikachu/Eevee
 - This game can only be played with single joycons in docked mode. To play with a normal controller, you need to disable docked mode and configure the handheld controller in input settings.
