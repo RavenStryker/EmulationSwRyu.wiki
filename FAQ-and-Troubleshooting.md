@@ -509,6 +509,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 | 2203-0114 | Local game version too high, **the other players need to update their games**. |
 | 2203-0144 | Lobby is full. |
 | 2318-0006 | Network connection lost: ensure Ryujinx is allowed on your firewall, try restarting your router. |
+| 2318-0311 | Local game version is too low, **you need to update your game**. |
+| 2318-0312 | Local game version is too high, **the other players need to update their games**. |
 | 2618-0006 | Network connection lost: ensure Ryujinx is allowed on your firewall, try restarting your router. |
 | 2618-0008 | Invalid state. |
 | 2618-0014 | Timeout. |
