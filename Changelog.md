@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.724 - 2023-04-20
+### Fixed:
+- Avoid LM service crashes by not reading more than the buffer size.
+  - Fixes a crash in Rune Factory 4 Special on newlywed mode when talking with your spouse.
+
 ## 1.1.723 - 2023-04-17
 ### Fixed:
 - nuget: bump System.IdentityModel.Tokens.Jwt from 6.28.1 to 6.29.0.
