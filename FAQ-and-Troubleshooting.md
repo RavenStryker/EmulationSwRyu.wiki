@@ -682,9 +682,9 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 ### The Legend of Zelda: Tears of the Kingdom
 Any kind of questions you have about this title, the answer to all of them is: we don’t know.
 
-Please do not expect this game to run exactly like Breath of the Wild does on Cemu. Cemu has had **years** of development and modding efforts put into making Breath of the Wild the experience it currently is on it. Once Tears of the Kingdom comes out, it may take a similarly long time for it to run on Ryujinx at 4k144fps with no issues.
+Please do not expect this game to run exactly like Breath of the Wild does on Cemu. Cemu has had **years** of development and modding efforts put into making Breath of the Wild the experience it currently is on it. Once Tears of the Kingdom comes out, it may or may not take a similarly long time for it to run on Ryujinx at 4k144fps with no issues. 
 
-If you were wondering what hardware you’ll need for this game: the best CPU you can get.
+If you were wondering what hardware you’ll need for this game: the best CPU your budget allows, same as any other game.
 
 ### The World Ends With You -Final Remix-
 - Can’t defeat Pig Samba enemy that is asleep: `Actions` > `Simulate Wake-up Message`
