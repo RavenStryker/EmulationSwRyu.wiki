@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.725 - 2023-04-22
+### Fixed:
+- Removed MotionInput Calibration.
+  - Fixes an issue where motion controls would re-center themselves every few seconds.
+
 ## 1.1.724 - 2023-04-20
 ### Fixed:
 - Avoid LM service crashes by not reading more than the buffer size.
