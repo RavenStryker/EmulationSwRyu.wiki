@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.726 - 2023-04-22
+### Fixed:
+- Shader: Bias textureGather instructions on AMD/Intel.
+  - Apply small positive bias to textureGather to return correct texels.
+  - Fixes broken shadows on grass and character models in The Legend of Zelda: Breath of the Wild on AMD/Intel GPUs.
+
 ## 1.1.725 - 2023-04-22
 ### Fixed:
 - Removed MotionInput Calibration.
