@@ -18,7 +18,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 ## 1.1.728 - 2023-04-23
 ### Fixed:
-- Fix Amiibo issues & log errors and exceptions.
+- UI: Fix Amiibo issues & log errors and exceptions.
   - Fixes an issue where scanning an Amiibo would be impossible if the user's internet connection was too slow to load the API before timing out. 
 
 ## 1.1.727 - 2023-04-23
