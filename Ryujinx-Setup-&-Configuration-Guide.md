@@ -68,7 +68,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   A video card/GPU that supports OpenGL 4.5 or higher, or Vulkan.
 
--   Your Switch keys and either your dumped firmware or recent game
+-   Your Switch keys and either your [dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)) or recent game
     cartridge untrimmed XCI
 
 -   Your dumped Nintendo Switch games or homebrew
@@ -134,7 +134,7 @@ Initial Setup Continued - Installation of Firmware
 
 Now that your keys are installed, it's time to install a firmware. Make
 sure you have an untrimmed XCI file of a recent game cartridge you
-dumped, or have compiled your dumped firmware into a ZIP file.
+dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)) into a ZIP file.
 
 1.  Open *Ryujinx*. There should be no warning about KEYS.md anymore; if
     you still get the warning, go back through the prod.keys steps and
