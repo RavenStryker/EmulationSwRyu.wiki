@@ -425,6 +425,8 @@ Be aware that disabled cheats are still loaded into memory, so that they can be 
 ### • Inconsistent frame pacing/frame times:
 Disable Ryujinx vsync and cap the framerate externally via your GPU driver settings or RivaTuner Statistics Server. Note that this won’t work for all games; Super Smash Bros. Ultimate, for instance, speeds up even if you cap the framerate externally, as it relies on the vsync signal to determine game speed.
 
+As of **1.1.739**, frametimes are considerably smoother.
+
 ### • RTSS/MSI Afterburner won’t hook to Ryujinx:
 Open Ryujinx settings before running a game.
 
