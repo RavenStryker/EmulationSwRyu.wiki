@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.738 - 2023-04-28
 ### Added:
 - Allow window to remember its size, position and state.
-  - Main window will start-up at it's last opened position and state.
+  - Main window will start-up at its last opened position and state.
 
 ## 1.1.737 - 2023-04-28
 ### Changed:
