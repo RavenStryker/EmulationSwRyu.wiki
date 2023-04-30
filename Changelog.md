@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file
 
+## 1.1.739 - 2023-04-29
+### Fixed:
+- Signal interrupt event to improve back-end frame presentation.
+  - Improves frame-time consistency and presentation in all titles.
+
 ## 1.1.738 - 2023-04-28
 ### Added:
 - Allow window to remember its size, position and state.
