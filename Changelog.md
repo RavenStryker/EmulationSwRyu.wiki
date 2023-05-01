@@ -14,10 +14,10 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.740 - 2023-04-29
 ### Fixed:
 - Fix errors handling texture remapping.
-- Fixes the following regression from 1.1.664.
-  - Bomb texture corruption while encoutering Master Stalfos in Link's Awakening.
+- Fixes the following regressions from 1.1.664:
+  - Bomb texture corruption while encountering Master Stalfos in The Legend of Zelda: Link's Awakening.
   - UI textures in WVSC eBASEBALL: POWER PROS.
-  - White screen in Xenoblade Chronciles 3.
+  - White screen in Xenoblade Chronicles 3 and possibly the rainbow screen in Future Redeemed DLC.
 
 ## 1.1.739 - 2023-04-29
 ### Fixed:
