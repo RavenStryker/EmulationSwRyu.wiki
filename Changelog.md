@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.747 - 2023-05-03
+### Fixed:
+- Update SettingsWindow.cs.
+  - Fixes saving settings if directory path is directly pasted into the text field instead of using the file chooser.
+
 ## 1.1.746 - 2023-05-03
 ### Fixed:
 - Revert "ModLoader: Fix case sensitivy issues".
