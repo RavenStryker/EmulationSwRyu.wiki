@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.744 - 2023-05-02
+### Fixed:
+- ModLoader: Fix case sensitivy issues.
+  - Fixes an issue where the mod subdirectories (exefs, romfs) had to be lowercase to be recognized by Ryujinx.
+
 ## 1.1.743 - 2023-05-01
 ### Added:
 - Add hide-cursor command line argument & always hide cursor option.
