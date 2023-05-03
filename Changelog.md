@@ -15,6 +15,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - Vulkan: Record modifications for barriers after changing the framebuffer.
   - Fixes visual glitches at lower resolutions in Xenoblade Chronicles 2 on Nvidia RTX 3000 and 4000 series GPUs.
+  - Fixes godrays covering the screen on AMD and Nvidia GPUs in Bayonetta 3.
 
 ## 1.1.744 - 2023-05-02
 ### Fixed:
