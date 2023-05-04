@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.751 - 2023-05-04
+### Fixed:
+- Revert "IPC - Refactor Bcat service to use new ipc".
+  - Reverts the change in 1.1.749 as it broke several games.
+
 ## 1.1.750 - 2023-05-04
 ### Fixed:
 - UI: Move ApplicationContextMenu in a separated class.
