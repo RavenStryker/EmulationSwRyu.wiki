@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.748 - 2023-05-03
+### Fixed:
+- Fix some invalid blits involving depth textures.
+  - Fixes a crash on MoltenVK in AI: The Somnium Files.
+
 ## 1.1.747 - 2023-05-03
 ### Fixed:
 - Update SettingsWindow.cs.
