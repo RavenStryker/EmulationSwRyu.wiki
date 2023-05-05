@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.754 - 2023-05-05
+### Fixed:
+- GPU: Allow granular buffer updates from the constant buffer updater.
+  - Improves performance in NieR Automata: The End of YoRHa Edition, Splatoon 2 and The Legend of Zelda: Breath of the Wild.
+
 ## 1.1.753 - 2023-05-05
 ### Fixed:
 - ModLoader: Fix case sensitivy issues.
