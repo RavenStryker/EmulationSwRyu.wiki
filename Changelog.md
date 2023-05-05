@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.755 - 2023-05-05
+### Added:
+- Allow any shader SSBO constant buffer slot and offset.
+  - May help homebrew that use APIs other than NVN, such as vita2hos or emulated Mario Kart DS.
+
 ## 1.1.754 - 2023-05-05
 ### Fixed:
 - GPU: Allow granular buffer updates from the constant buffer updater.
