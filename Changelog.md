@@ -1,6 +1,12 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.759 - 2023-05-05
+### Changed:
+- Remove CPU region handle containers.
+  - Memory region handles are now accessed directly instead of through the CpuRegionHandle class.
+  - Improves performance in Super Mario Odyssey and other titles by up to 5%.
+
 ## 1.1.758 - 2023-05-05
 ### Fixed:
 - Correct tooltips for add,remove,removeall buttons.
