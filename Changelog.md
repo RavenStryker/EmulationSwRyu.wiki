@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.758 - 2023-05-05
+### Fixed:
+- Correct tooltips for add,remove,removeall buttons.
+  - DLC Manager tooltips wrongly referred to updates instead of DLC.
+
 ## 1.1.757 - 2023-05-05
 ### Fixed:
 - Fix typo in TextureBindingsManager.cs.
