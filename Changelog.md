@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.756 - 2023-05-05
+### Fixed:
+- Use ToLowerInvariant when detecting GPU vendor.
+  - Fixes GPU vendor detection on Turkish systems where "NVIDIA Corporation" for example would become "nvıdıa corporation" and fail the check.
+
 ## 1.1.755 - 2023-05-05
 ### Added:
 - Allow any shader SSBO constant buffer slot and offset.
