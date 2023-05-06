@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.762 - 2023-05-05
+### Fixed:
+- AM: Stub some service calls.
+  - No known changes in games.
+
 ## 1.1.761 - 2023-05-05
 ### Fixed:
 - Shader: Use correct offset for storage constant buffer elimination.
