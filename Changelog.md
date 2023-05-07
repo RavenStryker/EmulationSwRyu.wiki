@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.764 - 2023-05-07
+### Fixed:
+- UI: Expose games build ID for cheat management.
+  - Shows the BID for any given game on the cheat manager so users can copy it without needing to look for it in log files or the internet.
+
 ## 1.1.763 - 2023-05-06
 ### Added:
 - Add progress bar for re-packaging shaders.
