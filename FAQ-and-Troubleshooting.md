@@ -25,7 +25,7 @@ Yes, you need a hacked (CFW) Nintendo Switch to dump firmware, system keys and g
 In this context, to dump files is to transfer them from your hacked Nintendo Switch to your PC, using either a microSD card or a USB-C cable.
 
 ### **__• How can I dump my firmware/games/keys?__**
-First, you need to hack your Nintendo Switch, which you can learn how to do here:[ https://nh-server.github.io/switch-guide/](https://nh-server.github.io/switch-guide/).
+First, you need to hack your Nintendo Switch, which you can learn how to do here: [https://nh-server.github.io/switch-guide/](https://nh-server.github.io/switch-guide/).
 
 Once you have hacked your Switch, [backed up your keys](https://github.com/Ryujinx/Ryujinx/wiki/Keys)
 and [dumped your firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)),
