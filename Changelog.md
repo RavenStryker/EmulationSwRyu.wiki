@@ -15,7 +15,7 @@ All updates to the Ryujinx official master build will be documented in this file
 ## 1.1.770 - 2023-05-08
 ### Fixed:
 - Vulkan: Simplify MultiFenceHolder and managing them.
-  - Slightly improves performance in Vulkan backend bottlenecked games such as The Legend of Zelda: Breath of the Wild.
+  - Slightly improves performance in Vulkan backend-bottlenecked games such as The Legend of Zelda: Breath of the Wild.
 
 ## 1.1.769 - 2023-05-08
 ### Fixed:
