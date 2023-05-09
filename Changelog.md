@@ -382,6 +382,11 @@ All updates to the Ryujinx official master build will be documented in this file
 - Implement remaining Arm64 HINT instructions as NOP.
   - Fixes a crash on homebrew applications that use the borealis UI library.
 
+<details>
+<summary>See more.</summary>
+<br>
+</details>
+
 ## 1.1.699 - 2023-04-05
 ### Fixed:
 - Eliminate boxing allocations caused by ISampledData structs.
