@@ -1,6 +1,11 @@
 # Ryujinx Changelog
 All updates to the Ryujinx official master build will be documented in this file.
 
+## 1.1.774 - 2023-05-09
+### Fixed:
+- IPC - Refactor Bcat service to use new ipc - Revisit.
+  - Redo of 1.1.749, with fixes for the affected titles. No known changes in games. 
+
 ## 1.1.773 - 2023-05-09
 ### Fixed:
 - Replace DelegateHelper with pre-generated delegates.
