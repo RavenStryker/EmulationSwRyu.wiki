@@ -6,6 +6,10 @@ All updates to the Ryujinx official master build will be documented in this file
 - fix(mvk): resumeLostDevice.
   - Fixes MoltenVK crashes in Hyrule Warriors: Age of Calamity, Mario Strikers: Battle League and possibly other games.
 
+<details open>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.774 - 2023-05-09
 ### Fixed:
 - IPC - Refactor Bcat service to use new ipc - Revisit.
@@ -135,10 +139,6 @@ All updates to the Ryujinx official master build will be documented in this file
 ### Fixed:
 - UI: Move ApplicationContextMenu in a separated class.
   - Fixes an issue where shader cache would be purged regardless of your answer to the "Are you sure?" prompt.
-
-<details open>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.749 - 2023-05-04
 ### Fixed:
