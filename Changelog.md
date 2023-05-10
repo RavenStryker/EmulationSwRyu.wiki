@@ -6,7 +6,7 @@ All updates to the Ryujinx official master build will be documented in this file
 - fix(mvk): resumeLostDevice.
   - Fixes MoltenVK crashes in Hyrule Warriors: Age of Calamity, Mario Strikers: Battle League and possibly other games.
 
-<details>
+<details hidden>
 <summary>Older releases</summary>
 <br>
 
