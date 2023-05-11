@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.785 - 2023-05-11
+### Fixed:
+- Enable explicit LOD for array textures with depth compare on SPIR-V.
+  - Fixes some visual glitches in The Legend of Zelda: Tears of the Kingdom when using the Vulkan backend.
+
 ## 1.1.784 - 2023-05-11
 ### Fixed:
 - Fix incorrect ASTC endpoint color when using LuminanceDelta mode.
