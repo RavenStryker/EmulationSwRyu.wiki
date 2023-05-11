@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.787 - 2023-05-11
+### Fixed:
+- UI: Adjust input mapping view.
+  - Makes the Avalonia input settings window prettier.
+
 ## 1.1.786 - 2023-05-11
 ### Fixed:
 - nuget: bump System.IdentityModel.Tokens.Jwt from 6.30.0 to 6.30.1.
