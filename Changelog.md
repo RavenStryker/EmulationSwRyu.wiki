@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.777 - 2023-05-10
+### Fixed:
+- Ensure background translation threads exited before disposing JIT.
+  - Fixes an uncommon issue where the emulator would crash on exit.
+
 ## 1.1.776 - 2023-05-10
 ### Fixed:
 - Fix missing domain service object dispose.
