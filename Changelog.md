@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.784 - 2023-05-11
+### Fixed:
+- Fix incorrect ASTC endpoint color when using LuminanceDelta mode.
+  - Fixes white square artifacting on some textures in The Legend of Zelda: Tears of the Kingdom.
+
 ## 1.1.783 - 2023-05-11
 ### Fixed:
 - amadeus: Fix wrong channel mapping check and an old typo.
