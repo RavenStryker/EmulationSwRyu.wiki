@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.788 - 2023-05-11
+### Fixed:
+- amadeus: Allow 5.1 sink output.
+  - Allows Ryujinx to output 5.1 surround sound in games that support it.
+
 ## 1.1.787 - 2023-05-11
 ### Fixed:
 - UI: Adjust input mapping view.
