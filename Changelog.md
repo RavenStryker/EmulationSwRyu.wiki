@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.776 - 2023-05-10
+### Fixed:
+- Fix missing domain service object dispose.
+  - Fixes a regression from 1.1.774 that caused Animal Crossing: New Horizons to get stuck on the loading screen after pressing "Continue".
+
 ## 1.1.775 - 2023-05-09
 ### Fixed:
 - fix(mvk): resumeLostDevice.
