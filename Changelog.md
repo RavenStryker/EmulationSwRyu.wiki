@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.783 - 2023-05-11
+### Fixed:
+- amadeus: Fix wrong channel mapping check and an old typo.
+  - Fixes broken audio in The Legend of Zelda: Tears of the Kingdom.
+
+## 1.1.782 - 2023-05-11
+### Fixed:
+- Stop SDL from inhibiting sleep (#4828).
+  - Fixes an issue where Ryujinx would prevent the computer from entering Sleep mode when no game would be running or when game execution was suspended.
+
 ## 1.1.781 - 2023-05-11
 ### Fixed:
 - Fix the issue of unequal check for Amiibo file date due to the lack of sub-second units in the header.
