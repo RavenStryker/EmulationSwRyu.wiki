@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.795 - 2023-05-12
+### Fixed:
+- macOS CI Adjustments.
+  - Allows macOS mainline builds to autoupdate.
+  - Removes the x86 macOS builds from Pull Request artifacts as they didn't actually work.
+
 ## 1.1.794 - 2023-05-12
 ### Fixed:
 - Ava: Fix wrong MouseButton.
