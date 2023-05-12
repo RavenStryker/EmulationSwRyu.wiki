@@ -3,7 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
-## 1.1.793 - 2023-05-11
+## 1.1.794 - 2023-05-12
+### Fixed:
+- Ava: Fix wrong MouseButton.
+  - Fixes a random crash on the Avalonia UI that could occur upon clicking the option to go fullscreen.
+
+## 1.1.793 - 2023-05-12
 ### Fixed:
 - Bump shader cache version.
   - Corrects the missing cache bump in 1.1.785.
