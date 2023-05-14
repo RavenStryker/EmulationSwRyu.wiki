@@ -695,6 +695,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Crashing with `|E| GPU.MainThread Application : Unhandled exception caught: System.NullReferenceException: Object reference not set to an instance of an object.', '`: you are using a certain broken mod called "Visualfixes", remove it.
 
+  - Still crashing after removing faulty mods: right click the game > `Cache Management` > `Open PPTC Directory` and delete its contents.
+
 - Fast cutscenes/no audio: don't use the 60fps mod, it has too many issues.
 
 - Low framerate in the depths: save and restart. 
