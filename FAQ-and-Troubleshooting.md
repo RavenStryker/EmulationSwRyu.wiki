@@ -691,6 +691,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
+- Crashing with `ErrorDeviceLost`: Intel GPUs don't work with this game. There is no solution currently.
+
 - Crashing with `|E| GPU.MainThread Application : Unhandled exception caught: System.NullReferenceException: Object reference not set to an instance of an object.', '`: you are using a certain broken mod called "Visualfixes", remove it.
 
 - Fast cutscenes/no audio: don't use the 60fps mod, it has too many issues.
