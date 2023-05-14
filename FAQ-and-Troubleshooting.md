@@ -699,7 +699,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
   - Still crashing after removing faulty mods: right click the game > `Cache Management` > `Open PPTC Directory` and delete its contents.
 
-- Fast cutscenes/no audio/softlocking: don't use the 60fps mod, it has too many issues.
+- Fast cutscenes/no audio/softlocking/black screen on power selector: don't use the 60fps mod, it has too many issues.
 
 - Low framerate in the depths: save and restart. 
 
