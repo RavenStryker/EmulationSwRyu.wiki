@@ -709,6 +709,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Sky islands have a weird outline: this is an upscaling issue. It doesn't happen at native resolution.
 
+- Low macOS performance: as of now, the best performing macOS version is [here](https://github.com/Ryujinx/Ryujinx/pull/4899#issuecomment-1545007093). Click on `Experimental GUI (Avalonia)`, then download the `macos_universal` build.
 
 ### The World Ends With You -Final Remix-
 - Can’t defeat Pig Samba enemy that is asleep: `Actions` > `Simulate Wake-up Message`
