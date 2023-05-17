@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.802 - 2023-05-17
+### Fixed:
+- Start GPU performance counter at 0 instead of host GPU value.
+  - Fixes The Legend of Zelda: Tears of the Kingdom locking at 20fps in situations where it shouldn't. Note that the game may still lock to 20fps if your hardware is unable to maintain 30fps; in these environments, a 30fps mod may still be needed.
+
 ## 1.1.801 - 2023-05-17
 ### Fixed:
 - macos: Fix relaunch with updater when no arguments were provided to the emulator.
