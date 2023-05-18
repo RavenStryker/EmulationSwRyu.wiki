@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.804 - 2023-05-18
+### Fixed:
+- Avoid using garbage size for non-cb0 storage buffers
+  - Fixes the performance loss in the Depths in The Legend of Zelda: Tears of the Kingdom.
+
 ## 1.1.803 - 2023-05-17
 ### Fixed:
 - ava: Fix crash when extracting sections from NCA with no data section.
