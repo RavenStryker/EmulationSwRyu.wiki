@@ -556,7 +556,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Flickering square artifacts: it’s a driver issue on Nvidia RTX 3000/4000 graphics cards and on drivers newer than 522.25. Surprisingly, the higher the emulator scaling, the less apparent it is; at 2x it’s much less noticeable, and at 3x it goes away almost completely.
 
 ### Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles
-- Outlines are bugged and cause “noise” over characters' faces: this PR fixes it https://github.com/Ryujinx/Ryujinx/pull/4578
+~~- Outlines are bugged and cause “noise” over characters' faces: this PR fixes it https://github.com/Ryujinx/Ryujinx/pull/4578~~ Fixed as of **1.1.807.**
 
 ### FIFA 202anything
 - Player indicators are invisible. No solution as of yet.
