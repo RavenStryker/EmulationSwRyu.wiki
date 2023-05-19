@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.806 - 2023-05-19
+### Fixed
+- nuget: bump DynamicData from 7.13.5 to 7.13.8.
+  - Updates the DynamicData dependency. No changes in games.
+
 ## 1.1.805 - 2023-05-18
 ### Fixed:
 - Fix Vulkan blit-like operations swizzle.
