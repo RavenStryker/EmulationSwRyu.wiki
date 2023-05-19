@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.807 - 2023-05-19
+### Fixed:
+- Eliminate redundant multiplications by gl_FragCoord.w on the shader.
+  - Fixes black dots and lines on character models in Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles.
+
 ## 1.1.806 - 2023-05-19
 ### Fixed
 - nuget: bump DynamicData from 7.13.5 to 7.13.8.
