@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.808 - 2023-05-19
+### Fixed:
+- Fix macOS Update Script.
+  - Fixes the remaining issues with the autoupdater on macOS. 
+
 ## 1.1.807 - 2023-05-19
 ### Fixed:
 - Eliminate redundant multiplications by gl_FragCoord.w on the shader.
