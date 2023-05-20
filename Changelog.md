@@ -4,8 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
 ## 1.1.809 - 2023-05-20
-
-GPU:
+### Fixed:
 - SPIR-V: Only allow implicit LOD sampling on fragment.
   - Fixes incorrect gloom hitboxes on AMD GPUs on Windows in the Depths in The Legend of Zelda: Tears of the Kingdom.
 
