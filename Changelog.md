@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.810 - 2023-05-20
+### Fixed:
+- Limit compute storage buffer size.
+  - Fixes a regression that caused DOOM Eternal to crash in-game. Note that the game still isn't playable due to other issues.
+
 ## 1.1.809 - 2023-05-20
 ### Fixed:
 - SPIR-V: Only allow implicit LOD sampling on fragment.
