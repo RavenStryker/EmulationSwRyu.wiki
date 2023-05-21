@@ -703,13 +703,13 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Low framerate in the depths: save and restart. 
 
-- Invisible gloom: you have an AMD GPU. Use Linux or wait for a fix.
-
 - Rainbow corruption all over the landscape: you have a Polaris (AMD RX 500/400) GPU. Use Linux or buy a functional card.
 
 - Sky islands have a weird outline: this is an upscaling issue. It doesn't happen at native resolution.
 
 - Low macOS performance: as of now, the best performing macOS version is [here](https://github.com/Ryujinx/Ryujinx/pull/4899#issuecomment-1545007093). Click on `Experimental GUI (Avalonia)`, then download the `macos_universal` build.
+
+~~- Invisible gloom: you have an AMD GPU. Use Linux or wait for a fix.~~ Fixed as of **1.1.809**
 
 ### The World Ends With You -Final Remix-
 - Can’t defeat Pig Samba enemy that is asleep: `Actions` > `Simulate Wake-up Message`
