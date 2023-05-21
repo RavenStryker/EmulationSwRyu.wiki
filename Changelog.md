@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.815 - 2023-05-21
+### Fixed:
+- Ava UI: Input Menu Redesign.
+  - Redesigns and cleans up the input settings window on the Avalonia UI.
+
 ## 1.1.814 - 2023-05-21
 ### Fixed:
 - Fix crash in SettingsViewModel when Vulkan isn't available.
