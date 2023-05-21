@@ -689,11 +689,11 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Audio issues seem to appear on slower CPUs.
 
 ### The Legend of Zelda: Tears of the Kingdom
-- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (for 1.1.0)](https://cdn.discordapp.com/attachments/835681932703563826/1107425960048992276/30FPS_Static.rar) to stop this from happening.
+- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (for 1.1.1)](https://cdn.discordapp.com/attachments/835681932703563826/1109579928707543181/30fps_stable_static_totk.zip) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
 
 - Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
-- Crashing with `ErrorDeviceLost`: Intel GPUs don't work with this game. There is no solution currently.
+- Crashing with `ErrorDeviceLost`: Intel GPUs don't work with this game; there is no solution currently. This can also happen on older Nvidia drivers, in which case update them to version **516.94** or newer, or use OpenGL.
 
 - Crashing with `|E| GPU.MainThread Application : Unhandled exception caught: System.NullReferenceException: Object reference not set to an instance of an object.', '`: you are using a certain broken mod called "Visualfixes", remove it.
 
