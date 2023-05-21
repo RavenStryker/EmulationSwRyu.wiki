@@ -701,13 +701,13 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Fast cutscenes/no audio/softlocking/black screen on power selector: don't use the 60fps mod, it has too many issues.
 
-- Low framerate in the depths: save and restart. 
-
 - Rainbow corruption all over the landscape: you have a Polaris (AMD RX 500/400) GPU. Use Linux or buy a functional card.
 
 - Sky islands have a weird outline: this is an upscaling issue. It doesn't happen at native resolution.
 
 - Low macOS performance: as of now, the best performing macOS version is [here](https://github.com/Ryujinx/Ryujinx/pull/4899#issuecomment-1545007093). Click on `Experimental GUI (Avalonia)`, then download the `macos_universal` build.
+
+~~- Low framerate in the depths: save and restart.~~ Fixed as of **1.1.804**
 
 ~~- Invisible gloom: you have an AMD GPU. Use Linux or wait for a fix.~~ Fixed as of **1.1.809**
 
