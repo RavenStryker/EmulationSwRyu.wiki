@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.817 - 2023-05-22
+### Fixed:
+- Revert "Bump MVK Version to 1.2.3".
+  - Reverts the previous change as it caused graphical regressions in some games while showing no noticeable benefit.
+
 ## 1.1.816 - 2023-05-22
 ### Fixed:
 - Bump MVK Version to 1.2.3.
