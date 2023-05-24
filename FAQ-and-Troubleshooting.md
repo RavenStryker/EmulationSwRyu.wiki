@@ -605,6 +605,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 ### Nintendo Switch Sports
 - Crashing anywhere: you need this PR build https://github.com/Ryujinx/Ryujinx/pull/4047
+  - If the artifacts are expired, you'll need to [build it yourself](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-how-do-i-build-a-pr).
 
 ### Octopath Traveler II
 - Crashing on boot: disable ignore missing services, queue a PPTC rebuild, delete both caches if that doesn't work.
@@ -701,7 +702,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
   - Still crashing after removing faulty mods: right click the game > `Cache Management` > `Open PPTC Directory` and delete its contents.
 
-- Fast cutscenes/no audio/softlocking/black screen on power selector: don't use the 60fps mod, it has too many issues.
+- Fast cutscenes/no audio/softlocking/black screen on power selector/boss enemies leaving the room: don't use the 60fps mod, it has too many issues.
 
 - Rainbow corruption all over the landscape: you have a Polaris (AMD RX 500/400) GPU. Use Linux or buy a functional card.
 
