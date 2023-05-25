@@ -162,7 +162,6 @@ There are several problems with it and we’d prefer to make it where there’s 
 ### **__• How do I report a bug?__**
 If you've found a bug, please first make sure it's not been reported on the [main issue tracker](https://github.com/Ryujinx/Ryujinx/issues) or on the [game compatibility list](https://github.com/Ryujinx/Ryujinx-Games-List/issues). Then post a comment in the game's compatibility entry with a screenshot, a log and a save file, along with an explanation on how to reproduce the issue. This allows our developers to quickly look into bugs, without having to worry about how to reproduce them.
 
-
 ### **__• How well does Ryujinx run on macOS?__**
 Apple Silicon macOS devices, such as the M1 or M2, can run Ryujinx using the [preview macos1 build](https://github.com/Ryujinx/release-channel-macos/releases/download/1.1.0-macos1/Ryujinx-1.1.0-macos1-macos_universal.app.tar.gz) with good playability across many titles.
 
@@ -189,7 +188,6 @@ If you would like to help speed up the process, we currently have a [Patreon](ht
 ### **__• Has [feature] been implemented/[bug] been fixed yet?__**
 You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https://github.com/Ryujinx/Ryujinx/wiki/Changelog
 
-
 ### **__• How can I create a Mii?__**
 `File` > `Load/Open Applet` > `Mii Editor`. You can’t create them from in-game as Ryujinx doesn’t support loading applets during gameplay yet.
 
@@ -204,8 +202,6 @@ Once you have [added a games directory](https://github.com/Ryujinx/Ryujinx/wiki/
 ![image2](https://user-images.githubusercontent.com/79612681/232946861-eac77d90-91e0-4e76-8c10-ab0775f068b6.png)
 
 Save files are all compatible across Switch devices and all Switch emulators, so you may copy and paste them anywhere and they will still work.
-
-
 
 ### **__• Where can I find ALL game save files?__**
 `C:\Users\yourname\AppData\Roaming\Ryujinx\bis\user\save\` or `\portable\bis\user\save` if you're on a portable install.
