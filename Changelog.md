@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.821 - 2023-05-25
+### Fixed:
+- Truncate vertex attribute format if it exceeds stride on MoltenVK.
+  - Fixes vertex explosions in The Legend of Zelda: Tears of the Kingdom on macOS.
+
 ## 1.1.820 - 2023-05-25
 ### Fixed:
 - Update release.yml.
