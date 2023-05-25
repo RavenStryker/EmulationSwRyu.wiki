@@ -208,7 +208,7 @@ Save files are all compatible across Switch devices and all Switch emulators, so
 
 
 ### **__• Where can I find ALL game save files?__**
-`C:\Users\yourname\AppData\Roaming\Ryujinx\bis\user\save\`
+`C:\Users\yourname\AppData\Roaming\Ryujinx\bis\user\save\` or `\portable\bis\user\save` if you're on a portable install.
 
 ### **__• Why are the save folders all sorted by some weird numerical order instead of having their game IDs?__**
 This is how the Switch itself does it. We are merely trying to emulate the Nintendo Switch filesystem properly.
