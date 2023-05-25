@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.820 - 2023-05-25
+### Fixed:
+- Update release.yml.
+  - Updates github-script so it uses Node 16 instead of Node 12.
+
 ## 1.1.819 - 2023-05-23
 ### Fixed:
 - Vulkan: Do not set storage flag for multisample textures if not supported.
