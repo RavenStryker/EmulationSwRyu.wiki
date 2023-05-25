@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.823 - 2023-05-25
+### Fixed:
+- Fix mod names.
+  - Allows Ryuko to read mod names in log files again.
+
 ## 1.1.822 - 2023-05-25
 ### Fixed:
 - Generate scaling helper functions on IR.
