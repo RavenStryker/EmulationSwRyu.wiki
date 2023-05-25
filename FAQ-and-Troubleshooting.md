@@ -197,7 +197,7 @@ You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https:
 Go in-game to where it asks you to scan one, then click on `Actions` > `Scan an Amiibo`.
 
 ### **__• Where can I find a game's save files?__**
-Once you have added a games directory, right click a game and select `Open User Save Directory` or `Open Device Save Directory`. Most games utilise a user save, but some games use a system save; for example Animal Crossing.
+Once you have [added a games directory](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-how-do-i-add-games-to-ryujinx), right click a game and select `Open User Save Directory` or `Open Device Save Directory`. Most games utilise a user save, but some games use a system save; for example Animal Crossing.
 
 ![image7](https://user-images.githubusercontent.com/79612681/232946847-5ebd6336-6073-46b6-8a3e-64ccf4ce32fc.png)
 
