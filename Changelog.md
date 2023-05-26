@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.824 - 2023-05-25
+### Fixed:
+- Fix resolution scaling of image operation coordinates.
+  - Fixes a regression from 1.1.822 that caused flickering/graphical issues in Xenoblade Chronicles: Definitive Edition, Xenoblade 3 and possibly other games when using resolution scaling.
+
 ## 1.1.823 - 2023-05-25
 ### Fixed:
 - Fix mod names.
