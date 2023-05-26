@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.825 - 2023-05-26
+### Fixed:
+- Force reciprocal operation with value biased by constant to be precise on macOS.
+  - On macOS, fixes overbright clothing items in The Legend of Zelda: Tears of the Kingdom and Quaxly's hair in Pokémon Scarlet/Violet.
+
 ## 1.1.824 - 2023-05-25
 ### Fixed:
 - Fix resolution scaling of image operation coordinates.
