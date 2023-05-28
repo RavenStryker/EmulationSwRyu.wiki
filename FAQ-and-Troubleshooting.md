@@ -658,7 +658,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Can’t scan an Amiibo: this game needs you to hold the `D-pad right` button first, as it asks on screen.
 
 ### Super Smash Bros. Ultimate
-- This game has some performance issues due to the fact that NROs aren’t cached by the emulator. Unfortunately there’s nothing that users can do about it at the moment.
+- This game has some performance issues due to the fact that NROs aren’t cached by the emulator. Unfortunately there’s nothing that users can do about it at the moment. 
+  - This issue does not exist on ARM macOS devices running with the hypervisor enabled.
 
 - Input lag/laggy connection: this game has really bad netcode, which also manifests during LDN games. Most Smash players use [Parsec](https://parsec.app/) instead, as that doesn’t interact with the game’s own network code.
 
