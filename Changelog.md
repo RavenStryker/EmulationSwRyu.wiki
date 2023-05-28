@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.838 - 2023-05-28
+### Fixed:
+- Fix incorrect vertex attribute format change.
+  - On macOS, fixes a regression from 1.1.821 which caused Gun Gun Pixies and other games to render incorrectly.
+
 ## 1.1.837 - 2023-05-28
 ### Fixed:
 - Allow surround sound for SDL2 in more scenarios.
