@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.833 - 2023-05-28
+### Added:
+- About window: Add changelog link under ver. number.
+  - Adds a link to the changelog page on GitHub in the emulator's "About" tab.
+
 ## 1.1.832 - 2023-05-28
 ### Fixed:
 - Update LastPlayed date on emulation end.
