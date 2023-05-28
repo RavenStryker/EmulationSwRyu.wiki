@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.835 - 2023-05-28
+### Fixed:
+- Add support for VK_EXT_depth_clip_control.
+  - Significantly reduces z-fighting on distant geometry in The Legend of Zelda: Tears of the Kingdom when using Vulkan.
+
 ## 1.1.834 - 2023-05-28
 ### Fixed:
 - chore: Update Avalonia to 0.10.21 .
