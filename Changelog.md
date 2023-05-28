@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.837 - 2023-05-28
+### Fixed:
+- Allow surround sound for SDL2 in more scenarios.
+  - Fixes an issue where the SDL2 audio backend would not output surround sound in certain setups.
+
 ## 1.1.836 - 2023-05-28
 ### Added:
 - Linux: Use gamemode if it is available when using Ryujinx.sh.
