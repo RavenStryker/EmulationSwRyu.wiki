@@ -6,7 +6,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.829 - 2023-05-28
 ### Fixed:
 - actions: revert timeout-minutes changes for PR workflow.
-  - Reverts the previous change.
+  - Reverts the previous change for pull request builds.
 
 ## 1.1.827-1.1.828 - 2023-05-28
 ### Fixed:
