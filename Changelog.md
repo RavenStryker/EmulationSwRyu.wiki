@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.829 - 2023-05-28
+### Fixed:
+- actions: revert timeout-minutes changes for PR workflow.
+  - Reverts the previous change.
+
 ## 1.1.827-1.1.828 - 2023-05-28
 ### Fixed:
 - Use variables to configure job timeouts.
