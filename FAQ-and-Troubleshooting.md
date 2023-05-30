@@ -687,7 +687,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Audio issues seem to appear on slower CPUs.
 
 ### The Legend of Zelda: Tears of the Kingdom
-- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (for 1.1.1)](https://cdn.discordapp.com/attachments/835681932703563826/1109579928707543181/30fps_stable_static_totk.zip) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
+- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (works for all versions)](https://cdn.discordapp.com/attachments/835681932703563826/1112538235957149787/30fps_stable_static_totk.rar) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
 
 - Blurry graphics: the game uses both FSR and FXAA, which don't work that well with resolution scaling. You can use [this mod (works for 1.1.0, 1.1.1 and 1.1.2)](https://cdn.discordapp.com/attachments/835681932703563826/1112917867206299680/1080p_Disable_FSR_FXAA_v1.1.0-1.1.2.rar) to workaround the issue; it removes both FSR and FXAA and makes the game render at 1080p, instead of the usual 900p docked. You can then set Ryujinx to 2x resolution for 4k and/or enable the emulator's own antialiasing to improve the image quality further.
 
