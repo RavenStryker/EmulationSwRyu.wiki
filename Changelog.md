@@ -5,7 +5,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.846 - 2023-05-31
 ### Fixed:
-- Skip draws with zero vertex count .
+- Skip draws with zero vertex count.
   - Fixes a crash on macOS in Marvel Ultimate Alliance 3: The Black Order.
 
 ## 1.1.845 - 2023-05-31
