@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.848 - 2023-05-31
+### Fixed:
+- GPU: Dispose Renderer after running deferred actions.
+  - Fixes a lot more cases of Ryujinx hanging on stopping emulation/closing.
+
 ## 1.1.847 - 2023-05-31
 ### Fixed:
 - Avalonia UI: Fix letter "x" in Ryujinx logo being cut off in About dialog + make its pronunciation center-aligned.
