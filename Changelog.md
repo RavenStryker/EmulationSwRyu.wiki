@@ -6,7 +6,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.848 - 2023-05-31
 ### Fixed:
 - GPU: Dispose Renderer after running deferred actions.
-  - Fixes a lot more cases of Ryujinx hanging on stopping emulation/closing.
+  - Fixes a lot more cases of Ryujinx hanging after stopping emulation/closing.
 
 ## 1.1.847 - 2023-05-31
 ### Fixed:
