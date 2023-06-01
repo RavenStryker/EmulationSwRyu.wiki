@@ -376,7 +376,7 @@ Disable sharpening under global graphics in the Radeon control panel.
 ![image](https://user-images.githubusercontent.com/79612681/232948514-1df76fe2-9340-40ad-9cae-c84bffb60181.png)
 
 ### • Emulator window hanging/not responding after exiting a game:
-Close the console window, it will also close the other one. If you’ve hidden the console, you’ll need to use the task manager to terminate the Ryujinx process.
+Close the console window, it will also close the other one. If you’ve hidden the console, you’ll need to use the task manager to terminate the Ryujinx process. As of **1.1.848**, this should happen much less frequently.
 
 ### • Game crashes with `|E| GUI.RenderThread Application : Unhandled exception caught: Ryujinx.Graphics.Vulkan.VulkanException: Unexpected API error "ErrorOutOfDeviceMemory".`
 This means your VRAM was exhausted. Check that your resolution scaling isn’t too high; 4x is overkill for virtually every setup.
