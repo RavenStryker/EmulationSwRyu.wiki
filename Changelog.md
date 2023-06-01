@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.854 - 2023-06-01
+### Fixed:
+- UI: Fix empty homebrew icon.
+  - Avalonia will no longer crash when running a homebrew application that has no icon. 
+
 ## 1.1.853 - 2023-06-01
 ### Fixed:
 - Fix Avalonia Library header changes size when switching between List/Grid view.
