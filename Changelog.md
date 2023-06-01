@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.855 - 2023-06-01
+### Fixed:
+- nuget: bump Microsoft.NET.Test.Sdk from 17.6.0 to 17.6.1.
+  - Updates the Microsoft.NET.Test.Sdk dependency. No expected changes to emulator functionality.
+
 ## 1.1.854 - 2023-06-01
 ### Fixed:
 - UI: Fix empty homebrew icon.
