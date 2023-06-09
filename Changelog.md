@@ -26,7 +26,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.876 - 2023-06-09
 ### Fixed:
 - Software Keyboard Applet Fixes.
-  - Fixes an issue introduced in 1.1.862 that prevented numbers or spaces to be input in the keyboad applet in some games like (Pokemon Sword/Shield) when naming pokemon.
+  - Fixes an issue introduced in 1.1.862 that prevented numbers or spaces to be input in the keyboard applet in some games, like Pokémon Sword/Shield when naming Pokémon.
 
 ## 1.1.875 - 2023-06-09
 ### Fixed:
