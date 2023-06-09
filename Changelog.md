@@ -10,8 +10,8 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.873 - 2023-06-09
 ### Fixed:
-- nuget: bump Microsoft.NET.Test.Sdk from 17.6.1 to 17.6.2.
-  - Updates the Microsoft.NET.Test.Sdk dependency. No expected changes to emulator functionality.
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.30.1 to 6.31.0.
+  - Updates the System.IdentityModel.Tokens.Jwt dependency. No changes to emulator functionality.
 
 ## 1.1.872 - 2023-06-08
 ### Fixed:
