@@ -5,6 +5,11 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.880 - 2023-06-09
 ### Fixed:
+- Non-flags enums should not be used in bitwise operations.
+  - Code cleanup. No expected changes to emulator functionality.
+
+## 1.1.880 - 2023-06-09
+### Fixed:
 - Using 'ThenBy' instead.
   - Code cleanup. No expected changes to emulator functionality.
 
