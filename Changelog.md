@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.875 - 2023-06-09
+### Fixed:
+- Removing shift by 0.
+  - Code cleanup. No expected changes to emulator functionality.
+
 ## 1.1.874 - 2023-06-09
 ### Fixed:
 - nuget: bump Microsoft.NET.Test.Sdk from 17.6.1 to 17.6.2.
