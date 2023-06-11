@@ -3,10 +3,15 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.885 - 2023-06-11
+### Fixed:
+- Ava: Fix OpenGL on Linux again.
+  - Fixes an issue where running games with OpenGL would crash on boot on Linux when using the Avalonia UI.
+
 ## 1.1.884 - 2023-06-11
 ### Fixed:
 - ava: Show/Hide UI Hotkey fix.
-  - Fixes the ability to Show/Hide the UI on Avalonia when using F4 or the assigned Hotkey
+  - Fixes the ability to Show/Hide the UI on Avalonia when using F4 or the assigned Hotkey.
 
 ## 1.1.883 - 2023-06-10
 ### Fixed:
