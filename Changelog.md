@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.889 - 2023-06-12
+### Fixed:
+- UI: Correctly set 'shell/open/command; registry key for file associations.
+  - Fixes Ryujinx file association/disassociation with .nsp and .xci formats via Tools > Manage file types.
+
 ## 1.1.888 - 2023-06-12
 ### Fixed:
 - Make LM skip instead of crashing for invalid messages.
