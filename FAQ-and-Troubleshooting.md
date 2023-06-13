@@ -135,7 +135,7 @@ Right click the game > `Open Mods Directory`. Create a folder named `Cheats`, an
 
 Open the .txt file and add your cheats into it. Afterwards, right click the game > `Manage Cheats` and enable the ones you want to use. You can also manage them during gameplay by going into `Actions` > `Manage Cheats`.
 
-### **__• What are the hotkeys in Ryujinx?__**
+### **__• What are the hotkeys/"keyboard shortcuts" in Ryujinx?__**
 - `ESC` exits the emulation.
 - `F1` toggles Vsync (read: framerate cap).
 - `F2` toggles mute/unmute.
