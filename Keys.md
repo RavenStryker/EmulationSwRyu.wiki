@@ -17,7 +17,7 @@ To dump your `prod.keys` and `title.keys` please follow these steps.
 8.	After its completion, press any button to return to the main menu of Picklock_RCM/Lockpick_RCM.
 9.	Navigate to and select `Power off` if you have an SD card reader. Or you could Navigate and select `Reboot (RCM)` if you want to mount your SD card using `TegraRCMGUI > Tools > Memloader V3 > MMC - SD Card`.
 10.	You can find your keys in `sd:/switch/prod.keys` and `sd:/switch/title.keys` respectively.
-11. 	Copy these files and paste them in your Ryujinx `system` folder.
+11. Copy these files and paste them in your Ryujinx `system` folder.
 And you're done!
 
 ## Title keys
