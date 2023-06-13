@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.888 - 2023-06-12
+### Fixed:
+- Make LM skip instead of crashing for invalid messages.
+  - Fixes a crash when trying to start a match in Mortal Kombat 11 with no game update applied.
+
 ## 1.1.887 - 2023-06-12
 ### Fixed:
 - hle: Stub IHidbusServer.GetBusHandle.
