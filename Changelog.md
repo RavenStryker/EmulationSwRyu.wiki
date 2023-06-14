@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.891 - 2023-06-14
+### Fixed:
+- Fix Arm32 double to int/uint conversion on Arm64.
+  - Fixes bad audio in Prinny Presents NIS Classics Volume 3: La Pucelle: Ragnarok / Rhapsody: A Musical Adventure on ARM64 (Apple Silicon macOS) devices.
+
 ## 1.1.890 - 2023-06-13
 ### Fixed:
 - Mod Loader: Stop loading mods from folders that don't exactly match titleId.
