@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.896 - 2023-06-15
+### Fixed:
+- Implement Load/Store Local/Shared and Atomic shared using new instructions.
+  - Refactors some of the GPU code and makes it easier to implement more graphics backends in the future. No expected changes in games.
+
 ## 1.1.895 - 2023-06-15
 ### Fixed:
 - Inheritance should not be redundant.
