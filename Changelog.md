@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.899 - 2023-06-22
+### Fixed:
+- GetHashCode should not reference mutable fields.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.898 - 2023-06-20
 ### Added:
 - misc: Implement address space size workarounds.
