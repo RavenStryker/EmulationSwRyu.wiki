@@ -15,7 +15,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.905 - 2023-06-23
 ### Fixed:
-- "Where" should be used before "OrderBy".
+- MemoryManagement: Change return types for Commit/Decommit to void.
   - Code cleanup. No expected changes in games.
 
 ## 1.1.904 - 2023-06-22
