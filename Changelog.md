@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.910 - 2023-06-25
+### Fixed:
+- [Ryujinx.Horizon.Common] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.909 - 2023-06-24
 ### Fixed:
 - [Ryujinx.Audio.Backends.SoundIo] Address dotnet-format issues.
