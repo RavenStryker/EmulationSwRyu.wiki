@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.932 - 2023-06-28
+### Added:
+- Cpu: Implement VCVT (between floating-point and fixed-point) instruction.
+  - Allows Death Road to Canada and Limbo to go in-game.
+
 ## 1.1.931 - 2023-06-27
 ### Fixed:
 - nuget: bump Microsoft.NET.Test.Sdk from 17.6.2 to 17.6.3.
