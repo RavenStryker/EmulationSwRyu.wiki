@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.937 - 2023-06-28
+### Fixed:
+- [Ryujinx.Graphics.Texture] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
+## 1.1.936 - 2023-06-28
+### Fixed:
+- [Ryujinx.Common] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.935 - 2023-06-28
 ### Fixed:
 - [Ryujinx.Memory] Address dotnet-format issues.
