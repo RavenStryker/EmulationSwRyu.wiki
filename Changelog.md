@@ -5,6 +5,11 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.941 - 2023-06-28
 ### Fixed:
+- [Ryujinx.Ui.Common] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
+## 1.1.941 - 2023-06-28
+### Fixed:
 - [Ryujinx.Graphics.GAL] Address dotnet-format issues.
   - Code cleanup. No expected changes in games.
 
