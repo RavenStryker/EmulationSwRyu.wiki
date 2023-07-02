@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.950 - 2023-07-01
+### Fixed:
+- [Hotfix] Fix naming issue in ControllerWindow.
+  - Fixes a regression from 1.1.948 that caused controller configuration to error out when saving.
+
 ## 1.1.949 - 2023-07-01
 ### Fixed:
 - [Ryujinx.Audio] Address dotnet-format issues.
