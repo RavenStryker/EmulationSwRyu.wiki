@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.956 - 2023-07-07
+### Fixed:
+- [Ryujinx.Ava] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.955 - 2023-07-06
 ### Changed:
 - Revert "sdl: set SDL_HINT_GAMECONTROLLER_USE_BUTTON_LABELS to 0".
