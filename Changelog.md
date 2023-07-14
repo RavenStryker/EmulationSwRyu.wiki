@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.961 - 2023-07-14
+### Fixed:
+- Fix some Vulkan validation errors.
+  - No expected changes in games.
+
 ## 1.1.960 - 2023-07-11
 ### Fixed:
 - Move ShaderBinaries into individual .spv files.
