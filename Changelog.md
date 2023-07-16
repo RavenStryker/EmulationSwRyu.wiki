@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.962 - 2023-07-16
+### Fixed:
+- [Ryujinx.HLE] Address dotnet-format issues.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.961 - 2023-07-14
 ### Fixed:
 - Fix some Vulkan validation errors.
