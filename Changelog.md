@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.963 - 2023-07-16
+### Fixed:
+- [CPU] Hotfix missing ToNearest rounding mode cases.
+  - Fixes a regression from 1.1.923 that caused some tests to fail. No known changes in games.
+
 ## 1.1.962 - 2023-07-16
 ### Fixed:
 - [Ryujinx.HLE] Address dotnet-format issues.
