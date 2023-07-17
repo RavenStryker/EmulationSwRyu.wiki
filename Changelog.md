@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.964 - 2023-07-17
+### Fixed:
+- [Hotfix] sockets: Resolve empty port requests to 0 again.
+  - Fixes a regression from 1.1.962 that caused DNS (2306-0520) errors and guest internet access not to work on several games. (This error will still appear if you try to connect to Nintendo Switch Online.)
+
 ## 1.1.963 - 2023-07-16
 ### Fixed:
 - [CPU] Hotfix missing ToNearest rounding mode cases.
