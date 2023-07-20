@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.966 - 2023-07-19
+### Fixed:
+- HLE: Fix corrupted Mii structs.
+  - Fixes a regression from 1.1.962 that caused Mario Kart 8 Deluxe to crash after playing one race in VS mode and returning to the course selection.
+
 ## 1.1.965 - 2023-07-18
 ### Fixed:
 - sdl2: Update to Ryujinx.SDL2-CS 2.28.1.
