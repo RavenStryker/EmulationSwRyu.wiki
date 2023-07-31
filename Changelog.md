@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.972 - 2023-07-30
+### Fixed:
+- (Graphics.Shader): Handle EmitSuatom constant dests and EmitSuld zero dest reg.
+  - Jurassic World Evolution now goes in-game.
+
 ## 1.1.971 - 2023-07-30
 ### Fixed:
 - CPU (A64): Add Fmaxp & Fminp Scalar Inst.s, Fast & Slow Paths; with Tests.
