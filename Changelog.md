@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.973 - 2023-08-02
+### Fixed:
+- nuget: bump DiscordRichPresence from 1.1.3.18 to 1.2.1.24.
+  - Updates the DiscordRichPresence dependency. No changes to emulator functionality.
+
 ## 1.1.972 - 2023-07-30
 ### Fixed:
 - (Graphics.Shader): Handle EmitSuatom constant dests and EmitSuld zero dest reg.
