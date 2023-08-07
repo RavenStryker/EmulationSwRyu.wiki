@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.976 - 2023-08-07
+### Fixed:
+- Do not add more code after alpha test discard on fragment shader.
+  - On macOS, fixes a crash in Pikmin 3 when finishing the tutorial or on the results screen at the end of a day.
+
 ## 1.1.975 - 2023-08-06
 ### Fixed:
 - GPU: Don't sync/bind index buffer when it's not in use.
