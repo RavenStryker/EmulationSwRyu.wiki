@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.981 - 2023-08-12
+### Fixed:
+- Ava UI: Allow DPI switching on Windows.
+  - Fixes a Windows issue where Avalonia would look blurrier if system scaling was higher than 100% and multiple monitors with different DPI were used.
+
 ## 1.1.980 - 2023-08-12
 ### Fixed:
 - Ava UI: Avalonia 11 & FluentAvalonia 2 Support.
