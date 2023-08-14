@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.985 - 2023-08-13
+### Changed:
+- Delete ShaderConfig and organize shader resources/definitions better.
+  - Required for geometry shader emulation on macOS. No expected changes in games.
+
 ## 1.1.984 - 2023-08-13
 ### Fixed:
 - "static readonly" constants should be "const" instead.
