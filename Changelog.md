@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
-## 1.1.987 - 2023-08-14
+## 1.1.988 - 2023-08-14
 ### Fixed:
 - Vulkan: Buffer Mirrors for MacOS performance.
   - Improves macOS performance greatly in literally every single game. 
