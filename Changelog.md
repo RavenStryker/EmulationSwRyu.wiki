@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.993 - 2023-08-16
+### Fixed:
+- Declare and use gl_PerVertex block for VTG per-vertex built-ins.
+  - Code cleanup. No expected changes in games.
+
+## 1.1.992 - 2023-08-16
+### Fixed:
+- Vulkan: Periodically free regions of the staging buffer.
+  - Fixes an edge case exposed by 1.1.988 where some games on Windows (for instance, Super Mario Odyssey) would suffer a large stutter periodically.
+
 ## 1.1.991 - 2023-08-16
 ### Fixed:
 - GPU: Add Z16RUnormGUintBUintAUint format.
