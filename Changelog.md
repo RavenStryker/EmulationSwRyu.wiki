@@ -3,7 +3,7 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
-1.1.994 - 2023-08-16
+## 1.1.994 - 2023-08-16
 ### Fixed:
 - Prefer jagged arrays over multidimensional.
   - Code cleanup. No expected changes in games.
