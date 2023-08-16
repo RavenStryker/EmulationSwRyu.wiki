@@ -6,7 +6,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.991 - 2023-08-16
 ### Fixed:
 - GPU: Add Z16RUnormGUintBUintAUint format.
-  - Fixes graphical issues in Asterix & Obelix XXL: Romastered, Go Rally, Monster Blast, Pyramid Ques and Spencer.
+  - Fixes graphical issues in Asterix & Obelix XXL: Romastered, Go Rally, Monster Blast, Pyramid Quest and Spencer.
   - May fix similar issues in games using OpenGL on the Switch.
 
 ## 1.1.990 - 2023-08-16
