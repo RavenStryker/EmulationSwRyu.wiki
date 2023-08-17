@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.995 - 2023-08-16
+### Fixed:
+- Fix vote and shuffle shader instructions on AMD GPUs.
+  - Fixes black shadows/spots/flickering on AMD graphics cards in Luigi's Mansion 3, Marvel Ultimate Alliance 3, Master Detective Archives: Rain Code, Monster Hunter Rise, Nier Automata: The End of YoRHa Edition, Triangle Strategy and possibly other games.
+
 ## 1.1.994 - 2023-08-16
 ### Fixed:
 - Prefer jagged arrays over multidimensional.
