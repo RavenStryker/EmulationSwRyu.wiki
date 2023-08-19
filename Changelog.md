@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.997 - 2023-08-18
+### Fixed:
+- Implement support for masked stencil clears on Vulkan.
+  - Resolves foliage and other smearing/ghosting effects in Red Dead Redemption when using Vulkan.
+
 ## 1.1.996 - 2023-08-17
 ### Fixed:
 - mm: Migrate service in Horizon project.
