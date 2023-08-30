@@ -3,6 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1002 - 2023-08-29
+### Fixed:
+- Geometry shader emulation for macOS.
+  - Fixes several missing graphics on macOS in Crash Bandicoot N. Sane Trilogy, Luigi's Mansion 3, Mario Strikers: Battle League, Marvel Ultimate Alliance 3, Nier Automata: The End of YoRHa Edition, Splatoon 3, Super Mario Maker 2, The Liar Princess and the Blind Prince and possibly other games.
+  - Fixes a crash in Shin Megami Tensei III and allows it to go in-game on macOS.
+  - Contributes towards upstreaming the closed-source macOS changes.
+
 ## 1.1.1001 - 2023-08-29
 ### Fixed:
 - Add SmallChange properties to all sliders.
