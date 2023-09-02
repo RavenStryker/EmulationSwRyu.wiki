@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1004 - 2023-09-02
+### Fixed:
+- Fix numeric SWKB validation.
+  - Fixes Super Mario Odyssey Online's IP address selection.
+
 ## 1.1.1003 - 2023-08-30
 ### Fixed:
 - opus: Implement GetWorkBufferSizeExEx and GetWorkBufferSizeForMultiStreamExEx.
