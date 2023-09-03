@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1005 - 2023-09-02
+### Fixed:
+- Vulkan: Device Local and higher invocation count for buffer conversions.
+  - Improves performance in Super Mario Sunshine on AMD and Nvidia GPUs.
+
 ## 1.1.1004 - 2023-09-02
 ### Fixed:
 - Fix numeric SWKB validation.
