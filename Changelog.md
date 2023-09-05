@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1009 - 2023-09-05
+### Fixed:
+- Delete ResourceAccess.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.1008 - 2023-09-04
 ### Added:
 - Add macOS Headless release workflow.
