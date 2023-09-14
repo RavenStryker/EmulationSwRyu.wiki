@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1013 - 2023-09-14
+### Fixed:
+- Fix gl_Layer to geometry shader change not writing gl_Layer.
+  - Fixes a regression from 1.1.1002 that caused black rendering on older GPUs in Pokémon Scarlet/Violet (for example, Nvidia MX cards).
+
 ## 1.1.1012 - 2023-09-14
 ### Fixed:
 - lbl: Migrate service to Horizon.
