@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1012 - 2023-09-14
+### Fixed:
+- lbl: Migrate service to Horizon.
+  - Code cleanup. No expected changes in games.
+
 ## 1.1.1011 - 2023-09-10
 ### Fixed:
 - Fix shader GlobalToStorage pass when base address comes from local or shared memory.
