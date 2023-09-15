@@ -319,7 +319,9 @@ If the error looks like this, click the game once then press `Enter` or [use the
 ![image5](https://user-images.githubusercontent.com/79612681/232948327-0bf8e054-b9c2-4b4f-9c96-27177d7e0b2a.png)
 
 ### • Crashing after booting a game or crashing after applying an update with `|E| HLE.OsThread.8 Application : Unhandled exception caught: System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> LibHac.Common.HorizonResultException: ResultFsNonRealDataVerificationFailed (2002-4604): Hash error!`
-Your game file, update file or both are corrupted/invalid, you need to dump them again and ensure nothing goes wrong in the process.
+Your game file, update file or both are corrupted/invalid, you need to [dump](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-what-does-dumping-mean) them again and [ensure nothing goes wrong in the process](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-hangs-on-boot-log-says-e-loader-loadnca-no-exefs-found-in-nca).
+- If removing the update works, it's the update file that is corrupted.
+- If the error still occurs, it's the game file that is corrupted.
 
 ### • `|E| Application : Unhandled exception caught: LibHac.Common.HorizonResultException: ResultFsPartitionSignatureVerificationFailed (2002-4644): Invalid Partition FS type "????"   at LibHac.Common.ThrowHelper.ThrowResult(Result result, String message)`
 Similar to the above error, the file you’re trying to load is not a supported file type or may be corrupt.
