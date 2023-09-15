@@ -472,7 +472,7 @@ Read [here](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-wha
 If you are trying to play multiplayer with other Ryujinx users, you will want local wireless/local play/play locally, which despite the name will work over the internet. If you are trying to play with Nintendo Switch users, you want LAN mode in games that support it, or ldn_mitm which will allow playing with consoles via LDN, though only if they’re hacked.
 
 ### • Experiencing audio delay after playing for over an hour:
-Pause and unpause emulation (`F5` by default).
+Pause and unpause emulation (`F5` by default). You may also try changing your audio backend to OpenAL if you're on SDL2.
 
 ### • Antivirus flagged Ryujinx as `FileRepMalware`:
 Uninstall Avast. Ryujinx is safe as long as you downloaded it from our GitHub or official downloads.
