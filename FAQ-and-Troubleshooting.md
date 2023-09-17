@@ -359,7 +359,7 @@ When dumping your game, enable “Remove console specific data”, “Generate t
 ### • Ryujinx showing a black screen:
 First, make sure that the game you are trying to run is actually supported and that your graphics card is capable of running it.
 
-If you have an Nvidia GPU, go to the Nvidia control panel and click restore to set it to default settings.
+If you have an Nvidia GPU, go to the Nvidia control panel and click `Restore` to set it to default settings.
 
 If you have an AMD or Intel GPU, update your GPU drivers and use the Vulkan graphics backend.
 
