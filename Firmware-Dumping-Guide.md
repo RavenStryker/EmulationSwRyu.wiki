@@ -1,4 +1,3 @@
-## Nintendo Switch Firmware Dumping Guide - TegraExplorer
 Thanks to Candy for providing the guide details & images. Loosely based off of [NH Switch Guide](https://nh-server.github.io/switch-guide/extras/updating/#updating-emummc-by-dumping-an-updated-firmware-from-your-sysmmc).
 
 What you will need:
