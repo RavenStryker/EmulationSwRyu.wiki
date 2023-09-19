@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1019 - 2023-09-19
+### Fixed:
+- Stub unsupported BSD socket options.
+  - Allows Crysis Remastered to go in-game.
+
+## 1.1.1018 - 2023-09-19
+### Fixed:
+- Fixes compiled bindings in cheat window.
+  - Fixes a regression from 1.1.1016 that caused cheats not to show in the cheat manager on Avalonia.
+
 ## 1.1.1017 - 2023-09-18
 ### Fixed:
 - Use compiled binding for localizations.
