@@ -163,7 +163,7 @@ There are several problems with it and we’d prefer to make it where there’s 
 If you've found a bug, please first make sure it's not been reported on the [main issue tracker](https://github.com/Ryujinx/Ryujinx/issues) or on the [game compatibility list](https://github.com/Ryujinx/Ryujinx-Games-List/issues). Then post a comment in the game's compatibility entry with a screenshot, a log and a save file, along with an explanation on how to reproduce the issue. This allows our developers to quickly look into bugs, without having to worry about how to reproduce them.
 
 ### **__• How well does Ryujinx run on macOS?__**
-Apple Silicon macOS devices, such as the M1 or M2, can run Ryujinx using the [preview macos1 build](https://github.com/Ryujinx/release-channel-macos/releases/download/1.1.0-macos1/Ryujinx-1.1.0-macos1-macos_universal.app.tar.gz) with good playability across many titles.
+Apple Silicon macOS devices, such as the M1 or M2, can run Ryujinx with good playability across many titles.
 
 Intel Macs have a lot more issues due to old, deprecated drivers or unsupported hardware. A lot of integrated Intel GPUs (5th gen or older) don’t support the necessary Vulkan featureset to work.
 
