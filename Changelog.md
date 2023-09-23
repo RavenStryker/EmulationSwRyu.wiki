@@ -6,7 +6,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.1021 - 2023-09-22
 ### Added:
 - [INFRA] Addition of basic contributor guides and docs framework.
-  - Adds a contributing guide to the project. 
+  - Adds a contributing guide to the project on GitHub. 
 
 ## 1.1.1020 - 2023-09-20
 ### Fixed:
