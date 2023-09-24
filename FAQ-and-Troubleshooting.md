@@ -632,7 +632,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - This game can only be played with single joycons in docked mode. To play with a normal controller, you need to disable docked mode and configure the handheld controller in input settings.
 
 ### Pokémon Scarlet/Pokémon Violet
-- [The game is just a bunch of horizontal lines](https://github.com/Ryujinx/Ryujinx/assets/79612681/b59a2e6a-c87e-41bd-84c5-bf7340c0f3c1): [downgrade your AMD drivers](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-23-8-1), the September 19th AMD driver update causes this.
+- [The game is just a bunch of horizontal lines](https://github.com/Ryujinx/Ryujinx/assets/79612681/b59a2e6a-c87e-41bd-84c5-bf7340c0f3c1): [downgrade your AMD drivers](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-23-9-1), the September 19th AMD driver update causes this.
 
 - Game crashes on launch: make sure `Use alternative memory layout (Developers)` is disabled in system settings.
 
@@ -703,7 +703,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Audio issues seem to appear on slower CPUs.
 
 ### The Legend of Zelda: Tears of the Kingdom
-- [The game is just a bunch of horizontal lines](https://github.com/Ryujinx/Ryujinx/assets/79612681/8fe211bb-b78e-4ab7-b0cf-0d85a3e0ae57): [downgrade your AMD drivers](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-23-8-1), the September 19th AMD driver update causes this.
+- [The game is just a bunch of horizontal lines](https://github.com/Ryujinx/Ryujinx/assets/79612681/8fe211bb-b78e-4ab7-b0cf-0d85a3e0ae57): [downgrade your AMD drivers](https://www.amd.com/en/support/kb/release-notes/rn-rad-win-23-9-1), the September 19th AMD driver update causes this.
 
 - 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (works for all versions)](https://cdn.discordapp.com/attachments/835681932703563826/1112538235957149787/30fps_stable_static_totk.rar) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
 
