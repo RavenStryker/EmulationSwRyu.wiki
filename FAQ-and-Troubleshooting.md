@@ -448,7 +448,7 @@ Do not use Betterjoy or DS4Windows, they work with Ryujinx natively and external
 Make sure Ryujinx is allowed on your firewall. If it still occurs, disable P2P in multiplayer settings.
 
 ### • ldn_mitm won't connect/Ryujinx and Switch won’t see each other:
-Both Ryujinx and the CFW Switch must be on the same network, timezone setting and game version. Check that Ryujinx is not being blocked by the firewall or a third party antivirus, that you’ve actually selected ldn_mitm in Ryujinx’s multiplayer settings and that no passphrase is being used. Try several times as well, since it doesn’t always work on the first attempt.
+Both Ryujinx and the CFW Switch must be on the same network, timezone setting and game version. Check that Ryujinx is not being blocked by the firewall or a third party antivirus, that you’ve actually selected ldn_mitm in Ryujinx’s multiplayer settings, that you've enabled ldn_mitm on your Switch console and that no passphrase is being used. Try several times as well, since it doesn’t always work on the first attempt.
 
 ### • Game says save file is corrupted:
 If the save is from a newer game version, trying to use it on an older update may cause the game to read it as corrupted. In this case simply exit the emulation and update the game.
