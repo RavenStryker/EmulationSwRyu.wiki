@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1028 - 2023-09-25
+### Fixed:
+- Add VTimer as alternative interrupt method on Apple Hypervisor.
+  - Fixes softlocks/infinite loading screens on macOS with hypervisor enabled in Bravely Default II, Life is Strange: True Colors, Persona 5 Scramble/Strikers and possibly other games.
+
 ## 1.1.1027 - 2023-09-25
 ### Fixed:
 - Ava UI: Refactor async usage.
