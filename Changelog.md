@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1032 - 2023-09-26
+### Fixed:
+- GPU: Don't create tracking handles for buffer textures.
+  - Improves performance in Mortal Kombat 1, R-TYPE FINAL 2, and certain UE4 games that reached 99% FIFO.
+
 ## 1.1.1031 - 2023-09-26
 ### Fixed:
 - Ava: Fix regressions by rewriting CheckLaunchState.
