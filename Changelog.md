@@ -7,6 +7,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ### Fixed:
 - GPU: Don't create tracking handles for buffer textures.
   - Improves performance in Mortal Kombat 1, R-TYPE FINAL 2, and certain UE4 games that reached 99% FIFO.
+  - Allows Star Ocean The Second Story R Demo to boot.
 
 ## 1.1.1031 - 2023-09-26
 ### Fixed:
