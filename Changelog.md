@@ -3,11 +3,21 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1034 - 2023-09-27
+### Fixed:
+- Implement NGC service.
+  - Baten Kaitos Ⅰ & Ⅱ HD Remaster is now playable.
+  - Allows Star Ocean The Second Story R Demo to boot.
+
+## 1.1.1033 - 2023-09-27
+### Fixed:
+- nuget: bump System.IdentityModel.Tokens.Jwt from 6.31.0 to 7.0.0.
+  - Updates the System.IdentityModel.Tokens.Jwt dependency. No expected changes to emulator functionality.
+
 ## 1.1.1032 - 2023-09-26
 ### Fixed:
 - GPU: Don't create tracking handles for buffer textures.
   - Improves performance in Mortal Kombat 1, R-TYPE FINAL 2, and certain UE4 games that reached 99% FIFO.
-  - Allows Star Ocean The Second Story R Demo to boot.
 
 ## 1.1.1031 - 2023-09-26
 ### Fixed:
