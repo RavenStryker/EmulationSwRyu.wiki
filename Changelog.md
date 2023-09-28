@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1035 - 2023-09-27
+### Fixed:
+- nuget: bump FluentAvaloniaUI from 2.0.1 to 2.0.4.
+  - Updates the FluentAvaloniaUI dependency to 2.0.4 and the Avalonia package version to 11.0.4. No expected changes to emulator functionality.
+
 ## 1.1.1034 - 2023-09-27
 ### Fixed:
 - Implement NGC service.
