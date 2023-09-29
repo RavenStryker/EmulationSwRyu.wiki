@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1037 - 2023-09-29
+### Fixed:
+- Signal friends completion event and stub CheckBlockedUserListAvailability.
+  - Allows Super Bomberman R 2 to go in-game.
+
 ## 1.1.1036 - 2023-09-29
 ### Fixed:
 - Fix audio renderer compressor effect.
