@@ -95,7 +95,7 @@ On the main menu, select "Local Play".
 
 Mario Strikers: Battle League
 ==========  
-**This game requires [a mod to bypass the intro crash](https://cdn.discordapp.com/attachments/835681932703563826/984843621272547328/cutscene_skip.7z).**
+**This game requires [a mod to bypass the intro crash](https://github.com/Ryujinx/Ryujinx/files/12786472/cutscene.skip.-.piplup.zip).**
 Right click the game > Open mods directory, and extract on the folder.
 
 On the main menu, select "Quick battle", then select "Local wireless".
