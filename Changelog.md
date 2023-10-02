@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1038 - 2023-10-02
+### Fixed:
+- Decrement nvmap reference count on surface flinger prealloc.
+  - Fixes a GuestProgramBrokeExecution crash in Sifu.
+
 ## 1.1.1037 - 2023-09-29
 ### Fixed:
 - Signal friends completion event and stub CheckBlockedUserListAvailability.
