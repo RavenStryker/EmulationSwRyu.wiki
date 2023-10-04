@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1039 - 2023-10-03
+### Fixed:
+- Implement textureSamples texture query shader instruction.
+  - Fixes an issue in Cocoon, though it's not known if this has a visible effect on the game.
+
 ## 1.1.1038 - 2023-10-02
 ### Fixed:
 - Decrement nvmap reference count on surface flinger prealloc.
