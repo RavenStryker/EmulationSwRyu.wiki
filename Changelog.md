@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1045 - 2023-10-06
+### Fixed:
+- Fix SPIR-V call out arguments regression.
+  - Fixes a regression from 1.1.1041 that caused rendering issues in Master Detective Archives: Rain Code, some UE4 games and possibly others.
+
 ## 1.1.1044 - 2023-10-05
 ### Fixed:
 - nuget: bump Microsoft.CodeAnalysis.CSharp from 4.6.0 to 4.7.0.
