@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1050 - 2023-10-09
+### Fixed:
+- Fix games freezing after initializing LDN 1021 times.
+  - Fixes a regression from 1.1.1026 that caused Pokémon Sword/Shield to softlock after 20 minutes. 
+
 ## 1.1.1049 - 2023-10-08
 ### Added:
 - Avalonia: Show aspect ratio popup options in status bar.
