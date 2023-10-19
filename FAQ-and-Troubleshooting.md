@@ -600,7 +600,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Crashing when trying to use local play: right click the game > `Cache Management` > `Open PPTC Directory`, delete the contents of the folder.
 
 ### Mario Strikers: Battle League
-- Crashing on boot: use [this mod](https://github.com/piplup55/switch-mods/raw/master/mario%20strike%20battle%20league/cutscene%20fix.7z) to bypass the intro video.
+- Crashing on boot: use [this mod](https://github.com/piplup55/switch-mods-cheats/raw/master/Mario%20Strikers%20Battle%20League/cutscene%20fix.7z) to bypass the intro video.
 
 ### Metroid Dread
 - Requires a [mod for disabling FXAA (1.0.0)](https://cdn.discordapp.com/attachments/495758692495523854/896240412107345960/Disable_FXAA.7z) to better increase the resolution in docked mode. This mod is not needed if running on handheld mode.
