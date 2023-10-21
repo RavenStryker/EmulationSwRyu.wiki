@@ -3,6 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1058 - 2023-10-21
+### Fixed:
+- Ava UI: Input Menu Refactor.
+  - Cleans up the Avalonia input settings window and code.
+  - Allows using platform-specific keys (such as the Win key).
+  - Allows for button names to be localized.
+
 ## 1.1.1057 - 2023-10-20
 ### Added:
 - Add "Create Shortcut" To app context menu.
