@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1059 - 2023-10-21
+### Fixed:
+- Revert "Ava UI: Input Menu Refactor" 
+  - Removes changes made in 1.1.1058.
+  - Should resolve issues with button values not appearing/saving correctly.
+
 ## 1.1.1058 - 2023-10-21
 ### Fixed:
 - Ava UI: Input Menu Refactor.
