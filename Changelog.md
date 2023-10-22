@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1060 - 2023-10-22
+### Fixed:
+- Fix NRE on shader gather operations with depth compare on macOS.
+  - Fixes a macOS crash in Luigi's Mansion 3.
+
 ## 1.1.1059 - 2023-10-21
 ### Fixed:
 - Revert "Ava UI: Input Menu Refactor" 
