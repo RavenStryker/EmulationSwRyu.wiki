@@ -663,6 +663,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 ### Super Mario Bros. Wonder
 - Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
+- Crashing on the LDN build: this game does **not ** have LDN. If you would like to play multiplayer over the internet, use Parsec.
+
 ### Super Mario Maker 2
 - Can’t connect to course world and download levels: you need a save file with the levels already loaded into it, as NSO is not supported.
 
