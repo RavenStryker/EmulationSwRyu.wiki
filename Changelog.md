@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1061 - 2023-10-22
+### Fixed:
+- Update to LibHac 0.19.0.
+  - Allows Cassette Beasts, DeepOne and Tiny Thor to go in-game.
+
 ## 1.1.1060 - 2023-10-22
 ### Fixed:
 - Fix NRE on shader gather operations with depth compare on macOS.
