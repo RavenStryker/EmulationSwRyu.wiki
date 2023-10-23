@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1062 - 2023-10-23
+### Fixed:
+- Fix the AOC manager using incorrect paths.
+  - Fixes a regression from 1.1.1061 that caused game files with DLC bundled in them to crash on boot.
+
 ## 1.1.1061 - 2023-10-22
 ### Fixed:
 - Update to LibHac 0.19.0.
