@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1064 - 2023-10-24
+### Fixed:
+- macOS: Use user-friendly macOS version string.
+  - Changes the displayed macOS version on logs to be the commonly used denomination, instead of the Darwin kernel version number.
+
 ## 1.1.1063 - 2023-10-24
 ### Fixed:
 - Fix loading tickets from a Sha256PartitionFileSystem.
