@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1063 - 2023-10-24
+### Fixed:
+- Fix loading tickets from a Sha256PartitionFileSystem.
+  - Fixes a regression from 1.1.1061 that caused certain game dumps to hang on boot.
+
 ## 1.1.1062 - 2023-10-23
 ### Fixed:
 - Fix the AOC manager using incorrect paths.
