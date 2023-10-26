@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1065 - 2023-10-25
+### Added:
+- Add ldn_mitm as a network client for LDN.
+  - Adds ldn_mitm as a multiplayer option. ldn_mitm allows for connecting to hacked Switch consoles via local network. 
+  - Contributes to upstreaming the closed-source LDN build.
+
 ## 1.1.1064 - 2023-10-24
 ### Fixed:
 - macOS: Use user-friendly macOS version string.
