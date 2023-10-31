@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1068 - 2023-10-31
+### Fixed:
+- Implement copy dependency for depth and color textures.
+  - Fixes shadow issues in Luigi's Mansion 3.
+
 ## 1.1.1067 - 2023-10-30
 ### Changed:
 - [HLE] Remove ServerBase 1ms polling.
