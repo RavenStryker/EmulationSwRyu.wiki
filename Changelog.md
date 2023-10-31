@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1067 - 2023-10-30
+### Changed:
+- [HLE] Remove ServerBase 1ms polling.
+  - Reduces the presence of ServerBase on CPU profiles, especially for games that aren't particularly busy. Actual impact in games untested.
+
+## 1.1.1066 - 2023-10-30
+### Fixed:
+- Skip some invalid texture flushes.
+  - Fixes a memory corruption crash in Neptunia GameMaker R:Evolution, allowing it to go in-game.
+
 ## 1.1.1065 - 2023-10-25
 ### Added:
 - Add ldn_mitm as a network client for LDN.
