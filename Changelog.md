@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1069 - 2023-11-01
+### Fixed:
+- Fix AddSessionObj NRE regression.
+  - Fixes a regression from 1.1.1067 that caused Baten Kaitos and Streets of Rage to crash after booting.
+
 ## 1.1.1068 - 2023-10-31
 ### Fixed:
 - Implement copy dependency for depth and color textures.
