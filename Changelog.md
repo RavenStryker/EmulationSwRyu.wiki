@@ -31,7 +31,8 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.1067 - 2023-10-30
 ### Changed:
 - [HLE] Remove ServerBase 1ms polling.
-  - Reduces the presence of ServerBase on CPU profiles, especially for games that aren't particularly busy. Actual impact in games untested.
+  - Reduces the presence of ServerBase on CPU profiles, especially for games that aren't particularly busy.
+  - Greatly reduces power usage on Mario Kart 8 Deluxe, possibly other games.
 
 ## 1.1.1066 - 2023-10-30
 ### Fixed:
