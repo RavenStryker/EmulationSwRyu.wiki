@@ -34,6 +34,10 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
   - Reduces the presence of ServerBase on CPU profiles, especially for games that aren't particularly busy.
   - Greatly reduces power usage on Mario Kart 8 Deluxe and other games.
 
+<details hidden>
+<summary>Older releases</summary>
+<br>
+
 ## 1.1.1066 - 2023-10-30
 ### Fixed:
 - Skip some invalid texture flushes.
@@ -1531,10 +1535,6 @@ Note that **not all of the macOS-specific changes have been upstreamed yet**; yo
 ### Fixed:
 - fix(mvk): resumeLostDevice.
   - Fixes MoltenVK crashes in Hyrule Warriors: Age of Calamity, Mario Strikers: Battle League and possibly other games.
-
-<details hidden>
-<summary>Older releases</summary>
-<br>
 
 ## 1.1.774 - 2023-05-09
 ### Fixed:
