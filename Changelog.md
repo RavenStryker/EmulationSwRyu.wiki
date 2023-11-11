@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+### 1.1.1074 - 2023-11-11
+### Fixed:
+- Ava UI: Add accelerator keys for Options and Help.
+  - Adds Alt+O for Options and Alt+H for Help shortcuts to the Avalonia UI.
+
 ## 1.1.1073 - 2023-11-11
 ### Fixed:
 - UI: Change default hide cursor mode to OnIdle.
