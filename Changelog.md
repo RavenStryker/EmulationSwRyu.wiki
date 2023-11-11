@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1073 - 2023-11-11
+### Fixed:
+- UI: Change default hide cursor mode to OnIdle.
+  - Mouse cursor will now be hidden on idle by default while a game is running. (Only affects new installs.)
+
 ## 1.1.1072 - 2023-11-07
 ### Fixed:
 - Force all exclusive memory accesses to be ordered on AppleHv.
