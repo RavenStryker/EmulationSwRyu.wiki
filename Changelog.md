@@ -3,7 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
-### 1.1.1074 - 2023-11-11
+## 1.1.1075 - 2023-11-11
+### Fixed:
+- Create Desktop Shortcut fixes.
+  - Fixes the application shortcuts not working when used by other software (such as Nvidia Game Experience).
+  - Fixes the shortcuts not working on macOS.
+
+## 1.1.1074 - 2023-11-11
 ### Fixed:
 - Ava UI: Add accelerator keys for Options and Help.
   - Adds Alt+O for Options and Alt+H for Help shortcuts to the Avalonia UI.
