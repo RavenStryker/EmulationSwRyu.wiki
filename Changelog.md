@@ -3,6 +3,10 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1085 - 2023-11-15
+### Fixed:
+- Fix flatpak not building after .NET 8.
+
 ## 1.1.1084 - 2023-11-15
 ### Fixed:
 - Migrate to .NET 8.
