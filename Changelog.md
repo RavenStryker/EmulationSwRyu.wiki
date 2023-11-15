@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1084 - 2023-11-15
+### Fixed:
+- Migrate to .NET 8.
+  - Migrates Ryujinx to the new .NET version.
+  - Improves performance slightly on almost every game. 
+
 ## 1.1.1083 - 2023-11-14
 ### Fixed:
 - Disable DMA GPU copy for block linear to linear copies.
