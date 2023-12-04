@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1098 - 2023-12-04
+### Fixed:
+- Implement support for multi-range buffers using Vulkan sparse mappings.
+  - Monster Hunter Rise: Sunbreak is now playable using Vulkan on Nvidia, AMD and Intel graphics cards. Apple Silicon GPUs and OpenGL still won't be able to run any updates newer than 3.9.1 for this game.
+
 ## 1.1.1097 - 2023-12-04
 ### Fixed:
 - ApplicationLibrary: Skip invalid symlinks.
