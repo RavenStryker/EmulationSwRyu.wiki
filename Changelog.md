@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1096 - 2023-12-04
+### Fixed:
+- Improve indication of emulation being paused by the User.
+  - On emulation pause, a "Paused" indicator will be added to the application title bar, and the pause will also be logged on the console and log files.
+
 ## 1.1.1095 - 2023-12-04
 ### Fixed:
 - editorconfig: Set default encoding to UTF-8.
