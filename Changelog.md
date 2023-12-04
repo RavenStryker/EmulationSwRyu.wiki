@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1097 - 2023-12-04
+### Fixed:
+- ApplicationLibrary: Skip invalid symlinks.
+  - Fixes a FileNotFoundException caused by attempting to run a game on the games list that is no longer in the specified games directory.
+
 ## 1.1.1096 - 2023-12-04
 ### Fixed:
 - Improve indication of emulation being paused by the User.
