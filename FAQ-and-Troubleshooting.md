@@ -434,7 +434,7 @@ Disable Ryujinx vsync and cap the framerate externally via your GPU driver setti
 As of **1.1.739**, frametimes are considerably smoother.
 
 ### • Fullscreen framerate is not as smooth as on windowed mode/G-Sync not working:
-On the Nvidia control panel, head to `Vulkan/OpenGL present method` and select `Prefer layered on DXGI Swapchain to enable GSync on a GSync-compatible monitor.
+On the Nvidia control panel, head to `Vulkan/OpenGL present method` and select `Prefer layered on DXGI Swapchain` to enable GSync on a GSync-compatible monitor.
 
 ![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/f697a9f5-2798-4391-910c-8b5dd3b4414b)
 
