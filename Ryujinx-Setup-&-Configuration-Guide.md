@@ -68,7 +68,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   A video card/GPU that supports OpenGL 4.5 or higher, or Vulkan.
 
--   Your Switch keys and either your [dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)) or recent game
+-   Your Switch keys and either your [dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide) or recent game
     cartridge untrimmed XCI
 
 -   Your dumped Nintendo Switch games or homebrew
