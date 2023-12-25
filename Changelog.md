@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1101 - 2023-12-25
+### Fixed:
+- Ava UI: Fix crash when clicking on a cheat's name.
+  - On the Avalonia GUI, fixes a crash caused by clicking on a cheat name in the cheats manager while the game is running.
+  - Fixes the game title disappearing from the cheats manager when accessing it while the game is running.
+
 ## 1.1.1100 - 2023-12-11
 ### Fixed:
 - [macOS] Correctly set filetypes in Info.plist.
