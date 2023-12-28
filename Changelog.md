@@ -3,6 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+
+
+## 1.1.1102 - 2023-12-27
+### Fixed:
+- Local Amiibo.json should be used if connection failed.
+  - Allows offline usage of Amiibo if the Amiibo.json file has been loaded before.
+
 ## 1.1.1101 - 2023-12-25
 ### Fixed:
 - Ava UI: Fix crash when clicking on a cheat's name.
