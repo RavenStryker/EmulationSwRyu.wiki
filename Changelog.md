@@ -3,7 +3,15 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1104 - 2024-01-03
+### Fixed:
+- Fix PPTC version string for firmware titles.
+  - Allows NSO Nintendo 64 games to work with firmware versions 13.0 and up.
 
+## 1.1.1103 - 2024-01-03
+### Fixed:
+- Add support for PermissionLocked attribute added on firmware 17.0.0.
+  - Allows NSO Nintendo 64 games to work with firmware version 17.0.
 
 ## 1.1.1102 - 2023-12-27
 ### Fixed:
