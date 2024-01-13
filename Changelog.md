@@ -3,6 +3,18 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1106 - 2024-01-12
+### Added:
+- Ava UI: RTL Language Support.
+  - On the Avalonia UI, adds support for languages that read right to left.
+  - Adds Hebrew as an option for UI language.
+
+## 1.1.1105 - 2024-01-12
+### Fixed:
+- Ava UI: Better Controller Applet.
+  - On the Avalonia UI, redesigns the controller applet to be clearer and easier to understand.
+  - Clicking "Open Settings Window" on the controller applet will now take you directly to input settings.
+
 ## 1.1.1104 - 2024-01-03
 ### Fixed:
 - Fix PPTC version string for firmware titles.
