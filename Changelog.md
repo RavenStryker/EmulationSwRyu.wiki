@@ -13,7 +13,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ### Fixed:
 - Fix Amiibo regression and some minor code improvements.
   - Fixes a regression introduced in 1.1.1102 that caused Amiibo functionality to not work if the Amiibo.json file didn't already exist, affecting mostly new Ryujinx installs.
-  - Makes the Amiibo functionality more robust agains certain exceptions.
+  - Makes the Amiibo functionality more robust against certain exceptions.
   - Related exceptions are now logged.
 
 ## 1.1.1107 - 2024-01-13
