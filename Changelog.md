@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1111 - 2024-01-16
+### Fixed:
+- Vulkan: Cache delegate for EndRenderPass.
+  - Small Vulkan optimization. No known visible changes in games.
+
 ## 1.1.1110 - 2024-01-14
 ### Fixed:
 - Fix vertex buffer size when switching between inline and state draw parameter.
