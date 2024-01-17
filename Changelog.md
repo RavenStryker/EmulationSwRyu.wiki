@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1112 - 2024-01-17
+### Fixed:
+- Ava UI: Update Ava & Friends.
+  - Updates all Avalonia-related dependencies. May fix some issues with the UI.
+
 ## 1.1.1111 - 2024-01-16
 ### Fixed:
 - Vulkan: Cache delegate for EndRenderPass.
