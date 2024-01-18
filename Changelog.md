@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1114 - 2024-01-18
+### Fixed:
+- Change shader cache init wait method.
+  - Code cleanup. No expected changes in games.
+
+## 1.1.1113 - 2024-01-18
+### Fixed:
+- Move most of signal handling to Ryujinx.Cpu project.
+  - Code cleanup, will help the upcoming ARM JIT. No expected changes in games.
+
 ## 1.1.1112 - 2024-01-17
 ### Fixed:
 - Ava UI: Update Ava & Friends.
