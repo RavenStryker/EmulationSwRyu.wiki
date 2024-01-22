@@ -25,7 +25,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.1118 - 2024-01-21
 ### Fixed:
 - Fix integer overflow on downsample surround to stereo.
-  - Fixes audio peaking and crakling with SDL2 backend on Shin Megami Tensei V, and likely other games that uses surround 5.1 output, when the connected audio device only supports stereo or mono.
+  - Fixes audio peaking and crackling with SDL2 backend on Shin Megami Tensei V, and likely other games that use surround 5.1 output, when the connected audio device only supports stereo or mono.
 
 ## 1.1.1117 - 2024-01-20
 ### Added:
