@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1126 - 2024-01-25
+### Fixed:
+- Deps: OpenTK Bump.
+  - Updates OpenTK dependencies. No expected changes in games.
+
 ## 1.1.1125 - 2024-01-24
 ### Added:
 - Implement SQSHL (immediate) CPU instruction.
