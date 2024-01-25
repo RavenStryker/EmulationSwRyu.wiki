@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1129 - 2024-01-25
+### Fixed:
+- nuget: bump Microsoft.IO.RecyclableMemoryStream from 2.3.2 to 3.0.0.
+  - Updates the Microsoft.IO.RecyclableMemoryStream dependency. No expected changes in games.
+
 ## 1.1.1128 - 2024-01-25
 ### Fixed:
 - nuget: bump Microsoft.CodeAnalysis.CSharp from 4.7.0 to 4.8.0.
