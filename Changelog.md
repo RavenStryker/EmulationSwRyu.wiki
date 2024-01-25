@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1131 - 2024-01-25
+### Fixed:
+- Horizon: Implement arp:r and arp:w services.
+  - Migrates arp:r and arp:w services to the Horizon project and updates them to reflect newest firmware changes. No expected changes in games.
+
 ## 1.1.1130 - 2024-01-25
 ### Fixed:
 - ssl: Work around missing remote hostname for authentication.
