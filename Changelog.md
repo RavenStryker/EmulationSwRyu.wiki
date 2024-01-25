@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1127 - 2024-01-25
+### Fixed:
+- Vulkan: Use staging buffer for temporary constants.
+  - May improve Vulkan performance slightly on some games.
+
 ## 1.1.1126 - 2024-01-25
 ### Fixed:
 - Deps: OpenTK Bump.
