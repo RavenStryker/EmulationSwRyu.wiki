@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1135 - 2024-01-25
+### Changed:
+- Use driver name instead of vendor name in the status bar for Vulkan.
+  - For instance, the status bar will display "RADV" instead of just "AMD" on Linux when using the RADV driver.
+
 ## 1.1.1134 - 2024-01-25
 ### Fixed:
 - nuget: bump System.Drawing.Common from 8.0.0 to 8.0.1.
