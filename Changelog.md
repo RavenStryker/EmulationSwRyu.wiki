@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1136 - 2024-01-25
+### Added:
+- Ava UI: Mod Manager.
+  - Adds a mod manager to the Avalonia UI. To access it, right click on a game and click on "Manage Mods".
+
 ## 1.1.1135 - 2024-01-25
 ### Changed:
 - Use driver name instead of vendor name in the status bar for Vulkan.
