@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1139 - 2024-01-26
+### Fixed:
+- Allow skipping draws with broken pipeline variants on Vulkan.
+  - Fixes a crash on macOS in Fire Emblem: Three Houses, triggered by using the "Divine Pulse" ability.
+
 ## 1.1.1138 - 2024-01-26
 ### Fixed:
 - Ava UI: Mod Manager Fixes.
