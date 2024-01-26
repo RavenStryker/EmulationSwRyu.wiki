@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1137 - 2024-01-25
+### Added:
+- Fs: Log when Commit fails due to PathAlreadyInUse.
+  - Adds a logging message for situations where files that the emulator needs to access are being used by another process. Meant to help with troubleshooting.
+
 ## 1.1.1136 - 2024-01-25
 ### Added:
 - Ava UI: Mod Manager.
