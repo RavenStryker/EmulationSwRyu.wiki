@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1141 - 2024-01-27
+### Fixed:
+- infra: Reformat README.md & add new generic Mako workflow.
+  - No expected changes to emulator functionality.
+
 ## 1.1.1140 - 2024-01-26
 ### Fixed:
 - nuget: bump NetCoreServer from 7.0.0 to 8.0.7.
