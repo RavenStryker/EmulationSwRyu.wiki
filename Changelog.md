@@ -3,6 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+
+## 1.1.1190 - 2024-02-11
+### Changed:
+- Force add linux-x64 apphost in flathub nuget source
+  - Some misc changes to handle deployment on flatpak for arm64.
+
+
 ## 1.1.1189 - 2024-02-11
 ### Changed:
 - Restore Nuget packages for linux-arm64 for Flatpak
