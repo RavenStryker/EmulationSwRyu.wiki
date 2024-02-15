@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1197 - 2024-02-15
+### Fixed:
+- Implement X8Z24 texture format.
+  - Fixes some lighting issues on Tomb Raider I-III Remastered.
+
 ## 1.1.1196 - 2024-02-15
 ### Fixed:
 - Fix PermissionLocked check on UnmapProcessCodeMemory.
