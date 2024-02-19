@@ -3,6 +3,10 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1203 - 2024-02-19
+### Fixed:
+- Avalonia: Fix gamescope once and for all.
+  - Fixes Avalonia context menus not showing on the Steam Deck's gaming mode.
 
 ## 1.1.1202 - 2024-02-17
 ### Fixed:
