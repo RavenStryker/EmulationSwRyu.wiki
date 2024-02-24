@@ -3,6 +3,15 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1213 - 2024-02-23
+### Fixed:
+- nuget: bump System.Drawing.Common from 8.0.1 to 8.0.2.
+  - Dependency update. No expected user-facing changes.
+
+## 1.1.1212 - 2024-02-23
+### Fixed:
+- IPC code gen improvements.
+  - Code cleanup. No expected changes in games.
 
 ## 1.1.1211 - 2024-02-22
 ### Fixed:
