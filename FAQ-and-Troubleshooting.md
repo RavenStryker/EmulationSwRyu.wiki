@@ -129,9 +129,9 @@ Right click the game > `Open Mods Directory`. Extract your mods here. Folder str
 ### **__• How do I install cheats for a game?__**
 Right click the game > `Open Mods Directory`. Create a folder named `Cheats`, and inside it, create a .txt file with the first 16 characters of the game version’s build ID as the file name. The BID is usually mentioned somewhere in the same page as the cheats themselves, but if you can't find it, it can be obtained from the cheat manager. 
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/450bcad1-9e58-4088-889d-3b2ef3d8809c)
+![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/181d9ab3-7a20-49fa-b6b8-1f8dc8d62e17)
 
-![imagen](https://github.com/Ryujinx/Ryujinx/assets/79612681/6e19faa8-6368-4e3b-b66c-0cec33b465c5)
+![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/1f46d557-b962-4168-abaa-9b58ac66c350)
 
 Open the .txt file and add your cheats into it. Afterwards, right click the game > `Manage Cheats` and enable the ones you want to use. You can also manage them during gameplay by going into `Actions` > `Manage Cheats`.
 
