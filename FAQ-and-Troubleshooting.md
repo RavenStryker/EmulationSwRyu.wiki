@@ -58,7 +58,7 @@ Follow the Ryujinx Setup & Configuration Guide:[ https://github.com/Ryujinx/Ryuj
 If you are still having trouble, please visit a support channel on our [Discord Server](https://discord.gg/VkQYXAZ) and we will be happy to assist.
 
 ### **__• How do I add games to Ryujinx?__**
-Add a games directory in `Settings` > `General` > `Game Directories` > `Add`.
+Add a games directory in `Settings` > `User Interface` > `Game Directories` > `Add`.
 
 ![games directory](https://github.com/Ryujinx/Ryujinx/assets/79612681/cd3091c3-1423-4f68-9389-cc4b8e9114ad)
 
