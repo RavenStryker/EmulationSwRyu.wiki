@@ -156,6 +156,9 @@ As of 1.1.1217, Avalonia has become the default UI.
 ### **__• Does Avalonia autoupdate?__**
 Yes.
 
+### **__• How do I update the emulator?__**
+Click on `Help` then `Check for Updates`.
+
 ### **__• How do I report a bug?__**
 If you've found a bug, please first make sure it's not been reported on the [main issue tracker](https://github.com/Ryujinx/Ryujinx/issues) or on the [game compatibility list](https://github.com/Ryujinx/Ryujinx-Games-List/issues). Then post a comment in the game's compatibility entry with a screenshot, a log and a save file, along with an explanation on how to reproduce the issue. This allows our developers to quickly look into bugs, without having to worry about how to reproduce them.
 
