@@ -148,7 +148,7 @@ Open the .txt file and add your cheats into it. Afterwards, right click the game
 There are also hotkeys for increasing and decreasing resolution scaling, and increasing and decreasing sound volume, but they are unbound by default. Most of these are exposed and configurable in the Avalonia UI, and there's an [open pull request](https://github.com/Ryujinx/Ryujinx/pull/4503) to add the remaining ones.
 
 ### **__• What is Avalonia?__**
-Avalonia is a user interface framework. We have been developing a new Avalonia-based UI for quite some time now, and we plan to completely replace the current one with it once it’s mature enough.
+Avalonia is a user interface framework. We have been developing a new Avalonia-based UI for quite some time now, and we plan to completely remove the old GTK UI soon.
 
 ### **__• Where can I try this Avalonia thing?__**
 As of 1.1.1217, Avalonia has become the default UI.
