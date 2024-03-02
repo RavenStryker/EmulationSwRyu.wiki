@@ -60,7 +60,7 @@ If you are still having trouble, please visit a support channel on our [Discord 
 ### **__• How do I add games to Ryujinx?__**
 Add a games directory in `Settings` > `General` > `Game Directories` > `Add`.
 
-![image](https://user-images.githubusercontent.com/79612681/232951500-de3b9557-b382-4855-a51a-58898846eee0.png)
+![games directory](https://github.com/Ryujinx/Ryujinx/assets/79612681/cd3091c3-1423-4f68-9389-cc4b8e9114ad)
 
 The games don’t have to show up on the window where you are selecting the folder, as it’s looking for folders, not game files.
 
