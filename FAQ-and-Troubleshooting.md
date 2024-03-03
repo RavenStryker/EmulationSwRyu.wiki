@@ -126,7 +126,7 @@ Right click the game > `Open Mods Directory`. Extract your mods here. Folder str
 
 ![image3](https://user-images.githubusercontent.com/79612681/232947929-2532b894-5c3f-4924-a4c8-0114bc2dfd6d.png)
 
-Afterwards, right click the game and click on `Open Mod Manager` to ensure that the mods are enabled before playing.
+Afterwards, right click the game and click on `Manage Mods` to ensure that the mods are enabled before playing.
 
 ![mod manager](https://github.com/Ryujinx/Ryujinx/assets/79612681/eb004241-a52e-4127-9acd-e9e1aa1539b0)
 
