@@ -273,7 +273,7 @@ It can also be that a P2P connection was not formed and you’re connecting via 
 If you’re playing Super Smash Bros. Ultimate, the game has latency baked into it and pretty bad netcode. Most Smash players use Parsec instead of LDN to play together, so you could try that instead.
 
 ### **__• What does LDN stand for?__**
-Nobody actually knows, but our best guess is “Local Direct Network”. Nintendo internally refer to local wireless functionality as “LDN”, but the full name is never used.
+Nobody actually knows, but our best guess is “Local Direct Network” or "Local Distance Network". Nintendo internally refer to local wireless functionality as “LDN”, but the full name is never used.
 
 ### **__• Can I make Ryujinx into a portable install?__**
 Yes! See the [portable mode quick reference guide](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#portable-mode).
