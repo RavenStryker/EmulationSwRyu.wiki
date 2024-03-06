@@ -35,7 +35,7 @@ you may use the [nxdumptool homebrew](https://github.com/DarkMatterCore/nxdumpto
 1. To play in 4K/higher resolutions than the Switch.
 2. Allows multiple different controllers to be used.
 3. Smoother/higher FPS with good enough hardware.
-4. Play over the internet without the need to pay a subscription with LDN.
+4. Play over the internet with LDN on games that support local wireless.
 5. Modding games is faster and easier than on Switch.
 6. Don't need a capture card to stream or record.
 7. Easily use older updates of games you've dumped before if something you want gets patched.
