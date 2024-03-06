@@ -19,7 +19,7 @@ Press `CTRL+F` or `F3` and search for any keywords or errors you may be interest
 **We do not support piracy.** It is forbidden to request copyrighted content (Firmware/Games/Keys/Shaders) on our repositories or on the Ryujinx Discord.
 
 ### **• Do I need a Switch to use this emulator?**
-Ryujinx emulator is capable of running many homebrew applications, and can be a crucial tool in the development and debugging of homebrew applications and games. To play commercial games, you will need access to a Switch compatible with custom firmware, which will enable you to dump your system firmware, keys and legally purchased games.
+Ryujinx emulator is capable of running many homebrew applications, and can be a crucial tool in the development and debugging of homebrew applications and games. To play commercial games, you will need access to a Switch compatible with custom firmware (CFW), which will enable you to dump your system firmware, keys and legally purchased games.
 
 ### **__• What does "dumping" mean?__**
 In this context, to dump files is to transfer them from your hacked Nintendo Switch to your PC, using either a microSD card or a USB-C cable.
