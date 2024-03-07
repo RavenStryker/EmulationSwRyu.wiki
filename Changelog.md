@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1218 - 2024-03-07
+### Added:
+- Add title of game to screenshot text.
+  - Ryujinx screenshot filenames will now contain the application title.
+
 ## 1.1.1216-1.1.1217 - 2024-03-02
 ### Changed:
 - infra: Make Avalonia the default UI.
