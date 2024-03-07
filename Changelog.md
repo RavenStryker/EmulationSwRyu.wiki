@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1219 - 2024-03-07
+### Changed:
+- UI: Reduce minimum window size to 800x500.
+  - Allows the emulator window to be resized down to a minimum of 800x500.
+
 ## 1.1.1218 - 2024-03-07
 ### Added:
 - Add title of game to screenshot text.
