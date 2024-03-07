@@ -658,7 +658,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - To play the special event raids for Pikachu, Charizard, Greninja, Iron Leaves, Walking Wake, Scrumbling Jumblo, Poffin McGuffin etc: you can inject them into your save file using pkhex. They will also not be tied to a timeframe if you do this, which means you can do any of them at any moment.
 
 ### Pokémon Sword/Pokémon Shield
-- LAN mode in this game doesn’t work for everyone; if you can’t get it to work despite doing everything correctly, chances are you won’t be able to. The reason it works only for some is unknown and hasn’t been found despite thorough tests.
+- LAN mode doesn’t work: it's been reported that players must update their Wild Area news files via pkhex for LAN mode to work properly. 
 
 ### Sonic Frontiers
 - Flashing textures: only happens on AMD GPUs on Windows, it’s not an issue on Linux with Mesa drivers.
