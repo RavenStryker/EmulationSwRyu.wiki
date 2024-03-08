@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1220 - 2024-03-07
+### Fixed:
+- LightningJit: Disable some cache ops and CTR_EL0 access on Windows Arm.
+  - Allows LightningJit to work on Windows ARM systems.
+
 ## 1.1.1219 - 2024-03-07
 ### Changed:
 - UI: Reduce minimum window size to 800x500.
