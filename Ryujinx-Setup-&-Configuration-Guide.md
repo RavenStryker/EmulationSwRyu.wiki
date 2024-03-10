@@ -313,10 +313,9 @@ https://github.com/Atmosphere-NX/Atmosphere/blob/master/docs/features/cheats.md
 
 ## Installation of Atmosphere Cheats
 
-Two good places to acquire Atmosphere cheats are:
+A good place to acquire Atmosphere cheats is:
 
 - https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts/tree/master/Cheats (general switch cheats)
-- https://yuzu-emu.org/wiki/switch-mods/ (emulator-specific mods such as high FPS, ultrawide, etc...)
 
 Inside the cheat `zip`, `rar`, or other archive format, there is usually a file structure like this:
 
