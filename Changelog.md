@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1224 - 2024-03-11
+### Fixed:
+- Passthrough mouse for win32.
+  - Should fix touchscreen controls on games not working on the Avalonia UI on Windows systems.
+
 ## 1.1.1223 - 2024-03-10
 ### Fixed:
 - Fix lost copy and swap problem on shader SSA deconstruction.
