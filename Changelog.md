@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1228 - 2024-03-13
+### Fixed:
+- Ava UI: Update Ava.
+  - Updates the Avalonia package to v11.0.10. 
+
 ## 1.1.1227 - 2024-03-13
 ### Fixed:
 - infra: Fix updater for old Ava users.
