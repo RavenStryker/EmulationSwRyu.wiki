@@ -722,9 +722,9 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Audio issues seem to appear on slower CPUs.
 
 ### The Legend of Zelda: Tears of the Kingdom
-- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use a [30fps mod (works for all versions)](https://cdn.discordapp.com/attachments/835681932703563826/1112538235957149787/30fps_stable_static_totk.rar) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
+- 20fps lock: if the game can’t hold 30fps, it will lock to 20. This is how the game works on Switch. You can use the dynamic fps mod included with [Ultracam](https://gamebanana.com/mods/480138) to stop this from happening. As of **1.1.802**, this should happen much less frequently.
 
-- Blurry graphics: the game uses both FSR and FXAA, which don't work that well with resolution scaling. You can use [this mod (works for 1.1.0, 1.1.1 and 1.1.2)](https://cdn.discordapp.com/attachments/835681932703563826/1112917867206299680/1080p_Disable_FSR_FXAA_v1.1.0-1.1.2.rar) to workaround the issue; it removes both FSR and FXAA and makes the game render at 1080p, instead of the usual 900p docked. You can then set Ryujinx to 2x resolution for 4k and/or enable the emulator's own antialiasing to improve the image quality further.
+- Blurry graphics: the game uses both FSR and FXAA, which don't work that well with resolution scaling. You can use the mods included with [Ultracam](https://gamebanana.com/mods/480138) to workaround the issue.
 
 - Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
@@ -736,11 +736,11 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Infinite saving/loading: close any programs that could be accessing your save and restart explorer.exe in Windows task manager. 
 
-- Fast cutscenes/no audio/softlocking/black screen on power selector: don't use the 60fps mod, it has too many issues.
+- Fast cutscenes/no audio/softlocking/black screen on power selector: don't use outdated 60fps mods, use the dynamic fps mod from [Ultracam](https://gamebanana.com/mods/480138) as specified above.
 
 - Rainbow corruption all over the landscape: you have a Polaris (AMD RX 500/400) GPU. Use Linux or buy a functional card.
 
-- Sky islands have a weird outline: this is an upscaling issue. It doesn't happen at native resolution.
+- Sky islands have a weird outline: this is an upscaling issue. There exist mods that work around this. [Ultracam](https://gamebanana.com/mods/480138) may also include resolution mods which will increase the native resolution of the game
 
 ### The World Ends With You -Final Remix-
 - Can’t defeat Pig Samba enemy that is asleep: `Actions` > `Simulate Wake-up Message`
