@@ -740,7 +740,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Rainbow corruption all over the landscape: you have a Polaris (AMD RX 500/400) GPU. Use Linux or buy a functional card.
 
-- Sky islands have a weird outline: this is an upscaling issue. There exist mods that work around this. [Ultracam](https://gamebanana.com/mods/480138) may also include resolution mods which will increase the native resolution of the game
+- Sky islands have a weird outline: this is an upscaling issue. There exist mods that work around this. [Ultracam](https://gamebanana.com/mods/480138) also includes resolution mods which will increase the native resolution of the game; those can be used instead of the Ryujinx upscaler.
 
 ### The World Ends With You -Final Remix-
 - Can’t defeat Pig Samba enemy that is asleep: `Actions` > `Simulate Wake-up Message`
