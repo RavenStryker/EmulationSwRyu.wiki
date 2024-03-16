@@ -21,4 +21,5 @@ Xcode seems to be more willing to harness an application properly if it's nomina
 * plist frame capture / metal api validation settings
 * debug mvk substitution
 * settings (software mem, hv, etc)
+* SIGUSR1
   
