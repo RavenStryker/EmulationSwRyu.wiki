@@ -1,5 +1,5 @@
 
-This is an assortment of the most common questions and issues Ryujinx users are having as of September 2023.
+This is an assortment of the most common questions and issues Ryujinx users are having as of this document's latest revision date.
 
 Press `CTRL+F` or `F3` and search for any keywords or errors you may be interested in. If your question, error or issue is not addressed here, please [join Discord](https://discord.gg/ryujinx) and we’ll answer it there, and perhaps add it to this page.
 
