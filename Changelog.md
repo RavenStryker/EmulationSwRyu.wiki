@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1240 - 2024-03-20
+### Fixed:
+- New Crowdin updates.
+  - Updates the Avalonia UI translations and adds Arabic and Thai languages.
+
 ## 1.1.1239 - 2024-03-16
 ### Fixed:
 - nuget: bump Microsoft.CodeAnalysis.CSharp from 4.8.0 to 4.9.2.
