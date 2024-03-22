@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1242 - 2024-03-21
+### Fixed:
+- Updates the default value for BufferedQuery.
+  - Fixes RDNA3 graphics cards (RX 7000 series) freezing on some UE4 games, such as Shin Megami Tensei V.
+
 ## 1.1.1241 - 2024-03-21
 ### Fixed:
 - [UI] Fix Display Name Translations & Update some Chinese Translations.
