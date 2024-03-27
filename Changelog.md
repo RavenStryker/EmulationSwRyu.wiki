@@ -4,7 +4,7 @@ All updates to the Ryujinx official master build will be documented in this file
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
 ## 1.1.1247 - 2024-03-26
-CPU/GPU/HLE/KERNEL:
+### Added:
 - Implement host tracked memory manager mode.
   - Changes host memory manager modes on ARM to a better tailored version for ARM systems with 16KB page sizes.
   - On macOS, fixes:
