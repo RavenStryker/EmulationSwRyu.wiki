@@ -11,7 +11,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.1244 - 2024-03-23
 ### Fixed:
 - New gamecard icons.
-  - Changes gamecard icons displayed on Discord.
+  - Changes gamecard icons displayed on the games list for applications without icons.
 
 ## 1.1.1243 - 2024-03-23
 ### Fixed:
