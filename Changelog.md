@@ -3,6 +3,21 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1245 - 2024-03-26
+### Fixed:
+- Disable push descriptors for Intel ARC GPUs on Windows.
+  - Fixes Intel Arc graphics cards crashing on several games since 1.1.1198.
+
+## 1.1.1244 - 2024-03-23
+### Fixed:
+- New gamecard icons.
+  - Changes gamecard icons displayed on Discord.
+
+## 1.1.1243 - 2024-03-23
+### Fixed:
+- Add a few missing locale strings on Avalonia.
+  - Makes more UI elements localizable.
+
 ## 1.1.1242 - 2024-03-21
 ### Fixed:
 - Updates the default value for BufferedQuery.
