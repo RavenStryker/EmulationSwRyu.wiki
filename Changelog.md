@@ -3,6 +3,12 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+
+## 1.1.1249 - 2024-04-02
+### Fixed:
+- New Crowdin updates.
+  - Updates Avalonia GUI localizations with the latest changes from Crowdin.
+
 ## 1.1.1248 - 2024-03-27
 ### Changed:
 - UI: Friendly driver name reporting.
