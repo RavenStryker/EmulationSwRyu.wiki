@@ -3,6 +3,10 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1250 - 2024-04-03
+### Fixed:
+- Stop clearing Modified flag on DiscardData.
+  - Fixes a regression from 1.1.1024 which sank character models into the ground in Easy Come Easy Golf.
 
 ## 1.1.1249 - 2024-04-02
 ### Fixed:
