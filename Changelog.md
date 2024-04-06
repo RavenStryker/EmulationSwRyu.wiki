@@ -3,6 +3,16 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1254 - 2024-04-05
+### Fixed:
+- ts: Migrate service to Horizon project.
+  - Allows nx-hbmenu to boot.
+
+## 1.1.1253 - 2024-04-05
+### Fixed:
+- Ignore diacritics on game search.
+  - When searching on the games list, allows "pokemon" to display Pokémon games, for instance.
+
 ## 1.1.1252 - 2024-04-05
 ### Fixed:
 - Add missing ModWindowTitle locale key.
