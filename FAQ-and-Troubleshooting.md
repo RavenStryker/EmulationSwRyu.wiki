@@ -599,7 +599,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Do not use the “No DoF” mod available for this game, as it causes it to hang.
 
 ### Luigi’s Mansion 3
-- Requires a [mod for disabling dynamic resolution](https://github.com/Ryujinx/Ryujinx/files/14937264/Disable-Dynamic-Resolution.zip) and running on game version 1.0.0 in order to attain the best possible performance.
+- Requires a [mod for disabling dynamic resolution](https://github.com/Ryujinx/Ryujinx/files/14937306/Disable-Dynamic-Resolution.zip) and running on game version 1.0.0 in order to attain the best possible performance.
 
 ### Mario Kart 8 Deluxe
 - Crashing every other boot: select a default Mii. Having a custom Mii selected will crash every second time the game is launched.
