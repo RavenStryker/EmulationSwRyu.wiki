@@ -697,10 +697,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Stuck on infinite loading when creating local play match: Skyline blocks LDN connectivity, which means you can’t play LDN with mods unless every player attaches a Skyline logger, which disables this blocker. Alternatively, as mentioned above, use [Parsec](https://parsec.app/).
 
-- Black screen/softlock when using mods: disable guest internet access.
-
-- ARCropolis mods not working after 1.1.978: save [THIS FILE](https://cdn.discordapp.com/attachments/410208534861447170/1139219391611949096/legacy_discovery) to `[your ryujinx directory]/sdcard/ultimate/arcropolis/config/[some numbers]/[some numbers]/`. Image for reference: 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/fa939b48-a1cc-4e26-8297-1d0ba49f1fb0)
+- Black screen/softlock on boot when using mods: disable guest internet access.
 
 ### Taiko no Tatsujin
 - Crashing after accepting User Agreement: you need to accept the first User License agreement and **not** accept the second Data Analysis Policy to launch the game.
