@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1281 - 2024-04-15
+### Fixed:
+- Fix crash when changing controller config.
+  - Fixes a crash that occurred when switching from an input device without motion (i.e. a keyboard) to a controller with motion support while a game is running. 
+
 ## 1.1.1280 - 2024-04-14
 ### Fixed:
 - Texture loading: reduce memory allocations.
