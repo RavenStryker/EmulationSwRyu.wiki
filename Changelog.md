@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1280 - 2024-04-14
+### Fixed:
+- Texture loading: reduce memory allocations.
+  - Code cleanup. No expected user-facing changes. 
+
 ## 1.1.1279 - 2024-04-11
 ### Fixed:
 - Account for swapchain image count change after re-creation.
