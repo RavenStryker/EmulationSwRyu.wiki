@@ -1,3 +1,3 @@
 ## macOS
 
-- [Metal Frame Capture](Developer-Guides/Metal-Frame-Capture)
+- [Metal Frame Capture](https://github.com/Ryujinx/Ryujinx/wiki/Metal-Frame-Capture)
