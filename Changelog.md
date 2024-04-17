@@ -3,6 +3,13 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1282 - 2024-04-17
+### Fixed:
+- Ava UI: Input Menu Refactor.
+  - Refactors the input menu code.
+  - Platform-specific keys (for instance, the Windows key) will now display properly when a button is bound to them.
+  - Allows keys to be localized.
+
 ## 1.1.1281 - 2024-04-15
 ### Fixed:
 - Fix crash when changing controller config.
