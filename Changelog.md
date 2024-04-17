@@ -1060,7 +1060,7 @@ If you need to access logs before this is fixed, they will be in a folder next t
 
 ## 1.1.1086 - 2023-11-15
 ### Fixed:
-- chore: Update OpenTK to 4.8.1 :
+- chore: Update OpenTK to 4.8.1.
   - Updates the OpenTK dependency. No expected changes to emulator functionality.
 
 ## 1.1.1085 - 2023-11-15
