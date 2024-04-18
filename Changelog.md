@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1283 - 2024-04-18
+### Fixed:
+- Update "SixLabors.ImageSharp" to fix vulnerabilities.
+  - Updates the SixLabors.ImageSharp dependency. No expected user-facing changes.
+
 ## 1.1.1282 - 2024-04-17
 ### Fixed:
 - Ava UI: Input Menu Refactor.
