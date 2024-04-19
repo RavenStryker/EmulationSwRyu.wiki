@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1287 - 2024-04-19
+### Fixed:
+- chore: remove repetitive words.
+  - Code cleanup. No expected user-facing changes. 
+
 ## 1.1.1286 - 2024-04-19
 ### Fixed:
 - Do not compare Span<T> to 'null' or 'default'.
