@@ -1,5 +1,4 @@
-This article assumes you have already **[hacked your Nintendo Switch](https://nh-server.github.io/switch-guide/)** and **[dumped your Nintendo Switch keys](https://github.com/Ryujinx/Ryujinx/wiki/Keys)**
-(prod.keys) and firmware file(s). 
+This article assumes you have already **[hacked your Nintendo Switch](https://nh-server.github.io/switch-guide/)** and **[dumped your Nintendo Switch keys](https://github.com/Ryujinx/Ryujinx/wiki/Keys)** (prod.keys) and firmware file(s).
 
 This guide illustrates using a
 properly dumped recent game cartridge as an untrimmed XCI file to
