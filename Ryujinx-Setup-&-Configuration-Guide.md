@@ -74,7 +74,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   Windows 10.0.17134 or higher / macOS 12 / Any modern linux distribution (see dependencies)
 
-A recommended baseline system (native resolution and framerate) would look something like:
+A recommended **baseline** system (native resolution and framerate) would look something like:
 
 - CPU: Ryzen 5 3600
 - RAM: 16GB DDR4
