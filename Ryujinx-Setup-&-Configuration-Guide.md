@@ -115,8 +115,8 @@ By default Ryujinx will use `%appdata%/Ryujinx` (or the equivalent application d
 2.  Navigate to where you extracted the *Ryujinx* files, and
     double-click on *Ryujinx.exe*. This will launch the emulator and you
     will be met with the following message (don't worry; this is
-    normal!):\
-    ![image](![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/8581e188-2ac7-479f-ab49-f72034d4071e))
+    normal!
+    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/8581e188-2ac7-479f-ab49-f72034d4071e)
 
 3.  Click *OK* on the warning box.\
     Now that *Ryujinx* has been launched, the proper folders have been
