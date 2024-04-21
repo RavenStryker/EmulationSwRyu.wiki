@@ -103,18 +103,20 @@ copy the command into your terminal emulator of choice and execute it
 Initial Setup - Placement of prod.keys
 ======================================
 
-**Ryujinx supports [portable mode!](#portable-mode) If you set up portable mode, note that any time the %appdata% folder is referenced in the guide below, it is referring to your custom data folder.**
+By default Ryujinx will use `%appdata%/Ryujinx` (or the equivalent application data folder on Linux/macOS) to store all of it's permanent files. This includes firmware, save files, shader caches and other configuration. If you wish Ryujinx to be fully self-contained you may use [portable mode!](#portable-mode)
 
 
 1.  Now that you've downloaded the *Ryujinx* archive, open it and
-    extract the contents of the publish folder onto your hard drive in
-    the location of your choice.
+    extract the contents of the publish folder onto your drive in
+    the location of your choice. We recommend against using your desktop 
+    or the root of any drive as these can sometimes be protected.
+
 
 2.  Navigate to where you extracted the *Ryujinx* files, and
     double-click on *Ryujinx.exe*. This will launch the emulator and you
     will be met with the following message (don't worry; this is
     normal!):\
-    ![image](https://user-images.githubusercontent.com/62343878/86277688-5ee76b80-bb94-11ea-9c51-0f5ba153371b.png)
+    ![image](![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/8581e188-2ac7-479f-ab49-f72034d4071e))
 
 3.  Click *OK* on the warning box.\
     Now that *Ryujinx* has been launched, the proper folders have been
