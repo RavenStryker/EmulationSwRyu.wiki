@@ -98,7 +98,7 @@ copy the command into your terminal emulator of choice and execute it
 `sudo dnf install SDL2-devel openal-soft`
 
 **MacOS**
-
+- macOS 12 Monterey or latest (recommended) installed.
 
 Initial Setup - Placement of prod.keys
 ======================================
