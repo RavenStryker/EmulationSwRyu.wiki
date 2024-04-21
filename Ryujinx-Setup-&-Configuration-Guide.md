@@ -151,7 +151,8 @@ dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryuji
     ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/405afd16-9e0a-4911-a82f-575dc8939e36)\
     This brings up the "Choose the firmware file to open" window.\
     \
-   ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/31f96cd4-f230-4466-91d4-8671587e7bc2)
+    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/fc03f9eb-1210-41be-ab7b-b9ee4f1fce98)
+
 
 3.  Using the *Ryujinx* window, navigate to the location of your dumped
     XCI file and click *Open*. You will be asked to confirm whether you
