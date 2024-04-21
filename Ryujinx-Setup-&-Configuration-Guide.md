@@ -148,10 +148,10 @@ dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryuji
 
 2.  Now that *Ryujinx* is open, click *Tools \> Firmware \> Install from
     XCI/ZIP*\
-    ![image](https://user-images.githubusercontent.com/62343878/86277870-aec63280-bb94-11ea-8932-df14c870e25c.png)\
+    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/405afd16-9e0a-4911-a82f-575dc8939e36)\
     This brings up the "Choose the firmware file to open" window.\
     \
-    ![image](https://user-images.githubusercontent.com/62343878/86277923-c69db680-bb94-11ea-99ab-2d8c7ea74e0e.png)
+   ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/31f96cd4-f230-4466-91d4-8671587e7bc2)
 
 3.  Using the *Ryujinx* window, navigate to the location of your dumped
     XCI file and click *Open*. You will be asked to confirm whether you
@@ -159,16 +159,13 @@ dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryuji
     as new as the firmware you are installing!\
     (Your firmware version number may vary)\
     \
-    ![image](https://user-images.githubusercontent.com/62343878/86277970-db7a4a00-bb94-11ea-9142-2616ed6e742b.png)
+    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/804c398c-3b2b-446f-aabd-8e7129bec19e)
+
 
 4.  Click *Yes*. You will see a message that the firmware is
-    installing:\
-    \
-    ![image](https://user-images.githubusercontent.com/62343878/86278026-ee8d1a00-bb94-11ea-98ab-a45d9d4ca48c.png)
-\
-    \
-    and was successfully installed:\
-    ![image](https://user-images.githubusercontent.com/62343878/86278058-fcdb3600-bb94-11ea-861f-866a13dbefdb.png)
+    installing and was successfully installed:\
+    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/155c02c5-dd0d-4888-a94b-23eabff84821)
+
 
 5.  Click *OK*. If all went well, you will now see your firmware version
     listed as the "System Version" in the bottom right hand corner of
