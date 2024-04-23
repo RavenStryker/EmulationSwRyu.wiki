@@ -15,7 +15,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 
 ## 1.1.1290 - 2024-04-21
 ### Fixed:
-- implement MemoryManagerHostTracked.GetReadOnlySequence().
+- Implement MemoryManagerHostTracked.GetReadOnlySequence().
   - Fixes a regression from 1.1.1289 that caused games on macOS to crash on boot. 
 
 ## 1.1.1289 - 2024-04-21
