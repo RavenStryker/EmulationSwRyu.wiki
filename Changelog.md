@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1295 - 2024-04-29
+### Fixed:
+- Fix Alt key appearing as Control in settings menus.
+  - Fixes an issue where the "Alt" key would display on the UI as "Control" when bound.
+
 ## 1.1.1294 - 2024-04-28
 ### Fixed:
 - Fix cursor states on Windows.
@@ -15,6 +20,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ### Fixed:
 - Fix direct keyboard not working when using a controller.
   - Allows the Ultracam benchmark tool for The Legend of Zelda: Tears of the Kingdom to be used without setting a keyboard as the controller. 
+  - Allows Deltarune, Undertale, SpongeBob SquarePants: The Cosmic Shake, and likely other games to be played with direct keyboard controls.
 
 ## 1.1.1292 - 2024-04-28
 ### Fixed:
