@@ -70,7 +70,7 @@ If after selecting the correct game directory your games still do not show up on
 All of these controllers are supported natively. Simply head to `Options` > `Settings` > `Input` > `Player 1` > `Configure`, select your gamepad from the `Input Device` dropdown, click `Load` top right, then click `Save`.
 
 ### **__• How can I use dual joycons on Ryujinx?__**
-You need [Betterjoy](https://github.com/Davidobot/BetterJoy) for the joycon pair to show up on Ryujinx (they will be an "Xbox" controller under input devices) and [HidHide](https://github.com/ViGEm/HidHide) to hide the single joycons from Ryujinx, so they don’t conflict with the new controller created by Betterjoy.
+You need [DS4Windows](https://github.com/Ryochan7/DS4Windows/releases/) for the joycon pair to show up on Ryujinx (they will be an "Xbox" controller under input devices). On DS4Windows, select joycon support and enable the UDP server for motion controls.
 
 ### **__• How can I use a GameCube controller on Ryujinx?__**
 You will need [Delfinovin](https://github.com/Struggleton/Delfinovin).
