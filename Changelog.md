@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1308 - 2024-05-14
+### Fixed:
+- Add missing lock on texture cache UpdateMapping method.
+  - Fixes a crash in Harmony: The Fall of Reverie upon entering the Naiads.
+
 ## 1.1.1307 - 2024-05-14
 ### Fixed:
 - Disable keyboard controller input while swkbd is open (foreground).
