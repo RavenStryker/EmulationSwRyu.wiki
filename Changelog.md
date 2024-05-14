@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1309 - 2024-05-14
+### Fixed:
+- Bump Avalonia.Svg.
+  - Updates the Avalonia.Svg dependency. No expected user-facing changes.
+
 ## 1.1.1308 - 2024-05-14
 ### Fixed:
 - Add missing lock on texture cache UpdateMapping method.
