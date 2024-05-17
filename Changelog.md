@@ -3,6 +3,17 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1315 - 2024-05-17
+### Fixed:
+- Disable keyboard controller input while swkbd is open (foreground) (second attempt).
+  - Redo of 1.1.1307. Should also fix the crashing caused by the original change.
+
+## 1.1.1314 - 2024-05-17
+### Fixed:
+- Update audio renderer to REV12: Add support for splitter biquad filter.
+  - Allows Animal Well to run.
+  - Fixes Charon's voice in Spiritfarer.
+
 ## 1.1.1313 - 2024-05-16
 ### Fixed:
 - misc: Change Deflate compression level to Fastest.
