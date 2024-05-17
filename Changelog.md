@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1316 - 2024-05-17
+### Fixed:
+- HID: Fix another NullReferenceException when unblocking input updates.
+  - Fixes another instance of crashing after using the software keyboard, caused by 1.1.1315.
+
 ## 1.1.1315 - 2024-05-17
 ### Fixed:
 - Disable keyboard controller input while swkbd is open (foreground) (second attempt).
