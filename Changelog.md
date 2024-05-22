@@ -7,7 +7,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ### Changed:
 - Kernel: Wake cores from idle directly rather than through a host thread.
   - Slightly improves performance in titles with inefficient threading implementations.
-  - Improves performance in Pokemon Legends Arceus on low core count devices like the Steam Deck by up to 20%, or reduces power consumption by up to 40% at equal performance.
+  - Improves performance in Pokémon Legends Arceus on low core count devices like the Steam Deck by up to 20%, or reduces power consumption by up to 40% at equal performance.
 
 ## 1.1.1318 - 2024-05-20
 ### Fixed:
