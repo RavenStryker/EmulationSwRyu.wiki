@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1322 - 2024-05-24
+### Fixed:
+- nuget: bump Microsoft.IdentityModel.JsonWebTokens from 7.5.1 to 7.5.2.
+  - Updates the Microsoft.IdentityModel.JsonWebTokens dependency. No expected user-facing changes.
+
 ## 1.1.1321 - 2024-05-23
 ### Fixed:
 - Workaround bug on logic op with float framebuffer.
