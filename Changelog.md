@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1332 - 2024-06-16
+### Fixed:
+- Replace ByteMemoryPool in Audio projects.
+  - Code cleanup. No expected user-facing changes.
+
 ## 1.1.1331 - 2024-06-16
 ### Fixed:
 - nuget: bump Microsoft.IO.RecyclableMemoryStream from 3.0.0 to 3.0.1.
