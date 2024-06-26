@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1340 - 2024-06-26
+### Fixed:
+- Resolve some Vulkan validation errors.
+  - No known changes in games.
+
 ## 1.1.1339 - 2024-06-26
 ### Fixed:
 - discord: Fix TruncateToByteLength() not taking the string length into account before trimming.
