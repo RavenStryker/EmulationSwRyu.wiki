@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1344 - 2024-07-10
+### Fixed:
+- Force dynamic state update after rasterizer discard disable on Adreno.
+  - On Adreno drivers, significantly improves rendering in Xenoblade Chronicles 2.
+
 ## 1.1.1343 - 2024-07-07
 ### Fixed:
 - Disallow concurrent fence waits on Adreno.
