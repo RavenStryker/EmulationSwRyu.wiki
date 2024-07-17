@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1351 - 2024-07-17
+### Fixed:
+- Catch exceptions when loading applications from invalid NSPs.
+  - Fixes a regression from 1.1.1350 that caused the emulator to crash if an invalid game was loaded onto the game list.
+
 ## 1.1.1350 - 2024-07-16
 ### Added:
 - Add support for multi game XCIs (second try).
