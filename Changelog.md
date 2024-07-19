@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1354 - 2024-07-19
+### Fixed:
+- Ava UI: Auto select newly added updates & DLC.
+  - Updates and DLC will now be automatically enabled on the update and DLC managers when the files are first added to these menus.
+
 ## 1.1.1353 - 2024-07-18
 ### Fixed:
 - Add missing Buffer attribute on NGC Check method.
