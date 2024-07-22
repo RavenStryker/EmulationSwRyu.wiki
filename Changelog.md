@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1359 - 2024-07-22
+### Fixed:
+- Update kernel GetInfo SVC for firmware 18.0.0.
+  - Allows Nintendo 64 NSO, or anything using the JIT service, to work with firmware 18.0.0+.
+
 ## 1.1.1358 - 2024-07-21
 ### Fixed:
 - Fix checking for the wrong metadata files for applications launched with a different program index.
