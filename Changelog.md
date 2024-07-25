@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1360 - 2024-07-25
+### Fixed:
+- Vulkan: Add missing barriers for texture to buffer copy.
+  - Fixes a regression from 1.1.1352 exclusively affecting AMD graphics cards, which caused the water in The Legend of Zelda: Breath of the Wild to turn white.
+
 ## 1.1.1359 - 2024-07-22
 ### Fixed:
 - Update kernel GetInfo SVC for firmware 18.0.0.
