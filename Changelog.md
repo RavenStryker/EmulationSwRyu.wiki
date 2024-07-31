@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1362 - 2024-07-30
+### Fixed:
+- Vulkan: Force topology to PatchList for Tessellation.
+  - On AMD graphics cards, fixes a crash on floor 15 of Luigi's Mansion 3.
+
 ## 1.1.1361 - 2024-07-25
 ### Fixed:
 - Ava UI: Handle updates containing non numeric characters.
