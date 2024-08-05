@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1371 - 2024-08-05
+### Fixed:
+- Fix same textures with unmapped start being considered different.
+  - Fixes The Legend of Heroes: Kuro no Kiseki II crashing shortly after gameplay starts.
+
 ## 1.1.1370 - 2024-08-04
 ### Fixed:
 - Fix LocaleExtension SetRawSource usages + language perf improvement.
