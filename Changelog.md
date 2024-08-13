@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1375 - 2024-08-13
+### Fixed:
+- Fix arbitrary game ordering when sorting by Favorites.
+  - Favorite games will now be sorted alphabetically on the games list.
+
 ## 1.1.1374 - 2024-08-12
 ### Fixed:
 - Clamp amount of mipmap levels to max allowed for all backends.
