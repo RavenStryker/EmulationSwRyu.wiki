@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1376 - 2024-08-17
+### Fixed:
+- nim:eca : Stub CreateServerInterface2.
+  - Allows THE NEW DENPA MEN to go in-game without "Ignore Missing Services".
+
 ## 1.1.1375 - 2024-08-13
 ### Fixed:
 - Fix arbitrary game ordering when sorting by Favorites.
