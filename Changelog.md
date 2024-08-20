@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1377 - 2024-08-20
+### Fixed:
+- nuget: bump ImageSharp from 2.1.8 to 2.1.9.
+  - Updates the SixLabors.ImageSharp dependency. No expected user-facing changes.
+
 ## 1.1.1376 - 2024-08-17
 ### Fixed:
 - nim:eca : Stub CreateServerInterface2.
