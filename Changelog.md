@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1378 - 2024-08-20
+### Fixed:
+- Fix NRE when using image array from constant buffer.
+  - Fixes a crash in World of Goo 2, though the game still does not work due to another issue.
+
 ## 1.1.1377 - 2024-08-20
 ### Fixed:
 - nuget: bump ImageSharp from 2.1.8 to 2.1.9.
