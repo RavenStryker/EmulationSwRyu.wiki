@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1380 - 2024-08-27
+### Fixed:
+- Fix deadlock in background translation thread shutdown.
+  - Fixes an issue where Ryujinx would sometimes freeze and stop responding when trying to stop the emulation.
+
 ## 1.1.1379 - 2024-08-21
 ### Fixed:
 - nuget: bump DynamicData from 9.0.1 to 9.0.4.
