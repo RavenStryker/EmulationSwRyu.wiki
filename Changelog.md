@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1383 - 2024-09-01
+### Fixed:
+- Vulkan: Update Silk.NET to 2.21.
+  - Updates Silk.NET dependencies and Vulkan extensions. No expected user-facing changes.
+
 ## 1.1.1382 - 2024-08-31
 ### Fixed:
 - Make HLE project AOT friendly.
