@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1384 - 2024-09-01
+### Fixed:
+- Fix incorrect depth texture 3D flag.
+  - Fixes a crash in Neverwinter Nights: Enhanced Edition.
+
 ## 1.1.1383 - 2024-09-01
 ### Fixed:
 - Vulkan: Update Silk.NET to 2.21.
