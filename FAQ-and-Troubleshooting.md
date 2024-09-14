@@ -701,7 +701,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Input lag/laggy connection: this game has really bad netcode, which also manifests during LDN games. Most Smash players use [Parsec](https://parsec.app/) instead, as that doesn’t interact with the game’s own network code.
 
-- Stuck on infinite loading when creating local play match: Skyline blocks LDN connectivity, which means you can’t play LDN with mods unless every player attaches a Skyline logger, which disables this blocker. Alternatively, as mentioned above, use [Parsec](https://parsec.app/).
+- Stuck on infinite loading when creating local play match: Skyline blocks LDN connectivity, which means you can’t play LDN with mods unless every player attaches a [Skyline logger](https://github.com/Coolsonickirby/skyline-logger-files/releases
+), which disables this blocker. Alternatively, as mentioned above, use [Parsec](https://parsec.app/).
 
 - Black screen/softlock on boot when using mods: disable guest internet access.
 
