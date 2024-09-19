@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1395 - 2024-09-18
+### Fixed:
+- Replace passing by IMemoryOwner<byte> with passing by concrete MemoryOwner<byte>.
+  - Code cleanup. No expected user-facing changes.
+
 ## 1.1.1394 - 2024-09-18
 ### Fixed:
 - Implement support for shader ATOM.EXCH instruction.
