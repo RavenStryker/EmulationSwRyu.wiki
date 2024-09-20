@@ -6,8 +6,7 @@ For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Cha
 ## 1.1.1396 - 2024-09-19
 ### Fixed:
 - Add support for sampler sRGB disable.
-  - Fixes the image being too dark in Cassette Beasts intro logos, Charge Kid, The Bard's Tale ARPG and Sphinx and the Cursed Mummy.
-  - Fixes rendering in OlliOlli: Switch Stance.
+  - Fixes the image being too dark in Cassette Beasts intro logos, Charge Kid, OlliOlli: Switch Stance, Sphinx and the Cursed Mummy, and The Bard's Tale ARPG.
 
 ## 1.1.1395 - 2024-09-18
 ### Fixed:
