@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1397 - 2024-09-20
+### Fixed:
+- Shader: Assume the only remaining source is the right one when all others are undefined.
+  - Fixes character model rendering in Romancing SaGa 2: Revenge of the Seven Demo.
+
 ## 1.1.1396 - 2024-09-19
 ### Fixed:
 - Add support for sampler sRGB disable.
