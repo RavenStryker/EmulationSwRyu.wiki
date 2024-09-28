@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1401 - 2024-09-28
+### Fixed:
+- SDL: set app name.
+  - Fixes application name showing as "SDL Application" instead of "Ryujinx" on some platforms in volume control menus.
+
 ## 1.1.1400 - 2024-09-26
 ### Fixed:
 - Convert MaxTextureCacheCapacity to Dynamic MaxTextureCacheCapacity for High Resolution Mod support.
