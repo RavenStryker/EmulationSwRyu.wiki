@@ -3,6 +3,11 @@ All updates to the Ryujinx official master build will be documented in this file
 
 For 1.0.x releases, see [here](https://github.com/Ryujinx/Ryujinx/wiki/Older-Changelog).
 
+## 1.1.1402 - 2024-09-30
+### Fixed:
+- Do not try to create a texture pool if shader does not use textures.
+  - Fixes CrossCode and Tales of Vesperia: Definitive Edition crashing on boot when loading a shader cache.
+
 ## 1.1.1401 - 2024-09-28
 ### Fixed:
 - SDL: set app name.
