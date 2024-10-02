@@ -67,7 +67,7 @@ In order to use *Ryujinx* your computer will need:
 
 -   A video card/GPU that supports OpenGL 4.5/Vulkan 1.2 or higher
 
--   Your **prod.keys** and either your **[dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide)** or game
+-   Your **prod.keys** and either your **[dumped firmware](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide)** or game
     cartridge untrimmed XCI
 
 -   Your dumped Nintendo Switch games or homebrew
@@ -116,7 +116,7 @@ By default Ryujinx will use `%appdata%/Ryujinx` (or the equivalent application d
     double-click on *Ryujinx.exe*. This will launch the emulator and you
     will be met with the following message (don't worry; this is
     normal!)
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/8581e188-2ac7-479f-ab49-f72034d4071e)
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/8581e188-2ac7-479f-ab49-f72034d4071e)
 
 3.  Click *OK* on the warning box.\
     Now that *Ryujinx* has been launched, the proper folders have been
@@ -124,7 +124,7 @@ By default Ryujinx will use `%appdata%/Ryujinx` (or the equivalent application d
 
 4.  Click *File* at the top left of the *Ryujinx* window, and then click
     *Open Ryujinx* *Folder*.\
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/955c55d0-4084-4239-ad23-d8b1fc5414f8)
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/955c55d0-4084-4239-ad23-d8b1fc5414f8)
 
 
 5.  Navigate down into the system subfolder and paste your prod.keys file
@@ -140,7 +140,7 @@ Initial Setup Continued - Installation of Firmware
 
 Now that your keys are installed, it's time to install a firmware. Make
 sure you have an untrimmed XCI file of a recent game cartridge you
-dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide) into a ZIP file.
+dumped, or have compiled your [dumped firmware](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide) into a ZIP file.
 
 1.  Open *Ryujinx*. There should be no warning about KEYS.md anymore; if
     you still get the warning, go back through the prod.keys steps and
@@ -148,10 +148,10 @@ dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryuji
 
 2.  Now that *Ryujinx* is open, click *Tools \> Firmware \> Install from
     XCI/ZIP*\
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/405afd16-9e0a-4911-a82f-575dc8939e36)\
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/405afd16-9e0a-4911-a82f-575dc8939e36)\
     This brings up the "Choose the firmware file to open" window.\
     \
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/fc03f9eb-1210-41be-ab7b-b9ee4f1fce98)
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/fc03f9eb-1210-41be-ab7b-b9ee4f1fce98)
 
 
 3.  Using the *Ryujinx* window, navigate to the location of your dumped
@@ -160,12 +160,12 @@ dumped, or have compiled your [dumped firmware](https://github.com/Ryujinx/Ryuji
     as new as the firmware you are installing!\
     (Your firmware version number may vary)\
     \
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/804c398c-3b2b-446f-aabd-8e7129bec19e)
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/804c398c-3b2b-446f-aabd-8e7129bec19e)
 
 
 4.  Click *Yes*. You will see a message that the firmware is
     installing and was successfully installed:\
-    ![image](https://github.com/Ryujinx/Ryujinx/assets/44103205/155c02c5-dd0d-4888-a94b-23eabff84821)
+    ![image](https://github.com/RavenStryker/EmulationSwRyu/assets/44103205/155c02c5-dd0d-4888-a94b-23eabff84821)
 
 
 5.  Click *OK*. If all went well, you will now see your firmware version
@@ -285,7 +285,7 @@ Various game mods are available from enthusiasts & content creators online. _Ryu
 4. RomFS Partition Replacement
 5. RomFS File Replacement
 
-**For an in-depth explanation of the mods implementation & advanced usage options in _Ryujinx_, check the description in the original PR [here](https://github.com/Ryujinx/Ryujinx/pull/1249)**.
+**For an in-depth explanation of the mods implementation & advanced usage options in _Ryujinx_, check the description in the original PR [here](https://github.com/RavenStryker/EmulationSwRyu/pull/1249)**.
 
 To enable mods:
 
