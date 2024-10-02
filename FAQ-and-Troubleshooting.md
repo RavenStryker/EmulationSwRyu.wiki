@@ -27,8 +27,8 @@ In this context, to dump files is to transfer them from your hacked Nintendo Swi
 ### **__• How can I dump my firmware/games/keys?__**
 First, you need to hack your Nintendo Switch, which you can learn how to do here: [https://nh-server.github.io/switch-guide/](https://nh-server.github.io/switch-guide/).
 
-Once you have hacked your Switch, [backed up your keys](https://github.com/Ryujinx/Ryujinx/wiki/Keys)
-and [dumped your firmware](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)),
+Once you have hacked your Switch, [backed up your keys](https://github.com/RavenStryker/EmulationSwRyu/wiki/Keys)
+and [dumped your firmware](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)),
 you may use the [nxdumptool homebrew](https://github.com/DarkMatterCore/nxdumptool/releases) on your Switch to dump your games, updates and DLC files.
 
 ### **__• Why use an emulator if I already have a Switch?__**
@@ -43,7 +43,7 @@ you may use the [nxdumptool homebrew](https://github.com/DarkMatterCore/nxdumpto
 9. Years down the line, online shops and services will close, and hardware will start breaking down, but emulation and digital dumps won’t; in the future, the console and its games will be preserved digitally thanks to Ryujinx and your game backups that you created in the present, even after the system is long dead and your console has become a paperweight.
 
 ### **__• How well does [game] run on Ryujinx?__**
-You can find compatibility reports here: [https://github.com/Ryujinx/Ryujinx-Games-List/issues](https://github.com/Ryujinx/Ryujinx-Games-List/issues)
+You can find compatibility reports here: [https://github.com/RavenStryker/EmulationSwRyu-Games-List/issues](https://github.com/RavenStryker/EmulationSwRyu-Games-List/issues)
 
 If you wish to contribute, you can open a new issue if the game has never been added, or you can add your test results as a comment on a game's issue for it to be merged into the top post, as long as it contains all the necessary information.
 
@@ -53,14 +53,14 @@ Default settings and Vulkan if your GPU supports it. Ryujinx works out of the bo
 You can of course tinker with the graphics settings (resolution, antialiasing, scaling filter, anisotropic filtering) so you can achieve the proper image quality for your setup, but **you shouldn’t change anything else** unless specified in compatibility entries or instructed by a staff member. You’re very likely to make performance worse (and in a few cases, crash) if you do.
 
 ### **__• I have no idea what I'm doing. How do I Ryujinx?__**
-Follow the Ryujinx Setup & Configuration Guide:[ https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide) or see the Readme:[ https://github.com/Ryujinx/Ryujinx/blob/master/README.md](https://github.com/Ryujinx/Ryujinx/blob/master/README.md) .
+Follow the Ryujinx Setup & Configuration Guide:[ https://github.com/RavenStryker/EmulationSwRyu/wiki/Ryujinx-Setup-&-Configuration-Guide](https://github.com/RavenStryker/EmulationSwRyu/wiki/Ryujinx-Setup-&-Configuration-Guide) or see the Readme:[ https://github.com/RavenStryker/EmulationSwRyu/blob/master/README.md](https://github.com/RavenStryker/EmulationSwRyu/blob/master/README.md) .
 
 If you are still having trouble, please visit a support channel on our [Discord Server](https://discord.gg/VkQYXAZ) and we will be happy to assist.
 
 ### **__• How do I add games to Ryujinx?__**
 Add a games directory in `Settings` > `User Interface` > `Game Directories` > `Add`.
 
-![games directory](https://github.com/Ryujinx/Ryujinx/assets/79612681/cd3091c3-1423-4f68-9389-cc4b8e9114ad)
+![games directory](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/cd3091c3-1423-4f68-9389-cc4b8e9114ad)
 
 The games don’t have to show up on the window where you are selecting the folder, as it’s looking for folders, not game files.
 
@@ -128,16 +128,16 @@ Right click the game > `Open Mods Directory`. Extract your mods here. Folder str
 
 Afterwards, right click the game and click on `Manage Mods` to ensure that the mods are enabled before playing.
 
-![mod manager](https://github.com/Ryujinx/Ryujinx/assets/79612681/eb004241-a52e-4127-9acd-e9e1aa1539b0)
+![mod manager](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/eb004241-a52e-4127-9acd-e9e1aa1539b0)
 
 If the mods don't work in-game, they are most likely not for your version of the game.
 
 ### **__• How do I install cheats for a game?__**
 Right click the game > `Open Mods Directory`. Create a folder named `Cheats`, and inside it, create a .txt file with the first 16 characters of the game version’s build ID as the file name. The BID is usually mentioned somewhere in the same page as the cheats themselves, but if you can't find it, it can be obtained from the cheat manager. 
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/181d9ab3-7a20-49fa-b6b8-1f8dc8d62e17)
+![image](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/181d9ab3-7a20-49fa-b6b8-1f8dc8d62e17)
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/1f46d557-b962-4168-abaa-9b58ac66c350)
+![image](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/1f46d557-b962-4168-abaa-9b58ac66c350)
 
 Open the .txt file and add your cheats into it. Afterwards, right click the game > `Manage Cheats` and enable the ones you want to use. You can also manage them during gameplay by going into `Actions` > `Manage Cheats`.
 
@@ -153,7 +153,7 @@ If the cheats don't work in-game, they are most likely not for your version of t
 - `F9` toggles docked/handheld mode.
 - `F11`/`Alt+Enter` toggles fullscreen.
 
-There are also hotkeys for increasing and decreasing resolution scaling, and increasing and decreasing sound volume, but they are unbound by default. Most of these are exposed and configurable in the Avalonia UI, and there's an [open pull request](https://github.com/Ryujinx/Ryujinx/pull/4503) to add the remaining ones.
+There are also hotkeys for increasing and decreasing resolution scaling, and increasing and decreasing sound volume, but they are unbound by default. Most of these are exposed and configurable in the Avalonia UI, and there's an [open pull request](https://github.com/RavenStryker/EmulationSwRyu/pull/4503) to add the remaining ones.
 
 ### **__• What is Avalonia?__**
 Avalonia is a user interface framework. We have been developing a new Avalonia-based UI for quite some time now, and we plan to completely remove the old GTK UI soon.
@@ -168,7 +168,7 @@ Yes.
 Click on `Help` then `Check for Updates`.
 
 ### **__• How do I report a bug?__**
-If you've found a bug, please first make sure it's not been reported on the [main issue tracker](https://github.com/Ryujinx/Ryujinx/issues) or on the [game compatibility list](https://github.com/Ryujinx/Ryujinx-Games-List/issues). Then post a comment in the game's compatibility entry with a screenshot, a log and a save file, along with an explanation on how to reproduce the issue. This allows our developers to quickly look into bugs, without having to worry about how to reproduce them.
+If you've found a bug, please first make sure it's not been reported on the [main issue tracker](https://github.com/RavenStryker/EmulationSwRyu/issues) or on the [game compatibility list](https://github.com/RavenStryker/EmulationSwRyu-Games-List/issues). Then post a comment in the game's compatibility entry with a screenshot, a log and a save file, along with an explanation on how to reproduce the issue. This allows our developers to quickly look into bugs, without having to worry about how to reproduce them.
 
 ### **__• How well does Ryujinx run on macOS?__**
 Apple Silicon macOS devices, such as the M1 or M2, can run Ryujinx with good playability across many titles.
@@ -194,7 +194,7 @@ We don’t like giving ETAs, as all of our developers work on Ryujinx in their f
 If you would like to help speed up the process, we currently have a [Patreon](https://www.patreon.com/ryujinx/membership) goal that, when reached, will help gdkchan, the main developer and project lead, to become a full-time developer.
 
 ### **__• Has [feature] been implemented/[bug] been fixed yet?__**
-You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https://github.com/Ryujinx/Ryujinx/wiki/Changelog
+You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https://github.com/RavenStryker/EmulationSwRyu/wiki/Changelog
 
 ### **__• How can I create a Mii?__**
 `File` > `Load/Open Applet` > `Mii Editor`. You can’t create them from in-game as Ryujinx doesn’t support loading applets during gameplay yet.
@@ -203,9 +203,9 @@ You can search for it by pressing `CTRL+F` or `F3` on our changelog page: https:
 Go in-game to where it asks you to scan one, then click on `Actions` > `Scan an Amiibo`.
 
 ### **__• Where can I find a game's save files?__**
-Once you have [added a games directory](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-how-do-i-add-games-to-ryujinx), right click a game and select `Open User Save Directory` or `Open Device Save Directory`. Most games utilise a user save, but some games use a system save; for example Animal Crossing.
+Once you have [added a games directory](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-how-do-i-add-games-to-ryujinx), right click a game and select `Open User Save Directory` or `Open Device Save Directory`. Most games utilise a user save, but some games use a system save; for example Animal Crossing.
 
-![saves](https://github.com/Ryujinx/Ryujinx/assets/79612681/3aad07fb-98e4-49b7-a6fa-bd9e6acdcd48)
+![saves](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/3aad07fb-98e4-49b7-a6fa-bd9e6acdcd48)
 
 Save files are all compatible across Switch devices and all Switch emulators, so you may copy and paste them anywhere and they will still work.
 
@@ -216,7 +216,7 @@ Save files are all compatible across Switch devices and all Switch emulators, so
 This is how the Switch itself does it. We are merely trying to emulate the Nintendo Switch filesystem properly.
 
 ### **__• Can I extract data from a game using Ryujinx?__**
-Once you have [added a games directory](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-how-do-i-add-games-to-ryujinx), right click on a game > `Extract Data`, choose the section you want to extract, then select the folder you want to extract it to.
+Once you have [added a games directory](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-how-do-i-add-games-to-ryujinx), right click on a game > `Extract Data`, choose the section you want to extract, then select the folder you want to extract it to.
 
 DLC data is NOT extracted currently.
 
@@ -237,24 +237,24 @@ To build a pull request, first of all [download and install the .NET SDK](https:
 ### **__• How do I play online multiplayer?__**
 With our LDN build, which allows playing games that feature local wireless or local play, simulating 2 consoles being within close proximity to each other, with other Ryujinx LDN players over the Internet.
 
-See the Multiplayer Guide here:[ https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide](https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide)
+See the Multiplayer Guide here:[ https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide](https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide)
 
 ### **__• When I click on connect to the internet, Ryujinx doesn’t connect?__**
 See the multiplayer guide above. You’re not supposed to click on anything that mentions “online” or “the internet” in-game as that leads to Nintendo servers; you’re supposed to find the local play/local wireless/play locally option, which is then used to connect over the internet with other Ryujinx users.
 
 ### **__• What multiplayer modes does Ryujinx support and what are the differences between them?__**
-**LDN**/local wireless/local play is an ad-hoc WiFi connection between 2 or more consoles in close proximity. [A ton of games](https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#how-to-play-ldn) have this on the Switch. We use this to connect Ryujinx instances over the internet.
+**LDN**/local wireless/local play is an ad-hoc WiFi connection between 2 or more consoles in close proximity. [A ton of games](https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#how-to-play-ldn) have this on the Switch. We use this to connect Ryujinx instances over the internet.
 
 **ldn_mitm** makes LDN/local wireless/local play behave as if it were LAN, allowing for same-network (local) connections. This can be used to connect Ryujinx with hacked consoles that have [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases) installed on them. If you use [XLink Kai](https://www.teamxlink.co.uk/wiki/Ryujinx_XLink_Kai_Setup), you can connect via ldn_mitm with other Ryujinx and hacked Switch consoles through the internet, not just locally.
 
-**LAN** is 2 or more systems connecting through an access point locally. About [15 games](https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#lan-mode-games) have this on the Switch. Games with a LAN mode can connect with **any consoles or Ryujinx instances** on the same network. If you use [XLink Kai](https://www.teamxlink.co.uk/wiki/Ryujinx_XLink_Kai_Setup) or a VPN like [Zerotier](https://www.zerotier.com/download/), you can connect LAN games across any Ryujinx instances, Switch consoles and other emulators through the internet, not just locally.
+**LAN** is 2 or more systems connecting through an access point locally. About [15 games](https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#lan-mode-games) have this on the Switch. Games with a LAN mode can connect with **any consoles or Ryujinx instances** on the same network. If you use [XLink Kai](https://www.teamxlink.co.uk/wiki/Ryujinx_XLink_Kai_Setup) or a VPN like [Zerotier](https://www.zerotier.com/download/), you can connect LAN games across any Ryujinx instances, Switch consoles and other emulators through the internet, not just locally.
 
 Nintendo Switch Online is not supported. Custom servers that replicate Nintendo Switch Online are not supported.
 
 ### **__• How can I connect Ryujinx to a Switch?__**
 Read the above answer, specifically the LAN and ldn_mitm parts.
 
-Hacked consoles can use both LAN and ldn_mitm. To connect with unhacked consoles, the game needs to include a LAN mode. At the time of writing, only [a handful of games](https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#lan-mode-games) support LAN mode on Switch; if the game you’re playing is not one of them, **you can’t connect them to an unhacked Switch** yet. It may become possible in the future.
+Hacked consoles can use both LAN and ldn_mitm. To connect with unhacked consoles, the game needs to include a LAN mode. At the time of writing, only [a handful of games](https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide#lan-mode-games) support LAN mode on Switch; if the game you’re playing is not one of them, **you can’t connect them to an unhacked Switch** yet. It may become possible in the future.
 
 ### **__• Can I play online with my friend who’s using a Nintendo Switch?__**
 See the previous two answers. To play with a Nintendo Switch over the internet, you’re gonna need XLink Kai or a VPN like Zerotier, and also, if the game doesn’t have a LAN mode, the Nintendo Switch will need to be hacked as you will need to use ldn_mitm. There is currently no way to hook up a Nintendo Switch console to Ryujinx’s LDN servers. However, in the future it may be possible to connect a PC to an unmodded Switch via LDN locally, without the need for ldn_mitm.
@@ -276,7 +276,7 @@ If you’re playing Super Smash Bros. Ultimate, the game has latency baked into 
 Nobody actually knows, but our best guess is “Local Direct Network” or "Local Distance Network". Nintendo internally refer to local wireless functionality as “LDN”, but the full name is never used.
 
 ### **__• Can I make Ryujinx into a portable install?__**
-Yes! See the [portable mode quick reference guide](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#portable-mode).
+Yes! See the [portable mode quick reference guide](https://github.com/RavenStryker/EmulationSwRyu/wiki/Ryujinx-Setup-&-Configuration-Guide#portable-mode).
 
 ### **__• What’s a portable install?__**
 By default, Ryujinx uses your `C:\Users\yourname\AppData\Roaming\Ryujinx` directory for storing firmware, keys, save files, configs, caches etc. If you make a folder named `portable` in the same directory as the Ryujinx executable, the emulator will use that folder instead of the AppData one to store all those files. This is useful if you would like to keep everything in one place, or to avoid settings resetting or shaders constantly rebuilding if you’re testing multiple different Ryujinx versions.
@@ -284,7 +284,7 @@ By default, Ryujinx uses your `C:\Users\yourname\AppData\Roaming\Ryujinx` direct
 ### **__• How can I support Ryujinx?__**
 There are many ways to support or contribute to Ryujinx. You can support us through Patreon (https://www.patreon.com/ryujinx) or you can boost the server with Discord Nitro. If you know how to help somebody in support, you can help us by answering questions there. You can help with testing future changes to the emulator in Discord’s #pr-testing channel or in a PR’s discussion page as well.
 
-If you are a developer, there are [Good First Issues](https://github.com/Ryujinx/Ryujinx/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) listed on our issue tracker. We do encourage you to talk to some devs in our Discord’s development channel before setting off, so we can confirm your work isn't conflicting with another user's, and so we can help you get used to the codebase and what needs to be done with various issues.
+If you are a developer, there are [Good First Issues](https://github.com/RavenStryker/EmulationSwRyu/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) listed on our issue tracker. We do encourage you to talk to some devs in our Discord’s development channel before setting off, so we can confirm your work isn't conflicting with another user's, and so we can help you get used to the codebase and what needs to be done with various issues.
 
 
 
@@ -292,9 +292,9 @@ If you are a developer, there are [Good First Issues](https://github.com/Ryujinx
 
 Most of the errors below will be displayed on the console or log files. To view your log files, go to `File` > `Open Logs Folder`. You’ll likely want to open the biggest and latest one of the 3 files.
 
-![image-3](https://github.com/Ryujinx/Ryujinx/assets/79612681/62f441b2-c8d3-4f99-b5f4-36d445c72542)
+![image-3](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/62f441b2-c8d3-4f99-b5f4-36d445c72542)
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/30c8e179-16a8-47db-ac19-8829001cb928)
+![image](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/30c8e179-16a8-47db-ac19-8829001cb928)
 
 ### • Can’t open Ryujinx: `|E| Application : Unhandled exception caught: System.TypeInitializationException: The type initializer for 'Gtk.Application' threw an exception. ---> System.DllNotFoundException: Gtk: libgtk-3-0.dll, libgtk-3.so.0, libgtk-3.0.dylib, gtk-3.dll`
 This error is specific to the old GTK UI. As of 1.1.1217, Avalonia has become the default, so please redownload Ryujinx if possible. If you're on an old, unsupported version:
@@ -335,7 +335,7 @@ If the error looks like this, click the game once then press `Enter` or use the 
 ![image5](https://user-images.githubusercontent.com/79612681/232948327-0bf8e054-b9c2-4b4f-9c96-27177d7e0b2a.png)
 
 ### • Crashing after booting a game or crashing after applying an update with `|E| HLE.OsThread.8 Application : Unhandled exception caught: System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> LibHac.Common.HorizonResultException: ResultFsNonRealDataVerificationFailed (2002-4604): Hash error!`
-Your game file, update file or both are corrupted/invalid, you need to [dump](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-what-does-dumping-mean) them again and [ensure nothing goes wrong in the process](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-hangs-on-boot-log-says-e-loader-loadnca-no-exefs-found-in-nca).
+Your game file, update file or both are corrupted/invalid, you need to [dump](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-what-does-dumping-mean) them again and [ensure nothing goes wrong in the process](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-hangs-on-boot-log-says-e-loader-loadnca-no-exefs-found-in-nca).
 - If removing the update works, it's the update file that is corrupted.
 - If the error still occurs, it's the game file that is corrupted.
 
@@ -343,14 +343,14 @@ Your game file, update file or both are corrupted/invalid, you need to [dump](ht
 Similar to the above error, the file you’re trying to load is not a supported file type or may be corrupt.
 
 ### • Crashing after booting a game with `|E| Application : Unhandled exception caught: System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> LibHac.Common.HorizonResultException: ResultFsPathNotFound (2002-0001)`
-You might be running an update file instead of a game file. See [here](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-game-updates) for how to properly update a game.
+You might be running an update file instead of a game file. See [here](https://github.com/RavenStryker/EmulationSwRyu/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-game-updates) for how to properly update a game.
 Another possible cause is Ryujinx might be forbidden from accessing the save folder for this game. This can be either due to a permission issue, for instance, from being placed on the desktop, the root of a drive or any kind of protected folder; or due to an antivirus not allowing the files to be accessed by the emulator.
 
 ### • Crashing with `|E| HLE.OsThread.8 Application : Unhandled exception caught: System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.IO.FileNotFoundException: System archive with titleid 0100000000000823 was not found on Storage BuiltInSystem. Found in None.`
 Your firmware is too old to run the game you’re trying to run, and it tried to use files that don’t exist in such an old version. Update your keys and firmware.
 
 ### • “Ryujinx has encountered an error: System update title was not found in the firmware package.”
-The file you're trying to install as a firmware does not contain actual firmware. See the [firmware dumping guide](https://github.com/Ryujinx/Ryujinx/wiki/Firmware-Dumping-Guide) for how to dump yours.
+The file you're trying to install as a firmware does not contain actual firmware. See the [firmware dumping guide](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide) for how to dump yours.
 
 ### • “RYU-0003: Firmware parsing error Ryujinx was unable to parse the provided firmware. **_This is usually caused by outdated keys_**.”
 The error itself tells you. Firmware and keys go hand in hand; if you update your firmware, you need to update your keys too.
@@ -376,7 +376,7 @@ If you get this error but the below strings mention `PTC`, it means your PPTC is
 When dumping your game, enable “Remove console specific data”, “Generate ticket-less dump” and “Change NPDM RSA key/sig in Program NCA” in nxdumptool.
 
 ### • NSP file won't show on the main menu, loading it from file will hang the emulator and log the following warning: `|W| Loader GetNpdm: NPDM file not found, using default values!` followed by these errors:  `|E| Loader LoadNsos: Process initialization returned error "InvalidMemoryRegion".`  `|E| Loader TryLoad: Unable to load: Could not find Main NCA`
-You're trying to load an update file instead of a game file. See [the setup guide](https://github.com/Ryujinx/Ryujinx/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-game-updates) for how to properly update your games.
+You're trying to load an update file instead of a game file. See [the setup guide](https://github.com/RavenStryker/EmulationSwRyu/wiki/Ryujinx-Setup-&-Configuration-Guide#managing-game-updates) for how to properly update your games.
 
 ### • Ryujinx showing a black screen:
 First, make sure that the game you are trying to run is actually supported and that your graphics card is capable of running it.
@@ -407,7 +407,7 @@ This means your VRAM was exhausted. Check that your resolution scaling isn’t t
 
 If you’re playing Astral Chain, Bayonetta 3, Fire Emblem Engage, Metroid Prime Remastered, Super Mario Bros. Wonder or The Legend of Zelda: Tears of the Kingdom, you might need to enable texture recompression in graphics settings. This is because these games use ASTC textures, which are supported natively without needing to be decompressed on the Switch, but when decompressed on PC can become massive and take up a lot of VRAM.
 
-If you’re playing other games and your resolution is on native, it might be an issue with emulating that particular game. Check the [game compatibility list](https://github.com/Ryujinx/Ryujinx-Games-List/issues) to see if it’s been reported, and if not, post a test result.
+If you’re playing other games and your resolution is on native, it might be an issue with emulating that particular game. Check the [game compatibility list](https://github.com/RavenStryker/EmulationSwRyu-Games-List/issues) to see if it’s been reported, and if not, post a test result.
 
 ### • Game crashes with `|E| GUI.RenderLoop Application : Unhandled exception caught: Ryujinx.Graphics.Vulkan.VulkanException: Unexpected API error "ErrorDeviceLost".`
 This is a generic Vulkan crash. There’s hardly any information that can be gleaned from it, and the solutions vary wildly from case to case, but most of the time it’s not something users can fix or workaround.
@@ -428,9 +428,9 @@ As shown in this example, right before the “guest stack trace”, there will b
 
 - `ResultFsTargetNotFound (2002-1002)` might have the same causes and solutions as those described above.
 
-- `ResultKvdbInvalidKeyValue (2020-0005)`, also similar to the 2 above errors, means the savedata index for the game isn’t found, so the savedata is corrupted. Try backing up and then deleting the game's savedata folders. If this doesn't solve it, backup your whole Ryujinx data folder (`C:\Users\yourname\AppData\Roaming\Ryujinx`, or the portable folder if you've made a [portable install](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-whats-a-portable-install)) and then delete it. Then restore the subfolders (caches, save files) you'd like to keep.
+- `ResultKvdbInvalidKeyValue (2020-0005)`, also similar to the 2 above errors, means the savedata index for the game isn’t found, so the savedata is corrupted. Try backing up and then deleting the game's savedata folders. If this doesn't solve it, backup your whole Ryujinx data folder (`C:\Users\yourname\AppData\Roaming\Ryujinx`, or the portable folder if you've made a [portable install](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-whats-a-portable-install)) and then delete it. Then restore the subfolders (caches, save files) you'd like to keep.
 
-- `ResultFsOutOfRange (2002-3005)` usually indicates a bad dump (corrupt game files). If FS integrity checks is disabled and you are getting this error, enable it, run the game again and check if you now get a hash error as described [here](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-crashing-after-booting-a-game-or-crashing-after-applying-an-update-with-e-hleosthread8-application--unhandled-exception-caught-systemreflectiontargetinvocationexception-exception-has-been-thrown-by-the-target-of-an-invocation-----libhaccommonhorizonresultexception-resultfsnonrealdataverificationfailed-2002-4604-hash-error).
+- `ResultFsOutOfRange (2002-3005)` usually indicates a bad dump (corrupt game files). If FS integrity checks is disabled and you are getting this error, enable it, run the game again and check if you now get a hash error as described [here](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-crashing-after-booting-a-game-or-crashing-after-applying-an-update-with-e-hleosthread8-application--unhandled-exception-caught-systemreflectiontargetinvocationexception-exception-has-been-thrown-by-the-target-of-an-invocation-----libhaccommonhorizonresultexception-resultfsnonrealdataverificationfailed-2002-4604-hash-error).
 
 - `ResultErrApplicationAborted (2162-0001)` is as generic as it gets. Check your game’s compatibility list entry or the game-specific troubleshooting entry in this page if you get this.
 
@@ -441,7 +441,7 @@ If you're getting this error when running a game on Vulkan and the below strings
 
 If you're getting this error on a Rog Ally, go to `Add or remove programs` on Windows and uninstall the "OpenCL, OpenGL, and Vulkan Compatibility Pack".
 
-![image-3](https://github.com/Ryujinx/Ryujinx/assets/79612681/37650ca4-be94-4b86-9a6e-f5caf5793ece)
+![image-3](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/37650ca4-be94-4b86-9a6e-f5caf5793ece)
 
 ### • `|E| HLE.GuestThread.20 Cpu InvalidAccessHandler: Invalid memory access at virtual address 0x0000000000000000. |E| HLE.GuestThread.20 Application : Unhandled exception caught: Ryujinx.Memory.InvalidMemoryRegionException: Attempted to access an invalid memory region.`
 Invalid memory access errors, especially ones with the `0x0000000000000000` address, are usually caused by mod or cheat conflicts. Check that any given 2 (or more) mods or cheats you’re using don’t modify the same game files, and remove them if they do. This error can also be caused by poorly-made mods that don’t work on Nintendo Switch hardware.
@@ -456,7 +456,7 @@ As of **1.1.739**, frametimes are considerably smoother.
 ### • Fullscreen framerate is not as smooth as on windowed mode/G-Sync not working:
 On the Nvidia control panel, head to `Vulkan/OpenGL present method` and select `Prefer layered on DXGI Swapchain` to enable GSync on a GSync-compatible monitor.
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/f697a9f5-2798-4391-910c-8b5dd3b4414b)
+![image](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/f697a9f5-2798-4391-910c-8b5dd3b4414b)
 
 ### • RTSS/MSI Afterburner won’t hook to Ryujinx:
 Open Ryujinx settings before running a game.
@@ -500,9 +500,9 @@ Simply head to the website, download the latest version and delete the Ryujinx f
 This may happen if you update while a game is running or while emulator settings are open, if you have a third party antivirus falsely flagging Ryujinx upon updating or if you have Ryujinx on a protected folder, such as the desktop or the root of a drive.
 
 ### • Can’t connect to the internet/Error Code: 2306-0520 Unable to connect to the Internet. The DNS settings or proxy server may have been entered incorrectly:
-Read [here](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-what-multiplayer-modes-does-ryujinx-support-and-what-are-the-differences-between-them). Ryujinx does not support connecting to Nintendo Switch Online (NSO). Any options in a game that prompt you to connect to the internet will almost assuredly try to connect to Nintendo servers, which will not work. 
+Read [here](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-what-multiplayer-modes-does-ryujinx-support-and-what-are-the-differences-between-them). Ryujinx does not support connecting to Nintendo Switch Online (NSO). Any options in a game that prompt you to connect to the internet will almost assuredly try to connect to Nintendo servers, which will not work. 
 
-If you are trying to play multiplayer with other Ryujinx users, you will want [local wireless/local play/play locally](https://github.com/Ryujinx/Ryujinx/wiki/Multiplayer-(LDN-Local-Wireless)-Guide), which despite the name will work over the internet. If you are trying to play with Nintendo Switch users, you want LAN mode in games that support it, or ldn_mitm which will allow playing with consoles via LDN, though only if they’re hacked.
+If you are trying to play multiplayer with other Ryujinx users, you will want [local wireless/local play/play locally](https://github.com/RavenStryker/EmulationSwRyu/wiki/Multiplayer-(LDN-Local-Wireless)-Guide), which despite the name will work over the internet. If you are trying to play with Nintendo Switch users, you want LAN mode in games that support it, or ldn_mitm which will allow playing with consoles via LDN, though only if they’re hacked.
 
 ### • Experiencing audio delay after playing for over an hour:
 Pause and unpause emulation (`F5` by default). You may also try changing your audio backend to OpenAL if you're on SDL2.
@@ -523,7 +523,7 @@ Usually, this error means that a CPU instruction is not implemented, in which ca
 ### • Low performance on Linux/Steam Deck:
 Ensure you are running Ryujinx through `Ryujinx.sh` and NOT the executable itself.
 
-![image](https://github.com/Ryujinx/Ryujinx/assets/79612681/dd1f817d-393b-40e2-8212-e55f9abfe358)
+![image](https://github.com/RavenStryker/EmulationSwRyu/assets/79612681/dd1f817d-393b-40e2-8212-e55f9abfe358)
 
 ### • Any kind of audio issues/softlocking/crashing on macOS:
 Ensure you set SDL2 as the audio backend and that your Mac meets the minimum requirements.
@@ -576,14 +576,14 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Crashing on ARM macOS: disable the hypervisor.
 
 ### Astral Chain
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 - Game is not the right speed: right click on the games list > `Cache Management` > `Queue PPTC Rebuild`.
 
 ### Bayonetta 3
 - Stuck in training mode/loading screen in chapter 1: dump your game from your Switch console again, your file is corrupted.
 
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 - Audio desync during cutscenes: this is unavoidable as the game was not made with stutters in mind, rolling the whole cutscene audio and assuming the video will always play at the same speed. As a result of shader compilation and ASTC texture decoding, there will always be stutters during cutscenes, and the video will always fall behind the audio. In the future, when ASTC texture decoding and shader compilation are improved, it may be possible to minimize the stutters to a point where they’re not noticeable on a fast enough CPU. Currently, the only solution is to watch the cutscenes elsewhere or try to resync the video via speeding it up by toggling Vsync.
 
@@ -594,7 +594,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Player indicators are invisible. No solution as of yet.
 
 ### Fire Emblem Engage
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 - **There are reports of users corrupting their save files and being unable to progress through chapter 13 due to using certain mods**. Last reported batch of mods used on a broken save file were "arena 100 exp mod, playable emblems mod through cobalt, and battle outfits mod through cobalt". Beware of using these mods on your first playthrough.
 
@@ -605,7 +605,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Do not use the “No DoF” mod available for this game, as it causes it to hang.
 
 ### Luigi’s Mansion 3
-- Requires a [mod for disabling dynamic resolution](https://github.com/Ryujinx/Ryujinx/files/14937306/Disable-Dynamic-Resolution.zip) and running on game version 1.0.0 in order to attain the best possible performance.
+- Requires a [mod for disabling dynamic resolution](https://github.com/RavenStryker/EmulationSwRyu/files/14937306/Disable-Dynamic-Resolution.zip) and running on game version 1.0.0 in order to attain the best possible performance.
 
 ### Mario Kart 8 Deluxe
 - Crashing every other boot: select a default Mii. Having a custom Mii selected will crash every second time the game is launched.
@@ -626,7 +626,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Requires a [mod for disabling FXAA (1.0.0)](https://cdn.discordapp.com/attachments/495758692495523854/896240412107345960/Disable_FXAA.7z) to better increase the resolution in docked mode. This mod is not needed if running on handheld mode.
 
 ### Metroid Prime Remastered
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 ### Monster Hunter Rise
 - Crashing on the loading splash screen on the multiplayer build: you need LDN 3.0.0, as it's currently the only LDN build where Sunbreak (anything newer than 3.9.1) will run. (The game is playable on the main builds.)
@@ -638,8 +638,8 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
   - **Do not use LDN 3.0.0 for other games**, only for this one.
 
 ### Nintendo Switch Sports
-- Crashing anywhere: you need this PR build https://github.com/Ryujinx/Ryujinx/pull/4047
-  - If the artifacts are expired, you'll need to [build it yourself](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-how-do-i-build-a-pr).
+- Crashing anywhere: you need this PR build https://github.com/RavenStryker/EmulationSwRyu/pull/4047
+  - If the artifacts are expired, you'll need to [build it yourself](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-how-do-i-build-a-pr).
 
 ### Octopath Traveler II
 - Crashing on boot: disable ignore missing services, queue a PPTC rebuild, delete both caches if that doesn't work.
@@ -681,7 +681,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 - Can’t level up or get weapons: NSO is not supported and therefore it’s impossible to level up on Ryujinx. You need to download a save file with gear already unlocked or transfer your own from your Switch.
 
 ### Super Mario Bros. Wonder
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 - Crashing on the LDN build: this game does **not** have LDN. If you would like to play multiplayer over the internet, use Parsec.
 
@@ -730,7 +730,7 @@ Disable docked mode and `Direct Mouse Access`. Touch functionality will not work
 
 - Blurry graphics: the game uses both FSR and FXAA, which don't work that well with resolution scaling. You can use the mods included with [Ultracam](https://gamebanana.com/mods/480138) to workaround the issue.
 
-- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/Ryujinx/Ryujinx/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
+- Crashing with `ErrorOutOfDeviceMemory`: [see above](https://github.com/RavenStryker/EmulationSwRyu/wiki/FAQ-and-Troubleshooting#-game-crashes-with-e-guirenderthread-application--unhandled-exception-caught-ryujinxgraphicsvulkanvulkanexception-unexpected-api-error-erroroutofdevicememory).
 
 - Crashing with `ErrorDeviceLost`: this can happen on older Nvidia drivers, in which case update them to version **516.94** or newer, or use OpenGL.
 
@@ -767,10 +767,5 @@ Play this game on Vulkan, otherwise you will not watch the cutscenes.
   - There are 2 different crashes going on here. However, the crash when scrolling through character menus seems to be fixed as of version 1.3.0 of the game.
 
 - Game looks blurry even with upscaling: this game has an antialiasing implementation that does not scale properly. You can use graphics settings mods to enable emulator scaling or to increase the internal resolution of the game. For the latter, keep emulator scaling on native.
-
-
-
-
-
 
 
