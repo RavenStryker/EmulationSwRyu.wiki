@@ -28,7 +28,7 @@ In this context, to dump files is to transfer them from your hacked Nintendo Swi
 First, you need to hack your Nintendo Switch, which you can learn how to do here: [https://nh-server.github.io/switch-guide/](https://nh-server.github.io/switch-guide/).
 
 Once you have hacked your Switch, [backed up your keys](https://github.com/RavenStryker/EmulationSwRyu/wiki/Keys)
-and [dumped your firmware](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide-(TegraExplorer-or-hbmenu-&-Goldleaf)),
+and [dumped your firmware](https://github.com/RavenStryker/EmulationSwRyu/wiki/Firmware-Dumping-Guide),
 you may use the [nxdumptool homebrew](https://github.com/DarkMatterCore/nxdumptool/releases) on your Switch to dump your games, updates and DLC files.
 
 ### **__• Why use an emulator if I already have a Switch?__**
